@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const createJsonReport = require('./createJsonReport');
+const { writeMarkdownReport } = require('./createMarkdownReport');
 
 function unwrapLog(text) {
   let content = String(text || '');
@@ -30,9 +31,10 @@ function runDebug() {
   const content = unwrapLog(raw);
 
   fs.mkdirSync(outputDir, { recursive: true });
-  createJsonReport(content, outputDir);
+  const reportData = createJsonReport(content, outputDir);
+  writeMarkdownReport(reportData, outputDir);
 
-  console.log(`Assayo: debug json was saved to ${outputDir}`);
+  console.log(`Assayo: debug json and markdown were saved to ${outputDir}`);
 }
 
 if (require.main === module) {

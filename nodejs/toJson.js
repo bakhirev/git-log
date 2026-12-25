@@ -13,30 +13,34 @@ function toJson(value, seen = new WeakSet()) {
   if (seen.has(value)) return undefined;
   seen.add(value);
 
-  if (value instanceof Map) {
+  try {
+    if (value instanceof Map) {
+      const result = {};
+      value.forEach((mapValue, mapKey) => {
+        result[String(mapKey)] = toJson(mapValue, seen);
+      });
+      return result;
+    }
+
+    if (value instanceof Set) {
+      return Array.from(value).map((item) => toJson(item, seen));
+    }
+
+    if (Array.isArray(value)) {
+      return value.map((item) => toJson(item, seen));
+    }
+
     const result = {};
-    value.forEach((mapValue, mapKey) => {
-      result[String(mapKey)] = toJson(mapValue, seen);
+    Object.keys(value).forEach((key) => {
+      const converted = toJson(value[key], seen);
+      if (converted !== undefined) {
+        result[key] = converted;
+      }
     });
     return result;
+  } finally {
+    seen.delete(value);
   }
-
-  if (value instanceof Set) {
-    return Array.from(value).map((item) => toJson(item, seen));
-  }
-
-  if (Array.isArray(value)) {
-    return value.map((item) => toJson(item, seen));
-  }
-
-  const result = {};
-  Object.keys(value).forEach((key) => {
-    const converted = toJson(value[key], seen);
-    if (converted !== undefined) {
-      result[key] = converted;
-    }
-  });
-  return result;
 }
 
 module.exports = toJson;

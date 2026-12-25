@@ -19,6 +19,12 @@ const modifyAbsence = require('./components/absence');
 const modifyServer = require('./components/server');
 const modifyService = require('./components/service');
 const modifyEmail = require('./components/email');
+const modifyFiles = require('./files/files');
+const modifyFileExtension = require('./files/extension');
+const modifyFileType = require('./files/type');
+const modifyFileTree = require('./files/tree');
+const modifyRemovedTree = require('./files/removedTree');
+const modifyRefactor = require('./files/refactor');
 
 const COMMIT_COMPONENT_MODIFIERS = {
   firstLastCommit: modifyFirstLastCommit,
@@ -44,8 +50,18 @@ const COMMIT_COMPONENT_MODIFIERS = {
   email: modifyEmail,
 };
 
+const FILE_COMPONENT_MODIFIERS = {
+  files: modifyFiles,
+  extension: modifyFileExtension,
+  type: modifyFileType,
+  tree: modifyFileTree,
+  removedTree: modifyRemovedTree,
+  refactor: modifyRefactor,
+};
+
 function modifyJson(statisticsByCommits, statisticsByFiles) {
   const commitsJson = { ...(statisticsByCommits || {}) };
+  const filesJson = { ...(statisticsByFiles || {}) };
 
   Object.keys(COMMIT_COMPONENT_MODIFIERS).forEach((componentName) => {
     commitsJson[componentName] = COMMIT_COMPONENT_MODIFIERS[componentName](
@@ -53,7 +69,13 @@ function modifyJson(statisticsByCommits, statisticsByFiles) {
     );
   });
 
-  return [commitsJson, statisticsByFiles];
+  Object.keys(FILE_COMPONENT_MODIFIERS).forEach((componentName) => {
+    filesJson[componentName] = FILE_COMPONENT_MODIFIERS[componentName](
+      filesJson[componentName],
+    );
+  });
+
+  return [commitsJson, filesJson];
 }
 
 module.exports = modifyJson;

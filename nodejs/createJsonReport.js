@@ -7,18 +7,14 @@ const statisticsByFiles = require('./StatisticsByFiles').default;
 const toJson = require('./toJson');
 const modifyJson = require('./jsonModifier');
 
-function createJsonReport(logText, outputDir) {
+function collectReportData(logText) {
   const dump = String(logText || '').split(/\r?\n/);
 
   statisticsByCommits.clear();
   statisticsByFiles.clear();
 
   const commits = getCommitObjectsFromText(dump);
-
-  fs.writeFileSync(
-    path.join(outputDir, 'commits.json'),
-    JSON.stringify(toJson(commits), null, 2),
-  );
+  const commitsDump = toJson(commits);
 
   commits.sort((a, b) => a.milliseconds - b.milliseconds);
 
@@ -37,13 +33,34 @@ function createJsonReport(logText, outputDir) {
   const filesJson = toJson(statisticsByFiles);
   const [modifiedCommitsJson, modifiedFilesJson] = modifyJson(commitsJson, filesJson);
 
+  return {
+    commitsDump,
+    modifiedCommitsJson,
+    modifiedFilesJson,
+  };
+}
+
+function writeJsonReport(reportData, outputDir) {
+  fs.writeFileSync(
+    path.join(outputDir, 'commits.json'),
+    JSON.stringify(reportData.commitsDump, null, 2),
+  );
+
   fs.writeFileSync(
     path.join(outputDir, 'report.json'),
     JSON.stringify({
-      statisticsByCommits: modifiedCommitsJson,
-      statisticsByFiles: modifiedFilesJson,
+      statisticsByCommits: reportData.modifiedCommitsJson,
+      statisticsByFiles: reportData.modifiedFilesJson,
     }, null, 2),
   );
 }
 
+function createJsonReport(logText, outputDir) {
+  const reportData = collectReportData(logText);
+  writeJsonReport(reportData, outputDir);
+  return reportData;
+}
+
 module.exports = createJsonReport;
+module.exports.collectReportData = collectReportData;
+module.exports.writeJsonReport = writeJsonReport;

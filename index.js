@@ -65,13 +65,26 @@ function getSaveLogCommand(fileName) {
     .replace(/\$/gim, 'S');
   fs.writeFileSync(fileName, `R(f\`${content}\`);`);
 
-  // 4. If --json is set, parse git log and save statistics as JSON
-  if (argv.includes('--json')) {
-    showMessage('json report was be started');
+  // 4. If --json or --markdown is set, parse git log and save statistics
+  const wantJson = argv.includes('--json');
+  const wantMarkdown = argv.includes('--markdown');
+  if (wantJson || wantMarkdown) {
     const createJsonReport = require('./nodejs/createJsonReport');
     const jsonDir = path.resolve('./', DIST_DIR);
-    createJsonReport(content, jsonDir);
-    showMessage('json file was be saved');
+    const reportData = createJsonReport.collectReportData(content);
+
+    if (wantJson) {
+      showMessage('json report was be started');
+      createJsonReport.writeJsonReport(reportData, jsonDir);
+      showMessage('json file was be saved');
+    }
+
+    if (wantMarkdown) {
+      showMessage('markdown report was be started');
+      const { writeMarkdownReport } = require('./nodejs/createMarkdownReport');
+      writeMarkdownReport(reportData, jsonDir);
+      showMessage('markdown file was be saved');
+    }
   }
 
 }()).catch(onFatalError);
