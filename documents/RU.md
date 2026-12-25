@@ -143,7 +143,7 @@ pipx uninstall assayo
 
 1. Очистить кеш: `gem pristine --all`
 2. Собрать пакет: `gem build assayo.gemspec`
-3. Отправить пакет: `gem push assayo-0.0.1.gem`
+3. Отправить пакет: `gem push assayo-0.1.10.gem`
 
 Допускаются названия файлов только на английском. Иначе сборка падает.
 Проверка установки пакета:

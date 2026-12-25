@@ -65,4 +65,13 @@ function getSaveLogCommand(fileName) {
     .replace(/\$/gim, 'S');
   fs.writeFileSync(fileName, `R(f\`${content}\`);`);
 
+  // 4. If --json is set, parse git log and save statistics as JSON
+  if (argv.includes('--json')) {
+    showMessage('json report was be started');
+    const createJsonReport = require('./nodejs/createJsonReport');
+    const jsonDir = path.resolve('./', DIST_DIR);
+    createJsonReport(content, jsonDir);
+    showMessage('json file was be saved');
+  }
+
 }()).catch(onFatalError);
