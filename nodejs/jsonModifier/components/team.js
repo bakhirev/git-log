@@ -1,7 +1,5 @@
-const keepOnlyTotalInfo = require('../keepOnlyTotalInfo');
-
 function modifyTeam(team) {
-  return keepOnlyTotalInfo(team);
+  return team.totalInfo;
 }
 
 module.exports = modifyTeam;

@@ -1,11 +1,9 @@
 function keepOnlyTotalInfo(component) {
   if (!component || typeof component !== 'object') {
-    return { totalInfo: undefined };
+    return {};
   }
 
-  return {
-    totalInfo: component.totalInfo,
-  };
+  return component.totalInfo;
 }
 
 module.exports = keepOnlyTotalInfo;

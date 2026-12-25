@@ -1,7 +1,6 @@
-const keepOnlyTotalInfo = require('../keepOnlyTotalInfo');
-
 function modifyCountry(country) {
-  return keepOnlyTotalInfo(country);
+  delete country.countries;
+  return country;
 }
 
 module.exports = modifyCountry;

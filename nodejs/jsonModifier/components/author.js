@@ -1,7 +1,7 @@
-const keepOnlyTotalInfo = require('../keepOnlyTotalInfo');
-
 function modifyAuthor(author) {
-  return keepOnlyTotalInfo(author);
+  delete author.commits;
+  delete author.totalInfoByName;
+  return author;
 }
 
 module.exports = modifyAuthor;

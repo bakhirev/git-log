@@ -1,7 +1,6 @@
-const keepOnlyTotalInfo = require('../keepOnlyTotalInfo');
-
 function modifyMonth(month) {
-  return keepOnlyTotalInfo(month);
+  delete month.commits;
+  return month;
 }
 
 module.exports = modifyMonth;
