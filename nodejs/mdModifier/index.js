@@ -20,6 +20,7 @@ const modifyServer = require('./components/server');
 const modifyService = require('./components/service');
 const modifyEmail = require('./components/email');
 const toMarkdown = require('./toMarkdown');
+const renderTableOfContents = require('./contents');
 
 const COMMIT_COMPONENT_MODIFIERS = {
   firstLastCommit: modifyFirstLastCommit,
@@ -47,7 +48,7 @@ const COMMIT_COMPONENT_MODIFIERS = {
 
 function modifyMd(statisticsByCommits, statisticsByFiles) {
   const commitsJson = statisticsByCommits || {};
-  const parts = ['# Assayo report', '', '## statisticsByCommits'];
+  const parts = ['# Assayo report', '', renderTableOfContents(), '', '## statisticsByCommits'];
 
   Object.keys(COMMIT_COMPONENT_MODIFIERS).forEach((componentName) => {
     const markdown = COMMIT_COMPONENT_MODIFIERS[componentName](

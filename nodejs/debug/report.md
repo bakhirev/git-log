@@ -1,5 +1,40 @@
 # Assayo report
 
+## Contents
+
+### statisticsByCommits
+
+firstLastCommit:
+author:
+company:
+country:
+team:
+scope:
+type:
+timestamp:
+month:
+week:
+beautifulTaskNumbers:
+pr:
+tasks:
+release:
+scoring:
+taskCodes:
+taskNumbersDate:
+absence:
+server:
+service:
+email:
+
+### statisticsByFiles
+
+files:
+extension:
+type:
+tree:
+removedTree:
+refactor:
+
 ## statisticsByCommits
 
 ### author
