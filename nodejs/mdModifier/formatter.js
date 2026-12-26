@@ -27,23 +27,10 @@ function getList(list, template, gap = 4) {
 }
 
 function formatDate(value) {
-  if (value === null || value === undefined || value === '') return '';
-  if (typeof value === 'string') {
-    if (/^\d{4}-\d{2}-\d{2}/.test(value)) return value.slice(0, 10);
-    return value;
-  }
-  if (typeof value === 'object') {
-    if (value.timestamp) return formatDate(value.timestamp);
-    if (value.milliseconds || value.milliseconds === 0) return formatDate(value.milliseconds);
-    return '';
-  }
-  if (typeof value !== 'number') return String(value);
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return '';
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, '0');
-  const day = String(date.getDate()).padStart(2, '0');
-  return `${year}-${month}-${day}`;
+  if (!value) return '';
+  const time = new Date(value)
+  if (isNaN(time)) return '';
+  return time.toISOString().slice(0, 10);
 }
 
 function formatMonth(year, month) {
@@ -58,6 +45,73 @@ function getItems(value) {
   return [];
 }
 
+class Template {
+  constructor(values) {
+    this.values = values;
+    this.prefix = getSpace();
+    this.formatterCallbackByKey = {};
+    this.formatterCallback = (v) => v;
+  }
+  prefix(prefix) {
+    this.prefix = prefix;
+    return this;
+  }
+  formatter(callbacks) {
+    if (typeof callbacks === 'function') {
+      this.formatterCallback = callbacks;
+    } else {
+      this.formatterCallbackByKey = callbacks;
+    }
+    return this;
+  }
+  string(templateString) {
+    const template = templateString.trim().replaceAll(/[\r\n]+/g, '');
+    return Array.isArray(this.values)
+      ? this.getStringForArray(template)
+      : this.getStringForObject(template, this.values);
+  }
+  getStringForArray(templateString) {
+    return this.values
+      .map((data) => this.getStringForObject(templateString, data))
+      .join(', ');
+  }
+  getStringForObject(templateString, data) {
+    let text = templateString;
+    for (const key in data) {
+      const formatter = this.formatterCallbackByKey[key] || this.formatterCallback;
+      const value = this.getValueByFormatter(data[key], formatter);
+      text = text.replaceAll(`{${key}}`, `${value}`);
+    }
+    return this.prefix + text
+      .replaceAll('[unknown]', '')
+      .replaceAll(/\s+/g, ' ');
+  }
+  getValueByFormatter(value, formatter) {
+    if (Array.isArray(value)) {
+      return value.filter(v => v).map(formatter).join(', ');
+    }
+    if (!value && value !== 0) return 'unknown';
+    return formatter(value);
+  }
+}
+
+function template(values) {
+  return new Template(values);
+}
+
+function getString(template, data = {}, formatter = (v) => v) {
+  let text = template;
+  for (const key in data) {
+    let value = formatter(data[key]);
+    if (Array.isArray(value)) value = value.join(', ');
+    if (!value && value !== 0) value = 'unknown';
+    text = text.replaceAll(`{${key}}`, `${value}`);
+  }
+  return text
+    .replaceAll('[unknown]', '')
+    .replaceAll(/\s+/g, ' ');
+}
+
 module.exports = {
   getTextBlock,
   getListWithCount,
@@ -65,4 +119,7 @@ module.exports = {
   formatDate,
   formatMonth,
   getItems,
+  getSpace,
+  getString,
+  template,
 };

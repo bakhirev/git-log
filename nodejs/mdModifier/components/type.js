@@ -1,14 +1,15 @@
-const { getTextBlock, getListWithCount, getItems } = require('../formatter');
+const { getListWithCount, getItems, getSpace, getString } = require('../formatter');
 
 function modifyType(type) {
-  return getItems(type).map((item) => getTextBlock({
-    type: item.type,
-    commits: item.commits,
-    days: item.days,
-    tasks: item.tasks,
-    'days by authors': item.daysByAuthorsTotal,
-    'commits by author': getListWithCount(item.commitsByAuthors || {}),
-  })).join('\n\n');
+    // 'days by authors': item.daysByAuthorsTotal,
+  const prefix = `${getSpace()}— `;
+  return getItems(type).map((item) => {
+    const authors = getListWithCount(item.commitsByAuthors || {})
+    return getString(
+      `${prefix}{commits} commits contain the type "{type}" (by authors: {authors}). It was mentioned in {tasks} tasks and {days} days.`,
+      {...item, authors},
+    )
+  }).join('\n\n');
 }
 
 module.exports = modifyType;
