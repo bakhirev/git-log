@@ -1,7 +1,7 @@
 const { getListWithCount, template, formatDate, getSpace, getItems, getString } = require('../formatter');
 
 const MAIN_TEXT = `
-          {author} send {commits} commits (from {firstCommitTimestamp} to {lastCommitTimestamp},
+          {index}) {author} send {commits} commits (from {firstCommitTimestamp} to {lastCommitTimestamp},
           {totalDays} days on this project, {totalDaysWithCommits} days with commits, {totalDaysWithoutCommits}
           without commits) with the following types: {types}. The commits mentioned the following email addresses:
           {emails}. His location, judging by the time zone and email: {countries}.
@@ -13,7 +13,7 @@ const ABOUT_MONEY = `
           there were no commits {totalMoneyLosses}$, with commits {totalMoneyWorked}$.`;
 
 function getUserDescription(list, isAddMoney) {
-  return getItems(list).map((item) => {
+  return getItems(list).map((item, index) => {
     const countries = template(item.countries || [])
       .string(`{title} (from {fromTimestamp}, timezone {fromTimezone})`);
 
@@ -27,7 +27,8 @@ function getUserDescription(list, isAddMoney) {
     return template({
       ...item,
       countries,
-      companies
+      companies,
+      index
     })
       .formatter({
         types: getListWithCount,

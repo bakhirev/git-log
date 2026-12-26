@@ -48,12 +48,17 @@ function getItems(value) {
 class Template {
   constructor(values) {
     this.values = values;
-    this.prefix = getSpace();
+    this._prefix = getSpace();
+    this._suffix = ', ';
     this.formatterCallbackByKey = {};
     this.formatterCallback = (v) => v;
   }
   prefix(prefix) {
-    this.prefix = prefix;
+    this._prefix = prefix;
+    return this;
+  }
+  suffix(suffix) {
+    this._suffix = suffix;
     return this;
   }
   formatter(callbacks) {
@@ -73,7 +78,7 @@ class Template {
   getStringForArray(templateString) {
     return this.values
       .map((data) => this.getStringForObject(templateString, data))
-      .join(', ');
+      .join(this._suffix);
   }
   getStringForObject(templateString, data) {
     let text = templateString;
@@ -82,7 +87,7 @@ class Template {
       const value = this.getValueByFormatter(data[key], formatter);
       text = text.replaceAll(`{${key}}`, `${value}`);
     }
-    return this.prefix + text
+    return this._prefix + text
       .replaceAll('[unknown]', '')
       .replaceAll(/\s+/g, ' ');
   }

@@ -1,30 +1,33 @@
 const { template, formatDate, getItems } = require('../formatter');
 
 const TEXT = `
-          {company} worked from {from} to {to} ({totalDays} days on this project, {totalDaysWorked}
-          days with commits) and closed {totalTasks} tasks across {totalTaskCodes} task codes with
-          {totalAuthors} authors. The average task size was {linesInTask} lines. Status: {status}.
-          Authors: {authors}. Task codes: {taskCodes}.`;
+          {index}) {company} provided {totalAuthors} employees from {from} to {to}
+          ({totalDays} days on this project, {totalDaysWorked} days with commits).
+          They closed {totalTasks} tasks. The average task size was {linesInTask} lines.
+          Current status "{status}". Details by author: {authors} Details by departments: {taskCodes}`;
 
 function modifyCompany(data) {
-  return getItems(data).map((item) => {
+  return getItems(data).map((item, index) => {
     const authors = template(item.authors || [])
       .formatter({
         firstCommit: formatDate,
         lastCommit: formatDate,
       })
-      .string(`{author}: {totalTasks} tasks, {totalDaysWorked} days (from {firstCommit} to {lastCommit})`);
+      .suffix('\n')
+      .string(`- {author}: {totalTasks} tasks, {totalDaysWorked} days (from {firstCommit} to {lastCommit});`);
 
     const taskCodes = template(item.taskCodes || [])
-      .string(`{taskCode}: {totalTasks} tasks, {totalAuthors} authors`);
+      .suffix('\n')
+      .string(`- {taskCode}: {totalTasks} tasks, {totalAuthors} employee;`);
 
     return template({
       ...item,
       from: formatDate(item.from),
       to: formatDate(item.to),
       status: item.isActive ? 'still active' : 'no longer active',
-      authors,
-      taskCodes,
+      authors: `\n${authors}\n`,
+      taskCodes: `\n${taskCodes}\n`,
+      index: index + 1,
     }).string(TEXT);
   }).join('\n');
 }
