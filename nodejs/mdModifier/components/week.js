@@ -1,21 +1,29 @@
-const { getTextBlock, getList, getListWithCount, getItems } = require('../formatter');
+const { template, getListWithCount, getItems } = require('../formatter');
 
-function modifyWeek(week) {
-  return getItems(week).map((item) => getTextBlock({
-    week: item.week,
-    commits: item.commits,
-    tasks: item.totalTasks,
-    authors: item.totalAuthors,
-    pr: item.totalPR,
-    'days with commits': item.totalDays,
-    '  without commits': item.totalDaysWithoutCommits,
-    changes: `${item.totalChanges} (added ${item.added}, changed ${item.changes}, removed ${item.removed})`,
-    types: getListWithCount(item.types || {}),
-    'authors list': getList(
-      Object.entries(item.authors || {}),
-      ([name, info]) => `${name}: ${info.commits} commits, ${info.totalTasks} tasks, ${info.totalDays} days`,
-    ),
-  })).join('\n\n');
+const TEXT = `
+          Week {week} had {commits} commits, {totalTasks} tasks, {totalAuthors} authors and
+          {totalPR} pull requests over {totalDays} days with commits ({totalDaysWithoutCommits}
+          without commits). Changes: {totalChanges} (added {added}, changed {changes}, removed
+          {removed}). Types: {types}. Authors: {authors}.`;
+
+function modifyWeek(data) {
+  return getItems(data).map((item) => {
+    const authors = template(
+      Object.entries(item.authors || {}).map(([author, info]) => ({
+        author,
+        ...info,
+      })),
+    ).string(`{author}: {commits} commits, {totalTasks} tasks, {totalDays} days`);
+
+    return template({
+      ...item,
+      authors,
+    })
+      .formatter({
+        types: getListWithCount,
+      })
+      .string(TEXT);
+  }).join('\n');
 }
 
 module.exports = modifyWeek;

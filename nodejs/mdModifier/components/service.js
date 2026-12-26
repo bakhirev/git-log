@@ -1,10 +1,14 @@
-const { getTextBlock, formatDate, getItems } = require('../formatter');
+const { template, formatDate, getItems } = require('../formatter');
 
-function modifyService(service) {
-  return getItems(service).map((item) => getTextBlock({
-    type: item.type,
-    commits: `${item.commits} (from ${formatDate(item.from)} to ${formatDate(item.to)})`,
-  })).join('\n\n');
+const TEXT = `
+          Service {type} produced {commits} commits (from {from} to {to}).`;
+
+function modifyService(data) {
+  return getItems(data).map((item) => template({
+    ...item,
+    from: formatDate(item.from),
+    to: formatDate(item.to),
+  }).string(TEXT)).join('\n');
 }
 
 module.exports = modifyService;

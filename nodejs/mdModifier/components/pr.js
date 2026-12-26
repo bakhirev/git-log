@@ -1,21 +1,21 @@
-const { getTextBlock, formatDate, getItems } = require('../formatter');
+const { template, formatDate, getItems } = require('../formatter');
 
-function modifyPr(pr) {
-  return getItems(pr).map((item) => getTextBlock({
+const TEXT = `
+          Pull request {pr} "{description}" was created by {author} from {company} for task {task}
+          on {created} and merged on {merged} (branch {branch}). It spent {daysInReview} days in
+          review, {daysWorkOnTask} days of work on the task and {daysAwaitRelease} days waiting
+          for release. Types: {types}. Scope: {scope}.`;
+
+function modifyPr(data) {
+  return getItems(data).map((item) => template({
+    ...item,
     pr: item.prExternalId || item.prId,
-    description: item.description,
-    author: item.author,
-    task: item.task,
-    company: item.company,
-    branch: item.branch,
-    merged: formatDate(item.dateMergeFull || item.dateMerge),
     created: formatDate(item.dateCreate),
-    'days in review': item.daysInReview,
-    'days work on task': item.daysWorkOnTask,
-    'days await release': item.daysAwaitRelease,
-    types: item.types,
-    scope: item.scope,
-  })).join('\n\n');
+    merged: formatDate(item.dateMergeFull || item.dateMerge),
+    daysAwaitRelease: item.daysAwaitRelease,
+    types: item.types?.length ? item.types : undefined,
+    scope: item.scope?.length ? item.scope : undefined,
+  }).string(TEXT)).join('\n');
 }
 
 module.exports = modifyPr;

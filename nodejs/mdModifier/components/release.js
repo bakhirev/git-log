@@ -1,14 +1,16 @@
-const { getTextBlock, formatDate, getItems } = require('../formatter');
+const { template, formatDate, getItems } = require('../formatter');
 
-function modifyRelease(release) {
-  return getItems(release).map((item) => getTextBlock({
-    release: item.title,
-    period: `${formatDate(item.from) || formatDate(item.dateCreate)} — ${formatDate(item.to) || formatDate(item.dateMerge)}`,
-    pr: item.totalPR,
-    'delay in days': item.delayInDays,
-    'days await next release': item.daysAwaitNextRelease,
-    'pr ids': item.prIds,
-  })).join('\n\n');
+const TEXT = `
+          Release {title} ran from {from} to {to} and included {totalPR} pull requests
+          ({prIds}). The delay was {delayInDays} days, and the wait until the next release
+          was {daysAwaitNextRelease} days.`;
+
+function modifyRelease(data) {
+  return getItems(data).map((item) => template({
+    ...item,
+    from: formatDate(item.from) || formatDate(item.dateCreate),
+    to: formatDate(item.to) || formatDate(item.dateMerge),
+  }).string(TEXT)).join('\n');
 }
 
 module.exports = modifyRelease;

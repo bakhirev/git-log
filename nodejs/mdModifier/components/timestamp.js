@@ -1,21 +1,29 @@
-const { getTextBlock } = require('../formatter');
+const { template } = require('../formatter');
 
-function modifyTimestamp(timestamp) {
-  if (!timestamp || typeof timestamp !== 'object' || !Object.keys(timestamp).length) {
+const TEXT = `
+          Weekend payment was {weekendPayment}$. The busiest day had {maxCommits} commits,
+          {maxChanges} changes and {maxTasks} tasks. Work by day: {workByDay}.`;
+
+function modifyTimestamp(data) {
+  if (!data || typeof data !== 'object' || !Object.keys(data).length) {
     return '';
   }
 
-  const commitsCounter = timestamp.commitsByTimestampCounter || {};
-  const changesCounter = timestamp.changesByTimestampCounter || {};
-  const tasksCounter = timestamp.tasksByTimestampCounter || {};
+  const commitsCounter = data.commitsByTimestampCounter || {};
+  const changesCounter = data.changesByTimestampCounter || {};
+  const tasksCounter = data.tasksByTimestampCounter || {};
 
-  return getTextBlock({
-    'weekend payment': timestamp.weekendPayment,
-    'max commits in day': commitsCounter.max,
-    'max changes in day': changesCounter.max,
-    'max tasks in day': tasksCounter.max,
-    'work by day': timestamp.workByDay,
-  });
+  return template({
+    weekendPayment: data.weekendPayment,
+    maxCommits: commitsCounter.max,
+    maxChanges: changesCounter.max,
+    maxTasks: tasksCounter.max,
+    workByDay: data.workByDay,
+  })
+    .formatter({
+      weekendPayment: Math.ceil,
+    })
+    .string(TEXT);
 }
 
 module.exports = modifyTimestamp;

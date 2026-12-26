@@ -1,28 +1,35 @@
-const { getTextBlock, getList, formatDate, getItems } = require('../formatter');
+const { template, formatDate, getItems } = require('../formatter');
 
-function modifyTaskNumbersDate(taskNumbersDate) {
-  const items = getItems(taskNumbersDate);
+const TEXT = `
+          Task code {taskCode} first appeared with the following numbers: {tasks}.`;
+
+function getTaskNumbersText(item) {
+  const tasks = template(item.taskNumbers || [])
+    .formatter({
+      milliseconds: formatDate,
+    })
+    .string(`{task} on {milliseconds}`);
+
+  return template({
+    ...item,
+    tasks,
+  }).string(TEXT);
+}
+
+function modifyTaskNumbersDate(data) {
+  const items = getItems(data);
   if (items.length) {
-    return items.map((item) => getTextBlock({
-      'task code': item.taskCode,
-      tasks: getList(
-        item.taskNumbers,
-        (task) => `${task.task}: ${formatDate(task.milliseconds)}`,
-      ),
-    })).join('\n\n');
+    return items.map(getTaskNumbersText).join('\n');
   }
 
-  if (!taskNumbersDate || typeof taskNumbersDate !== 'object') {
+  if (!data || typeof data !== 'object') {
     return '';
   }
 
-  return Object.values(taskNumbersDate).map((item) => getTextBlock({
-    'task code': item.taskCode,
-    tasks: getList(
-      item.taskNumbers,
-      (task) => `${task.task}: ${formatDate(task.milliseconds)}`,
-    ),
-  })).join('\n\n');
+  return Object.values(data)
+    .filter((item) => item && typeof item === 'object')
+    .map(getTaskNumbersText)
+    .join('\n');
 }
 
 module.exports = modifyTaskNumbersDate;

@@ -1,4 +1,4 @@
-const { getTextBlock, formatDate, getItems } = require('../formatter');
+const { template, formatDate, getItems } = require('../formatter');
 
 const EMAIL_TYPES = {
   1: 'mail',
@@ -10,14 +10,16 @@ const EMAIL_TYPES = {
   7: 'unknown',
 };
 
-function modifyEmail(email) {
-  return getItems(email).map((item) => getTextBlock({
-    user: item.author,
-    email: item.email,
-    company: item.company,
+const TEXT = `
+          {author} used the {type} email {email} from {company} between {from} and {to}.`;
+
+function modifyEmail(data) {
+  return getItems(data).map((item) => template({
+    ...item,
     type: EMAIL_TYPES[item.type] || item.type,
-    period: `${formatDate(item.from)} — ${formatDate(item.to)}`,
-  })).join('\n\n');
+    from: formatDate(item.from),
+    to: formatDate(item.to),
+  }).string(TEXT)).join('\n');
 }
 
 module.exports = modifyEmail;

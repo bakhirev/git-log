@@ -1,25 +1,35 @@
-const { getTextBlock, getList, getListWithCount, formatMonth, getItems } = require('../formatter');
+const { template, formatMonth, getListWithCount, getItems } = require('../formatter');
 
-function modifyMonth(month) {
-  const items = getItems(month);
-  const blocks = items.map((item) => getTextBlock({
-    month: formatMonth(item.year, item.month) || item.id,
-    tasks: item.totalTasksNumber,
-    users: item.totalUsersNumber,
-    authors: item.authors,
-    days: getList(
-      item.days,
-      (day) => `${day.timestamp}: ${day.commitsNumber} commits (${getListWithCount(day.commitsNumberByAuthor || {})})`,
-    ),
-  }));
+const SUMMARY_TEXT = `
+          The busiest day in the log had {maxCommitsInDay} commits.`;
 
-  if (month && month.maxCommitsInDay) {
-    blocks.unshift(getTextBlock({
-      'max commits in day': month.maxCommitsInDay,
-    }));
+const TEXT = `
+          In {month}, {totalUsersNumber} authors ({authors}) worked on {totalTasksNumber} tasks.
+          Commits by day: {days}.`;
+
+function modifyMonth(data) {
+  const items = getItems(data);
+  const blocks = items.map((item) => {
+    const days = template(item.days || [])
+      .formatter({
+        commitsNumberByAuthor: getListWithCount,
+      })
+      .string(`{timestamp}: {commitsNumber} commits ({commitsNumberByAuthor})`);
+
+    return template({
+      ...item,
+      month: formatMonth(item.year, item.month) || item.id,
+      days,
+    }).string(TEXT);
+  });
+
+  if (data && data.maxCommitsInDay) {
+    blocks.unshift(template({
+      maxCommitsInDay: data.maxCommitsInDay,
+    }).string(SUMMARY_TEXT));
   }
 
-  return blocks.join('\n\n');
+  return blocks.join('\n');
 }
 
 module.exports = modifyMonth;
