@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class StatisticsByWeekCommon {
     constructor(commit) {
         this.statistic = {
@@ -50,4 +48,5 @@ class StatisticsByWeekCommon {
         };
     }
 }
-exports.default = StatisticsByWeekCommon;
+
+module.exports = StatisticsByWeekCommon;

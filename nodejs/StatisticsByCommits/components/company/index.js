@@ -1,19 +1,14 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
 var _StatisticsByCompany_instances, _StatisticsByCompany_updateCommit, _StatisticsByCompany_addNewCommit;
-Object.defineProperty(exports, "__esModule", { value: true });
-const formatter_1 = require("../../../formatter");
-const Math_1 = require("../../../Math");
-const byAuthor_1 = __importDefault(require("./byAuthor"));
-const byTaskCode_1 = __importDefault(require("./byTaskCode"));
-const helpers_1 = require("../../helpers");
+const { ONE_DAY } = require("../../../formatter");
+const { WeightedAverage } = require("../../../Math");
+const StatisticsByAuthors = require("./byAuthor");
+const StatisticsByTaskCode = require("./byTaskCode");
+const { getDaysBetween } = require("../../helpers");
 class StatisticsByCompany {
     constructor() {
         _StatisticsByCompany_instances.add(this);
@@ -38,7 +33,7 @@ class StatisticsByCompany {
         }
     }
     updateTotalInfo(lastCommit) {
-        const dismissedLimit = lastCommit?.milliseconds - 60 * formatter_1.ONE_DAY;
+        const dismissedLimit = lastCommit?.milliseconds - 60 * ONE_DAY;
         this.totalInfo = Array.from(this.commits.values())
             .map((item) => {
             const authors = item.authors.getTotalInfo();
@@ -51,7 +46,7 @@ class StatisticsByCompany {
                 taskCodes,
                 totalTasks: item.tasks.size,
                 totalTaskCodes: taskCodes.length,
-                totalDays: (0, helpers_1.getDaysBetween)(item.firstCommit, item.lastCommit),
+                totalDays: getDaysBetween(item.firstCommit, item.lastCommit),
                 totalDaysWorked: item.days.size,
                 totalAuthors: authors.length,
                 isActive: item.lastCommit > dismissedLimit,
@@ -73,7 +68,7 @@ _StatisticsByCompany_instances = new WeakSet(), _StatisticsByCompany_updateCommi
     statistic.taskCodes.addCommit(commit);
     statistic.linesInTask.update(commit.added + commit.changes + commit.removed);
 }, _StatisticsByCompany_addNewCommit = function _StatisticsByCompany_addNewCommit(commit) {
-    const linesInTask = new Math_1.WeightedAverage();
+    const linesInTask = new WeightedAverage();
     linesInTask.update(commit.added + commit.changes + commit.removed);
     this.commits.set(commit.company, {
         company: commit.company,
@@ -81,9 +76,10 @@ _StatisticsByCompany_instances = new WeakSet(), _StatisticsByCompany_updateCommi
         lastCommit: commit.milliseconds,
         days: new Set([commit.timestamp]),
         tasks: new Set(commit.task ? [commit.task] : []),
-        authors: new byAuthor_1.default(commit),
-        taskCodes: new byTaskCode_1.default(commit),
+        authors: new StatisticsByAuthors(commit),
+        taskCodes: new StatisticsByTaskCode(commit),
         linesInTask,
     });
 };
-exports.default = StatisticsByCompany;
+
+module.exports = StatisticsByCompany;

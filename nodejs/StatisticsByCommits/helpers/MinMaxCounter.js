@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class MinMaxCounter {
     constructor(value, data) {
         this.min = Infinity;
@@ -28,4 +26,5 @@ class MinMaxCounter {
         this.maxData = undefined;
     }
 }
-exports.default = MinMaxCounter;
+
+module.exports = MinMaxCounter;

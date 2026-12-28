@@ -1,15 +1,8 @@
-"use strict";
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.clearCache = clearCache;
-exports.default = getCommitInfo;
-const Commit_1 = require("../Commit");
-const getTypeAndScope_1 = require("./getTypeAndScope");
-const getMergeInfo_1 = require("./getMergeInfo");
-const getEmailAuthor_1 = __importDefault(require("./getEmailAuthor"));
-const getWeek_1 = __importDefault(require("./getWeek"));
+const { COMMIT_TYPE } = require("../Commit");
+const { getTask, getTypeAndScope, getTaskNumber, getTaskCode } = require("./getTypeAndScope");
+const { getGithubPrInfo, getGitlabPrInfo } = require("./getMergeInfo");
+const { getEmailAuthor } = require("./getEmailAuthor");
+const getWeek = require("./getWeek");
 const MASTER_BRANCH = {
     main: true,
     master: true,
@@ -39,7 +32,7 @@ function getCommitInfo(logString) {
     const day = date.getDay() - 1;
     const timestamp = sourceDate.substring(0, 10); // split('T')[0];
     const timezone = sourceDate.substring(19, 25);
-    const { author, email, emailType, device, company, country, } = (0, getEmailAuthor_1.default)(parts, timezone);
+    const { author, email, emailType, device, company, country, } = getEmailAuthor(parts, timezone);
     // performance
     const message = logString.substring(parts[0]?.length + parts[1]?.length + parts[2]?.length + 3);
     const formattedDay = day < 0 ? 6 : day;
@@ -54,7 +47,7 @@ function getCommitInfo(logString) {
         minutes: date.getMinutes(),
         month,
         year,
-        week: (0, getWeek_1.default)(year, month, dayInMonth, formattedDay),
+        week: getWeek(year, month, dayInMonth, formattedDay),
         timezone,
         timestamp,
         milliseconds: date.getTime(),
@@ -83,19 +76,19 @@ function getCommitInfo(logString) {
         || isGitlabPR
         || isAutoMerge;
     if (isSystemCommit) {
-        let commitType = Commit_1.COMMIT_TYPE.MERGE;
+        let commitType = COMMIT_TYPE.MERGE;
         let prId, prExternalId, repository, branch, toBranch, task, taskNumber, type, scope, server;
         if (isGithubPR) {
             // "Merge pull request #3 in repository from TASK-123-add-profile to master"
             // "Merge pull request #3 from facebook/compiler"
-            commitType = Commit_1.COMMIT_TYPE.PR_GITHUB;
-            [prExternalId, repository, branch, toBranch] = (0, getMergeInfo_1.getGithubPrInfo)(message);
+            commitType = COMMIT_TYPE.PR_GITHUB;
+            [prExternalId, repository, branch, toBranch] = getGithubPrInfo(message);
             prId = uniqPrId++;
-            task = (0, getTypeAndScope_1.getTask)(branch);
-            [type] = (0, getTypeAndScope_1.getTypeAndScope)(branch, task);
+            task = getTask(branch);
+            [type] = getTypeAndScope(branch, task);
         }
         else if (isBitbucketPR) { // "Pull request #3: TASK-123 fix: Add profile"
-            commitType = Commit_1.COMMIT_TYPE.PR_BITBUCKET;
+            commitType = COMMIT_TYPE.PR_BITBUCKET;
             const firstIndex = 14;
             const match = message.substring(firstIndex).match(/[^0-9]/) || { index: 0 };
             const lastIndex = firstIndex + (match.index || 0);
@@ -103,33 +96,33 @@ function getCommitInfo(logString) {
             prId = uniqPrId++;
             const description = message.substring(lastIndex + 1).trim();
             commonInfo.message = description;
-            task = (0, getTypeAndScope_1.getTask)(description);
-            [type, scope] = (0, getTypeAndScope_1.getTypeAndScope)(description, task);
+            task = getTask(description);
+            [type, scope] = getTypeAndScope(description, task);
         }
         else if (isAutoMerge) { // "Automatic merge from release/release-2.8.0 -> master"
-            commitType = Commit_1.COMMIT_TYPE.AUTO_MERGE;
+            commitType = COMMIT_TYPE.AUTO_MERGE;
             [, branch, toBranch] = message
                 .replace(/(Automatic\smerge\sfrom\s)|(\s->\s)/gim, ',')
                 .replace(/(Merge\sremote-tracking\sbranch\s')|('\sinto\s)/gim, ',')
                 .split(',');
         }
         else if (isGitlabPR) {
-            commitType = Commit_1.COMMIT_TYPE.PR_GITLAB;
-            [branch, toBranch, server] = (0, getMergeInfo_1.getGitlabPrInfo)(message);
+            commitType = COMMIT_TYPE.PR_GITLAB;
+            [branch, toBranch, server] = getGitlabPrInfo(message);
             const branchToParse = MASTER_BRANCH[toBranch || '']
                 ? (branch || toBranch)
                 : (toBranch || branch);
             if (branchToParse) {
-                task = (0, getTypeAndScope_1.getTask)(branchToParse);
-                taskNumber = (0, getTypeAndScope_1.getTaskNumber)(branchToParse);
+                task = getTask(branchToParse);
+                taskNumber = getTaskNumber(branchToParse);
                 prId = taskNumber ? `#${taskNumber}-${Math.random()}` : '';
                 if (!task && taskNumber)
                     task = `#${taskNumber}`;
-                [type] = (0, getTypeAndScope_1.getTypeAndScope)(branchToParse, task);
+                [type] = getTypeAndScope(branchToParse, task);
             }
         }
-        taskNumber = (0, getTypeAndScope_1.getTaskNumber)(task);
-        const taskCode = (0, getTypeAndScope_1.getTaskCode)(task);
+        taskNumber = getTaskNumber(task);
+        const taskCode = getTaskCode(task);
         return {
             ...commonInfo,
             type,
@@ -151,10 +144,10 @@ function getCommitInfo(logString) {
         const text = textIndex > 1
             ? message.substring(textIndex + 2).trim()
             : message;
-        const task = (0, getTypeAndScope_1.getTask)(message);
-        const taskNumber = (0, getTypeAndScope_1.getTaskNumber)(task);
-        const taskCode = (0, getTypeAndScope_1.getTaskCode)(task);
-        const [type, scope] = (0, getTypeAndScope_1.getTypeAndScope)(message, task);
+        const task = getTask(message);
+        const taskNumber = getTaskNumber(task);
+        const taskCode = getTaskCode(task);
+        const [type, scope] = getTypeAndScope(message, task);
         return {
             ...commonInfo,
             task,
@@ -169,3 +162,8 @@ function getCommitInfo(logString) {
         };
     }
 }
+
+module.exports = {
+  getCommitInfo,
+  clearCache,
+};

@@ -1,7 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.REF_NEW_OLD_DOMAIN = exports.REF_DOMAIN_COUNTRY = void 0;
-exports.REF_DOMAIN_COUNTRY = {
+const REF_DOMAIN_COUNTRY = {
     ac: 'Ascension Island',
     ad: 'Andorra',
     ae: 'United Arab Emirates',
@@ -246,10 +243,15 @@ exports.REF_DOMAIN_COUNTRY = {
     zw: 'Zimbabwe',
     africa: 'African Union',
 };
-exports.REF_NEW_OLD_DOMAIN = {
+const REF_NEW_OLD_DOMAIN = {
     su: 'ru',
     gov: 'us',
     mil: 'us',
     amazon: 'us',
     aws: 'us',
+};
+
+module.exports = {
+  REF_NEW_OLD_DOMAIN,
+  REF_DOMAIN_COUNTRY,
 };

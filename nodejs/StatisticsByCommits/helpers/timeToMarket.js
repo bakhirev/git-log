@@ -1,8 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.getTimeToMarketForTask = getTimeToMarketForTask;
-exports.getMiddleTimeToMarketForTasks = getMiddleTimeToMarketForTasks;
-const Math_1 = require("../../Math");
+const { WeightedAverage } = require("../../Math");
 function getDetailsOnlyByTask(task) {
     const backlog = task?.totalDaysInBacklog;
     const worked = task?.totalDaysWorked || 0;
@@ -43,11 +39,11 @@ function getTimeToMarketForTask(task, prByName) {
     };
 }
 function getMiddleTimeToMarketForTasks(tasks, prByName) {
-    const backlog = new Math_1.WeightedAverage();
-    const worked = new Math_1.WeightedAverage();
-    const review = new Math_1.WeightedAverage();
-    const release = new Math_1.WeightedAverage();
-    const improvements = new Math_1.WeightedAverage();
+    const backlog = new WeightedAverage();
+    const worked = new WeightedAverage();
+    const review = new WeightedAverage();
+    const release = new WeightedAverage();
+    const improvements = new WeightedAverage();
     tasks.forEach((task) => {
         const timeToMarket = getTimeToMarketForTask(task, prByName);
         if (!timeToMarket)
@@ -70,3 +66,8 @@ function getMiddleTimeToMarketForTasks(tasks, prByName) {
         details,
     };
 }
+
+module.exports = {
+  getTimeToMarketForTask,
+  getMiddleTimeToMarketForTasks,
+};

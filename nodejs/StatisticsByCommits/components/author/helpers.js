@@ -1,9 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.getTotalDaysWithoutCommits = getTotalDaysWithoutCommits;
-exports.getIsStaff = getIsStaff;
-exports.getListByType = getListByType;
-exports.sortFunc = sortFunc;
 const WORK_DAYS_IN_YEAR = 247; // рабочии дни
 const HOLIDAYS = 365 - WORK_DAYS_IN_YEAR; // праздники + выходные + отпуск
 const WORKED_BY_DAYS = HOLIDAYS / WORK_DAYS_IN_YEAR;
@@ -43,3 +37,10 @@ function sortFunc(dotA, dotB) {
         return value;
     return dotB.lastCommit - dotA.lastCommit;
 }
+
+module.exports = {
+  getTotalDaysWithoutCommits,
+  getIsStaff,
+  getListByType,
+  sortFunc,
+};

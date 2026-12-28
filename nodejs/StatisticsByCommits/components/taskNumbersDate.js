@@ -1,17 +1,15 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByTaskNumbersDate_instances, _StatisticsByTaskNumbersDate_updateCommit, _StatisticsByTaskNumbersDate_addNewCommit;
-Object.defineProperty(exports, "__esModule", { value: true });
-const formatter_1 = require("../../formatter");
+const { ONE_DAY } = require("../../formatter");
 function getDaysFromTo(dateCreate, dateMerge) {
     const delta = dateMerge - dateCreate;
-    if (delta < formatter_1.ONE_DAY)
+    if (delta < ONE_DAY)
         return 1;
-    return Math.round(delta / formatter_1.ONE_DAY);
+    return Math.round(delta / ONE_DAY);
 }
 class StatisticsByTaskNumbersDate {
     constructor() {
@@ -72,4 +70,5 @@ _StatisticsByTaskNumbersDate_instances = new WeakSet(), _StatisticsByTaskNumbers
         taskNumbers,
     });
 };
-exports.default = StatisticsByTaskNumbersDate;
+
+module.exports = StatisticsByTaskNumbersDate;

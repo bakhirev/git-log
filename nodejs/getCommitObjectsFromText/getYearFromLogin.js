@@ -1,6 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.default = getYearFromLogin;
 // alex1989, alex89, alex05, alex105
 function getYearFromLogin(login) {
     const text = `${login}@`.match(/([^0-9][4-9][0-9][^0-9])|([^0-9]19[5-9][0-9][^0-9])|([^0-9]20[0-5][0-9][^0-9])/);
@@ -24,3 +21,5 @@ function getYearFromLogin(login) {
         return 0;
     return 2000 + last;
 }
+
+module.exports = getYearFromLogin;

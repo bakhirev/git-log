@@ -1,11 +1,9 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByServer_instances, _StatisticsByServer_updateCommitByServer, _StatisticsByServer_addCommitByServer, _StatisticsByServer_updateServerGroup, _StatisticsByServer_getServerGroup;
-Object.defineProperty(exports, "__esModule", { value: true });
 // ssh://github.com:team/simple
 // github.com:team/simple
 function getProtocolDomain(url) {
@@ -96,4 +94,5 @@ _StatisticsByServer_instances = new WeakSet(), _StatisticsByServer_updateCommitB
         children: [item],
     };
 };
-exports.default = StatisticsByServer;
+
+module.exports = StatisticsByServer;

@@ -1,6 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.getClearTaskMessage = getClearTaskMessage;
 function getClearTaskMessage(originText, task, types, scope) {
     const message = [task, types, scope]
         .flat()
@@ -13,3 +10,5 @@ function getClearTaskMessage(originText, task, types, scope) {
         ? `${message.substring(0, 140)}...`
         : message;
 }
+
+module.exports = getClearTaskMessage;

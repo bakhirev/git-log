@@ -1,6 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.default = getWeek;
 const cumulativeDays = [
     0, // Индекс 0 оставлен пустым для удобства: чтобы январь был под индексом 1
     31, // Январь: прошло 31 день
@@ -41,3 +38,5 @@ function getWeek(year, month, dayInMonth, day) {
     const additionalWeek = dayInYear % 7 ? additionalDay : 0;
     return `${year}-W${(ceilWeeks + additionalWeek + 1) || 1}`;
 }
+
+module.exports = getWeek;

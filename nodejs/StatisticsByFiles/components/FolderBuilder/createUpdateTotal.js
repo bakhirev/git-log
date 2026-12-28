@@ -1,8 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.createFolder = createFolder;
-exports.updateFolder = updateFolder;
-exports.updateTotalInfoAboutFolder = updateTotalInfoAboutFolder;
 function createMap(stat) {
     return stat
         ? new Map(Object.entries(stat))
@@ -106,3 +101,9 @@ function updateTotalInfoAboutFolder(folder, middleSalaryInDay) {
     folder.removedLinesByAuthor = Object.fromEntries(folder.removedLinesByAuthor.entries());
     folder.changedLinesByAuthor = Object.fromEntries(folder.changedLinesByAuthor.entries());
 }
+
+module.exports = {
+  createFolder,
+  updateFolder,
+  updateTotalInfoAboutFolder,
+};

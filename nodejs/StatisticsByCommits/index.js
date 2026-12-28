@@ -1,52 +1,47 @@
-"use strict";
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
-Object.defineProperty(exports, "__esModule", { value: true });
-const author_1 = __importDefault(require("./components/author"));
-const team_1 = __importDefault(require("./components/team"));
-const index_1 = __importDefault(require("./components/scope/index"));
-const type_1 = __importDefault(require("./components/type"));
-const timestamp_1 = __importDefault(require("./components/timestamp"));
-const index_2 = __importDefault(require("./components/month/index"));
-const weeks_1 = __importDefault(require("./components/weeks"));
-const MinMaxCounter_1 = __importDefault(require("./helpers/MinMaxCounter"));
-const beautifulTaskNumbers_1 = __importDefault(require("./components/beautifulTaskNumbers"));
-const pr_1 = __importDefault(require("./components/pr"));
-const tasks_1 = __importDefault(require("./components/tasks"));
-const release_1 = __importDefault(require("./components/release"));
-const scoring_1 = __importDefault(require("./components/scoring"));
-const taskCodes_1 = __importDefault(require("./components/taskCodes"));
-const taskNumbersDate_1 = __importDefault(require("./components/taskNumbersDate"));
-const company_1 = __importDefault(require("./components/company"));
-const country_1 = __importDefault(require("./components/country"));
-const absence_1 = __importDefault(require("./components/absence"));
-const server_1 = __importDefault(require("./components/server"));
-const service_1 = __importDefault(require("./components/service"));
-const email_1 = __importDefault(require("./components/email"));
+const StatisticsByAuthor = require("./components/author");
+const StatisticsByTeam = require("./components/team");
+const StatisticsByScope = require("./components/scope/index");
+const StatisticsByType = require("./components/type");
+const StatisticsByTimestamp = require("./components/timestamp");
+const StatisticsByMonth = require("./components/month/index");
+const StatisticsByWeek = require("./components/weeks");
+const MinMaxCounter = require("./helpers/MinMaxCounter");
+const StatisticsByBeautifulTaskNumbers = require("./components/beautifulTaskNumbers");
+const StatisticsByPR = require("./components/pr");
+const StatisticsByTasks = require("./components/tasks");
+const StatisticsByRelease = require("./components/release");
+const StatisticsByScoring = require("./components/scoring");
+const StatisticsByTaskCodes = require("./components/taskCodes");
+const StatisticsByTaskNumbersDate = require("./components/taskNumbersDate");
+const StatisticsByCompany = require("./components/company");
+const StatisticsByCountry = require("./components/country");
+const StatisticsByAbsence = require("./components/absence");
+const StatisticsByServer = require("./components/server");
+const StatisticsByService = require("./components/service");
+const StatisticsByEmail = require("./components/email");
 class StatisticsByCommits {
     constructor() {
-        this.firstLastCommit = new MinMaxCounter_1.default();
-        this.author = new author_1.default();
-        this.company = new company_1.default();
-        this.country = new country_1.default();
-        this.team = new team_1.default();
-        this.scope = new index_1.default();
-        this.type = new type_1.default();
-        this.timestamp = new timestamp_1.default(); // deprecated
-        this.month = new index_2.default();
-        this.week = new weeks_1.default();
-        this.beautifulTaskNumbers = new beautifulTaskNumbers_1.default();
-        this.pr = new pr_1.default();
-        this.tasks = new tasks_1.default();
-        this.release = new release_1.default();
-        this.scoring = new scoring_1.default();
-        this.taskCodes = new taskCodes_1.default();
-        this.taskNumbersDate = new taskNumbersDate_1.default();
-        this.absence = new absence_1.default();
-        this.server = new server_1.default();
-        this.service = new service_1.default();
-        this.email = new email_1.default();
+        this.firstLastCommit = new MinMaxCounter();
+        this.author = new StatisticsByAuthor();
+        this.company = new StatisticsByCompany();
+        this.country = new StatisticsByCountry();
+        this.team = new StatisticsByTeam();
+        this.scope = new StatisticsByScope();
+        this.type = new StatisticsByType();
+        this.timestamp = new StatisticsByTimestamp(); // deprecated
+        this.month = new StatisticsByMonth();
+        this.week = new StatisticsByWeek();
+        this.beautifulTaskNumbers = new StatisticsByBeautifulTaskNumbers();
+        this.pr = new StatisticsByPR();
+        this.tasks = new StatisticsByTasks();
+        this.release = new StatisticsByRelease();
+        this.scoring = new StatisticsByScoring();
+        this.taskCodes = new StatisticsByTaskCodes();
+        this.taskNumbersDate = new StatisticsByTaskNumbersDate();
+        this.absence = new StatisticsByAbsence();
+        this.server = new StatisticsByServer();
+        this.service = new StatisticsByService();
+        this.email = new StatisticsByEmail();
     }
     clear() {
         this.firstLastCommit.clear();
@@ -149,4 +144,5 @@ class StatisticsByCommits {
     }
 }
 const statisticsByCommits = new StatisticsByCommits();
-exports.default = statisticsByCommits;
+
+module.exports = statisticsByCommits;

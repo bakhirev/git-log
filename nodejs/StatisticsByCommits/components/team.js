@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const PROPERTIES_FOR_SUMMATION = [
     'commits',
     'totalTaskInDay',
@@ -71,4 +69,5 @@ class StatisticsByTeam {
         };
     }
 }
-exports.default = StatisticsByTeam;
+
+module.exports = StatisticsByTeam;

@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class StatisticsByHour {
     constructor(commit) {
         this.commitsByDayAndHour = [];
@@ -19,4 +17,5 @@ class StatisticsByHour {
         ];
     }
 }
-exports.default = StatisticsByHour;
+
+module.exports = StatisticsByHour;

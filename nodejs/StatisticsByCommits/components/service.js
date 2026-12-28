@@ -1,16 +1,14 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByService_instances, _StatisticsByService_updateCommitByService, _StatisticsByService_addCommitByService;
-Object.defineProperty(exports, "__esModule", { value: true });
-const Commit_1 = require("../../Commit");
+const { COMMIT_TYPE } = require("../../Commit");
 const IGNORE_TYPE = new Set([
-    Commit_1.COMMIT_TYPE.MERGE,
-    Commit_1.COMMIT_TYPE.AUTO_MERGE,
-    Commit_1.COMMIT_TYPE.PR_GITLAB,
+    COMMIT_TYPE.MERGE,
+    COMMIT_TYPE.AUTO_MERGE,
+    COMMIT_TYPE.PR_GITLAB,
 ]);
 class StatisticsByService {
     constructor() {
@@ -52,4 +50,5 @@ _StatisticsByService_instances = new WeakSet(), _StatisticsByService_updateCommi
     };
     this.totalInfo.push(this.lastService);
 };
-exports.default = StatisticsByService;
+
+module.exports = StatisticsByService;

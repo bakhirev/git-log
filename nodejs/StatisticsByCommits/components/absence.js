@@ -1,12 +1,10 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByAbsence_instances, _StatisticsByAbsence_update, _StatisticsByAbsence_getTimes, _StatisticsByAbsence_add;
-Object.defineProperty(exports, "__esModule", { value: true });
-const formatter_1 = require("../../formatter");
+const { ONE_DAY } = require("../../formatter");
 class StatisticsByAbsence {
     constructor() {
         _StatisticsByAbsence_instances.add(this);
@@ -41,7 +39,7 @@ class StatisticsByAbsence {
 }
 _StatisticsByAbsence_instances = new WeakSet(), _StatisticsByAbsence_update = function _StatisticsByAbsence_update(from, commit) {
     const to = commit.milliseconds;
-    let duration = ((to - from.milliseconds) / formatter_1.ONE_DAY) - 2;
+    let duration = ((to - from.milliseconds) / ONE_DAY) - 2;
     if (commit.month === 0 && commit.dayInMonth <= 11)
         duration -= 10;
     if (commit.month === 5 && commit.dayInMonth <= 11)
@@ -49,8 +47,8 @@ _StatisticsByAbsence_instances = new WeakSet(), _StatisticsByAbsence_update = fu
     __classPrivateFieldGet(this, _StatisticsByAbsence_instances, "m", _StatisticsByAbsence_add).call(this, commit);
     if (!duration || duration <= 7)
         return;
-    const fromDate = new Date(from.milliseconds + formatter_1.ONE_DAY);
-    const toDate = new Date(to - formatter_1.ONE_DAY);
+    const fromDate = new Date(from.milliseconds + ONE_DAY);
+    const toDate = new Date(to - ONE_DAY);
     this.totalInfo.push({
         author: commit.author,
         duration: Math.round(duration),
@@ -73,4 +71,5 @@ _StatisticsByAbsence_instances = new WeakSet(), _StatisticsByAbsence_update = fu
         timestamp: commit.timestamp,
     });
 };
-exports.default = StatisticsByAbsence;
+
+module.exports = StatisticsByAbsence;

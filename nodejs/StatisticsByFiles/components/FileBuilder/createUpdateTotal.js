@@ -1,8 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.createDirtyFile = createDirtyFile;
-exports.updateDirtyFile = updateDirtyFile;
-exports.updateTotalInfoAboutDirtyFile = updateTotalInfoAboutDirtyFile;
 function createMap(key, value) {
     return new Map(key ? [[key, value ?? 1]] : []);
 }
@@ -110,3 +105,9 @@ function updateTotalInfoAboutDirtyFile(file, middleSalaryInDay) {
     file.removedLinesByAuthor = Object.fromEntries(file.removedLinesByAuthor.entries());
     file.changedLinesByAuthor = Object.fromEntries(file.changedLinesByAuthor.entries());
 }
+
+module.exports = {
+  createDirtyFile,
+  updateDirtyFile,
+  updateTotalInfoAboutDirtyFile,
+};

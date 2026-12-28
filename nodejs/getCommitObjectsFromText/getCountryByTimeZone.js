@@ -1,7 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.default = getCountryByTimeZone;
-const getCountryByDomain_1 = require("./getCountryByDomain");
+const { REF_DOMAIN_COUNTRY, REF_NEW_OLD_DOMAIN } = require("./getCountryByDomain");
 const FAMILY = {
     ru: ['а', 'е', 'и', 'ivan', 'alexan', 'alexe', 'andre', 'anton', 'petr', 'konstan', 'sergey', 'dmitr', 'roman', 'pavel', 'vlad', 'nikol', 'nikita', 'maks', 'oleg', 'denis', 'viktor', 'victor', 'eugen', 'ikhail', 'italy', 'yura', 'igor', 'ov'],
     tr: ['ilmaz', 'aya', 'demir', 'elik', 'ahin', 'ildiz', 'ildirım'],
@@ -149,7 +146,7 @@ function updateLines() {
         LINE[timezone].prev = LINE[(keys[index - 1] || '')]?.countries || [];
         LINE[timezone].next = LINE[(keys[index + 1] || '')]?.countries || [];
         if (!LINE[timezone].title) {
-            LINE[timezone].title = LINE[timezone].countries.map((id) => getCountryByDomain_1.REF_DOMAIN_COUNTRY[id] || id).join(' or ');
+            LINE[timezone].title = LINE[timezone].countries.map((id) => REF_DOMAIN_COUNTRY[id] || id).join(' or ');
         }
     });
 }
@@ -159,23 +156,25 @@ function getCountryByTimeZone(timeZone, domain, name) {
     if (!data)
         return '';
     if (data.countries.length === 1) {
-        return getCountryByDomain_1.REF_DOMAIN_COUNTRY[data.countries[0]];
+        return REF_DOMAIN_COUNTRY[data.countries[0]];
     }
     if (domain && [
         ...data.prev,
         ...data.countries,
         ...data.next,
     ].indexOf(domain) !== -1) {
-        const newDomain = getCountryByDomain_1.REF_NEW_OLD_DOMAIN[domain || ''] || domain;
-        return getCountryByDomain_1.REF_DOMAIN_COUNTRY[newDomain];
+        const newDomain = REF_NEW_OLD_DOMAIN[domain || ''] || domain;
+        return REF_DOMAIN_COUNTRY[newDomain];
     }
     if (name && data.name) {
         const family = name.toLowerCase();
         for (let key in data.name) {
             const hasSuffix = data.name[key].some((text) => family.indexOf(text) !== -1);
             if (hasSuffix)
-                return getCountryByDomain_1.REF_DOMAIN_COUNTRY[key];
+                return REF_DOMAIN_COUNTRY[key];
         }
     }
     return data.title;
 }
+
+module.exports = getCountryByTimeZone;

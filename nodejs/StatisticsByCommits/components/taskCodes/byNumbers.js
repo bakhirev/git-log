@@ -1,12 +1,10 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByTaskNumbers_instances, _StatisticsByTaskNumbers_updateCommit, _StatisticsByTaskNumbers_addNewCommit, _StatisticsByTaskNumbers_getWithoutPeaks, _StatisticsByTaskNumbers_getMiddleValues;
-Object.defineProperty(exports, "__esModule", { value: true });
-const helpers_1 = require("../../helpers");
+const { incrementUniqValues, createUniqValues } = require("../../helpers");
 function getTasksInBacklog(min, max, allTaskNumbers) {
     let tasksInBacklog = 0;
     for (let taskNumber = min; taskNumber < max; taskNumber++) {
@@ -86,15 +84,15 @@ class StatisticsByTaskNumbers {
 _StatisticsByTaskNumbers_instances = new WeakSet(), _StatisticsByTaskNumbers_updateCommit = function _StatisticsByTaskNumbers_updateCommit(statistic, commit) {
     if (statistic.max < commit.taskNumber)
         statistic.max = commit.taskNumber;
-    (0, helpers_1.incrementUniqValues)(statistic.tasks, commit.taskNumber);
-    (0, helpers_1.incrementUniqValues)(statistic.authors, commit.author);
+    incrementUniqValues(statistic.tasks, commit.taskNumber);
+    incrementUniqValues(statistic.authors, commit.author);
 }, _StatisticsByTaskNumbers_addNewCommit = function _StatisticsByTaskNumbers_addNewCommit(commit) {
     this.commits.set(`${commit.year}-${commit.month}`, {
         month: commit.month,
         year: commit.year,
         max: commit.taskNumber,
-        tasks: (0, helpers_1.createUniqValues)(commit.taskNumber),
-        authors: (0, helpers_1.createUniqValues)(commit.author),
+        tasks: createUniqValues(commit.taskNumber),
+        authors: createUniqValues(commit.author),
     });
 }, _StatisticsByTaskNumbers_getWithoutPeaks = function _StatisticsByTaskNumbers_getWithoutPeaks(list) {
     const withoutPeaks = [];
@@ -121,4 +119,5 @@ _StatisticsByTaskNumbers_instances = new WeakSet(), _StatisticsByTaskNumbers_upd
     list.pop();
     return list;
 };
-exports.default = StatisticsByTaskNumbers;
+
+module.exports = StatisticsByTaskNumbers;

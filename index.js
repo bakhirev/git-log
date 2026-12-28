@@ -69,21 +69,21 @@ function getSaveLogCommand(fileName) {
   const wantJson = argv.includes('--json');
   const wantMarkdown = argv.includes('--markdown');
   if (wantJson || wantMarkdown) {
-    const createJsonReport = require('./nodejs/createJsonReport');
+    const { collectReportData, writeJsonReport } = require('./nodejs/createJsonReport');
     const jsonDir = path.resolve('./', DIST_DIR);
-    const reportData = createJsonReport.collectReportData(content);
+    const reportData = collectReportData(content);
 
     if (wantJson) {
       showMessage('json report was be started');
-      createJsonReport.writeJsonReport(reportData, jsonDir);
-      showMessage('json file was be saved');
+      writeJsonReport(reportData, jsonDir);
+      showMessage('json files were saved');
     }
 
     if (wantMarkdown) {
       showMessage('markdown report was be started');
       const { writeMarkdownReport } = require('./nodejs/createMarkdownReport');
       writeMarkdownReport(reportData, jsonDir);
-      showMessage('markdown file was be saved');
+      showMessage('markdown files were saved');
     }
   }
 

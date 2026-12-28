@@ -1,42 +1,6 @@
-"use strict";
-var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
-    if (k2 === undefined) k2 = k;
-    var desc = Object.getOwnPropertyDescriptor(m, k);
-    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
-      desc = { enumerable: true, get: function() { return m[k]; } };
-    }
-    Object.defineProperty(o, k2, desc);
-}) : (function(o, m, k, k2) {
-    if (k2 === undefined) k2 = k;
-    o[k2] = m[k];
-}));
-var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
-    Object.defineProperty(o, "default", { enumerable: true, value: v });
-}) : function(o, v) {
-    o["default"] = v;
-});
-var __importStar = (this && this.__importStar) || (function () {
-    var ownKeys = function(o) {
-        ownKeys = Object.getOwnPropertyNames || function (o) {
-            var ar = [];
-            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
-            return ar;
-        };
-        return ownKeys(o);
-    };
-    return function (mod) {
-        if (mod && mod.__esModule) return mod;
-        var result = {};
-        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
-        __setModuleDefault(result, mod);
-        return result;
-    };
-})();
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.default = getCommitObjectsFromText;
-const getCommitInfo_1 = __importStar(require("./getCommitInfo"));
-const getEmailAuthor_1 = require("./getEmailAuthor");
-const getFileChanges_1 = require("./getFileChanges");
+const { getCommitInfo, clearCache } = require("./getCommitInfo");
+const { clearRenameCache } = require("./getEmailAuthor");
+const { getRawInfo, getInfoFromPath, getNumStatInfo } = require("./getFileChanges");
 function updateLineTotal(commit, line) {
     commit.added += line.addedLines || 0;
     commit.removed += line.removedLines || 0;
@@ -66,18 +30,18 @@ function getCommitObjectsFromText(report) {
             // парсинг файлов формата --raw
             // ":000000 100644 0000000 496d1ef A	.browserlistrc"
             // ":000000 100644 0000000 496d1ef R100	.browserlistrc"
-            const line = (0, getFileChanges_1.getRawInfo)(message);
-            fileChanges = (0, getFileChanges_1.getInfoFromPath)(line.path);
+            const line = getRawInfo(message);
+            fileChanges = getInfoFromPath(line.path);
             fileChanges.action = line.action;
             files.push(fileChanges);
         }
         else if (isNumStatLine(message)) {
             // парсинг файлов формата --num-stat
             // "1	0	.browserlistrc"
-            const line = (0, getFileChanges_1.getNumStatInfo)(message);
+            const line = getNumStatInfo(message);
             fileChanges = files[fileNumIndex];
             if (!fileChanges) {
-                fileChanges = (0, getFileChanges_1.getInfoFromPath)(line.path);
+                fileChanges = getInfoFromPath(line.path);
                 files.push(fileChanges);
             }
             fileNumIndex += 1;
@@ -93,7 +57,7 @@ function getCommitObjectsFromText(report) {
                 commit.fileChanges = files;
             files = [];
             fileNumIndex = 0;
-            commit = (0, getCommitInfo_1.default)(message);
+            commit = getCommitInfo(message);
             // const monday = commit.milliseconds - commit.day * ONE_DAY;
             // if (firstMonday) {
             //   commit.week = Math.floor((firstMonday - monday) / ONE_WEEK);
@@ -105,7 +69,9 @@ function getCommitObjectsFromText(report) {
     }
     if (commit)
         commit.fileChanges = files;
-    (0, getEmailAuthor_1.clearRenameCache)();
-    (0, getCommitInfo_1.clearCache)();
+    clearRenameCache();
+    clearCache();
     return commits;
 }
+
+module.exports = getCommitObjectsFromText;

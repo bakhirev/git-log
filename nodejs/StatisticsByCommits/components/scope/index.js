@@ -1,17 +1,12 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
 var _StatisticsByScope_instances, _StatisticsByScope_updateCommit, _StatisticsByScope_addNewCommit;
-Object.defineProperty(exports, "__esModule", { value: true });
-const ApplicationConfig_1 = __importDefault(require("../../../ApplicationConfig"));
-const helpers_1 = require("../../helpers");
-const byAuthor_1 = __importDefault(require("./byAuthor"));
+const applicationConfig = require("../../../ApplicationConfig");
+const { getDaysBetween, incrementMap, createMap } = require("../../helpers");
+const StatisticsByAuthors = require("./byAuthor");
 class StatisticsByScope {
     constructor() {
         _StatisticsByScope_instances.add(this);
@@ -34,7 +29,7 @@ class StatisticsByScope {
         }
     }
     updateTotalInfo() {
-        const middleSalaryInDay = ApplicationConfig_1.default.getMiddleSalaryInDay();
+        const middleSalaryInDay = applicationConfig.getMiddleSalaryInDay();
         this.totalInfo = Array.from(this.commits.values())
             .filter((dot) => dot.commits > 5)
             .map((item) => {
@@ -46,7 +41,7 @@ class StatisticsByScope {
                 lastCommit: item.lastCommit,
                 totalDaysWorked: item.days.size,
                 totalDaysWorkedByAuthor,
-                totalDays: (0, helpers_1.getDaysBetween)(item.firstCommit, item.lastCommit),
+                totalDays: getDaysBetween(item.firstCommit, item.lastCommit),
                 totalTasks: item.tasks.size,
                 totalAuthors,
                 tasks: Array.from(item.tasks),
@@ -68,8 +63,8 @@ _StatisticsByScope_instances = new WeakSet(), _StatisticsByScope_updateCommit = 
     statistic.days.add(commit.timestamp);
     if (commit.task)
         statistic.tasks.add(commit.task);
-    (0, helpers_1.incrementMap)(statistic.types, commit.type);
-    (0, helpers_1.incrementMap)(statistic.companies, commit.company);
+    incrementMap(statistic.types, commit.type);
+    incrementMap(statistic.companies, commit.company);
     statistic.authors.addCommit(commit);
 }, _StatisticsByScope_addNewCommit = function _StatisticsByScope_addNewCommit(commit) {
     this.commits.set(commit.scope, {
@@ -79,9 +74,10 @@ _StatisticsByScope_instances = new WeakSet(), _StatisticsByScope_updateCommit = 
         lastCommit: commit.milliseconds,
         days: new Set([commit.timestamp]),
         tasks: new Set(commit.task ? [commit.task] : []),
-        types: (0, helpers_1.createMap)(commit.type),
-        companies: (0, helpers_1.createMap)(commit.company),
-        authors: new byAuthor_1.default(commit),
+        types: createMap(commit.type),
+        companies: createMap(commit.company),
+        authors: new StatisticsByAuthors(commit),
     });
 };
-exports.default = StatisticsByScope;
+
+module.exports = StatisticsByScope;

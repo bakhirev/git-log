@@ -1,12 +1,5 @@
-"use strict";
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.clearRenameCache = clearRenameCache;
-exports.default = getEmailAuthor;
-const getInfoFromEmail_1 = __importDefault(require("./getInfoFromEmail"));
-const getCountryByTimeZone_1 = __importDefault(require("./getCountryByTimeZone"));
+const getInfoFromNameAndEmail = require("./getInfoFromEmail");
+const getCountryByTimeZone = require("./getCountryByTimeZone");
 const cacheByAuthorId = new Map();
 const cacheByAuthor = new Map();
 const cacheByEmail = new Map();
@@ -37,7 +30,7 @@ function getEmailAuthor(parts, timezone) {
     const key = `${author}>${email}`;
     let data = cacheForCompany.get(key);
     if (!data) {
-        data = (0, getInfoFromEmail_1.default)(author, email);
+        data = getInfoFromNameAndEmail(author, email);
         cacheForCompany.set(key, data);
     }
     const { company, domain, device, emailType, } = data;
@@ -45,7 +38,7 @@ function getEmailAuthor(parts, timezone) {
     const countryKey = `${author}>${timezone}`;
     let country = cacheForCountry.get(countryKey);
     if (!country) {
-        country = (0, getCountryByTimeZone_1.default)(timezone, domain, author);
+        country = getCountryByTimeZone(timezone, domain, author);
         cacheForCountry.set(key, data);
     }
     const authorEmail = cacheByAuthorEmail.get(key);
@@ -90,3 +83,8 @@ function getEmailAuthor(parts, timezone) {
         country,
     };
 }
+
+module.exports = {
+  getEmailAuthor,
+  clearRenameCache,
+};

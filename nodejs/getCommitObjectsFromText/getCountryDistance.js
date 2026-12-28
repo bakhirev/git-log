@@ -1,8 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.getVpnList = getVpnList;
-exports.getTravels = getTravels;
-const formatter_1 = require("../formatter");
+const { ONE_DAY } = require("../formatter");
 const BY_X = {
     '-12:00': 1,
     '-11:00': 2,
@@ -53,7 +49,7 @@ function getVpnList(countries) {
         const next = countries[i + 2];
         if (!to || !next)
             continue;
-        const isFast = (next?.from - to?.from) < formatter_1.ONE_DAY;
+        const isFast = (next?.from - to?.from) < ONE_DAY;
         const isThisPlace = from.fromTimezone === next.fromTimezone;
         if (isFast && isThisPlace) {
             vpn.set(to.title, to.fromTimestamp);
@@ -82,3 +78,8 @@ function getTravels(countries, vpnList) {
     }
     return (path.length <= 1) ? null : path;
 }
+
+module.exports = {
+  getVpnList,
+  getTravels,
+};

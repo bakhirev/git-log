@@ -1,6 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.default = getReleaseAndPR;
 function getReleaseAndPR(task, statisticsByCommits, dateMerge) {
     if (!task)
         return [];
@@ -28,3 +25,5 @@ function getReleaseAndPR(task, statisticsByCommits, dateMerge) {
     });
     return releaseAndPR.reverse();
 }
+
+module.exports = getReleaseAndPR;

@@ -1,13 +1,11 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByTasks_instances, _StatisticsByTasks_updateCommit, _StatisticsByTasks_addNewCommit;
-Object.defineProperty(exports, "__esModule", { value: true });
-const Math_1 = require("../../Math");
-const getClearTaskMessage_1 = require("../helpers/getClearTaskMessage");
+const { getDaysFromTo } = require("../../Math");
+const getClearTaskMessage = require("../helpers/getClearTaskMessage");
 class StatisticsByTasks {
     constructor() {
         _StatisticsByTasks_instances.add(this);
@@ -43,7 +41,7 @@ class StatisticsByTasks {
             const types = Array.from(item.types.values());
             const taskDescription = [];
             const commits = item.commits.map((commit) => {
-                const description = (0, getClearTaskMessage_1.getClearTaskMessage)(commit.message, item.task, types, scope);
+                const description = getClearTaskMessage(commit.message, item.task, types, scope);
                 taskDescription.push(description);
                 return {
                     milliseconds: commit.milliseconds,
@@ -64,7 +62,7 @@ class StatisticsByTasks {
                 types,
                 firstCommit,
                 lastCommit,
-                totalDays: (0, Math_1.getDaysFromTo)(firstCommit, lastCommit),
+                totalDays: getDaysFromTo(firstCommit, lastCommit),
                 totalDaysWorked: item.days.size,
                 totalDaysInBacklog: 1,
                 milliseconds,
@@ -109,4 +107,5 @@ _StatisticsByTasks_instances = new WeakSet(), _StatisticsByTasks_updateCommit = 
         milliseconds: new Set([commit.milliseconds]),
     });
 };
-exports.default = StatisticsByTasks;
+
+module.exports = StatisticsByTasks;

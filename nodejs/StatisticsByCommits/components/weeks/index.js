@@ -1,16 +1,11 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
 var _StatisticsByWeek_instances, _StatisticsByWeek_updateCommit, _StatisticsByWeek_addNewCommit;
-Object.defineProperty(exports, "__esModule", { value: true });
-const ApplicationConfig_1 = __importDefault(require("../../../ApplicationConfig"));
-const common_1 = __importDefault(require("./common"));
+const applicationConfig = require("../../../ApplicationConfig");
+const StatisticsByWeekCommon = require("./common");
 class StatisticsByWeek {
     constructor() {
         _StatisticsByWeek_instances.add(this);
@@ -34,7 +29,7 @@ class StatisticsByWeek {
         }
     }
     updateTotalInfo() {
-        const workDaysNumber = ApplicationConfig_1.default.config?.workDays?.filter?.((v) => v)?.length || 5;
+        const workDaysNumber = applicationConfig.config?.workDays?.filter?.((v) => v)?.length || 5;
         this.totalInfo = Array.from(this.commits.values())
             .map((statistic, weekIndex) => {
             const common = statistic.common.getTotalInfo(workDaysNumber);
@@ -73,13 +68,14 @@ _StatisticsByWeek_instances = new WeakSet(), _StatisticsByWeek_updateCommit = fu
         byAuthor.update(commit);
     }
     else {
-        statistic.authors.set(commit.author, new common_1.default(commit));
+        statistic.authors.set(commit.author, new StatisticsByWeekCommon(commit));
     }
 }, _StatisticsByWeek_addNewCommit = function _StatisticsByWeek_addNewCommit(commit) {
     this.commits.set(commit.week, {
         week: commit.week,
-        common: new common_1.default(commit),
-        authors: commit.author ? new Map([[commit.author, new common_1.default(commit)]]) : new Map(),
+        common: new StatisticsByWeekCommon(commit),
+        authors: commit.author ? new Map([[commit.author, new StatisticsByWeekCommon(commit)]]) : new Map(),
     });
 };
-exports.default = StatisticsByWeek;
+
+module.exports = StatisticsByWeek;

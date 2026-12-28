@@ -4,7 +4,7 @@ const TEXT = `
           {index}) {company} provided {totalAuthors} employees from {from} to {to}
           ({totalDays} days on this project, {totalDaysWorked} days with commits).
           They closed {totalTasks} tasks. The average task size was {linesInTask} lines.
-          Current status "{status}". Details by author: {authors} Details by departments: {taskCodes}`;
+          Current status "{status}". Details by author:{authors}Details by departments:{taskCodes}`;
 
 function modifyCompany(data) {
   return getItems(data).map((item, index) => {
@@ -25,8 +25,8 @@ function modifyCompany(data) {
       from: formatDate(item.from),
       to: formatDate(item.to),
       status: item.isActive ? 'still active' : 'no longer active',
-      authors: `\n${authors}\n`,
-      taskCodes: `\n${taskCodes}\n`,
+      authors: authors ? `\n${authors}\n` : '\n',
+      taskCodes: taskCodes ? `\n${taskCodes}\n` : '\n',
       index: index + 1,
     }).string(TEXT);
   }).join('\n');

@@ -1,13 +1,11 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByRelease_instances, _StatisticsByRelease_updateDateInRelease, _StatisticsByRelease_updatePRInRelease, _StatisticsByRelease_addReleaseForBB, _StatisticsByRelease_addRelease;
-Object.defineProperty(exports, "__esModule", { value: true });
-const Commit_1 = require("../../Commit");
-const Math_1 = require("../../Math");
+const { COMMIT_TYPE } = require("../../Commit");
+const { getDaysFromTo } = require("../../Math");
 class StatisticsByRelease {
     constructor() {
         _StatisticsByRelease_instances.add(this);
@@ -22,7 +20,7 @@ class StatisticsByRelease {
         this.lastPrList = [];
     }
     addCommit(commit) {
-        if (commit.commitType === Commit_1.COMMIT_TYPE.AUTO_MERGE) {
+        if (commit.commitType === COMMIT_TYPE.AUTO_MERGE) {
             if (this.release[commit.branch]) {
                 __classPrivateFieldGet(this, _StatisticsByRelease_instances, "m", _StatisticsByRelease_updateDateInRelease).call(this, commit.branch, commit);
             }
@@ -30,7 +28,7 @@ class StatisticsByRelease {
                 __classPrivateFieldGet(this, _StatisticsByRelease_instances, "m", _StatisticsByRelease_addReleaseForBB).call(this, commit);
             }
         }
-        else if (commit.commitType === Commit_1.COMMIT_TYPE.PR_GITHUB) {
+        else if (commit.commitType === COMMIT_TYPE.PR_GITHUB) {
             if (!this.release[commit.toBranch])
                 __classPrivateFieldGet(this, _StatisticsByRelease_instances, "m", _StatisticsByRelease_addRelease).call(this, commit.toBranch, commit);
             if (!this.release[commit.toBranch])
@@ -38,7 +36,7 @@ class StatisticsByRelease {
             __classPrivateFieldGet(this, _StatisticsByRelease_instances, "m", _StatisticsByRelease_updateDateInRelease).call(this, commit.toBranch, commit);
             __classPrivateFieldGet(this, _StatisticsByRelease_instances, "m", _StatisticsByRelease_updatePRInRelease).call(this, commit.toBranch, commit);
         }
-        else if (commit.commitType === Commit_1.COMMIT_TYPE.PR_BITBUCKET) {
+        else if (commit.commitType === COMMIT_TYPE.PR_BITBUCKET) {
             this.lastPrList.push(commit.prId);
         }
     }
@@ -52,7 +50,7 @@ class StatisticsByRelease {
                 const pr = statisticsByPR.totalInfoByName.get(prId);
                 if (!pr)
                     return;
-                pr.daysAwaitRelease = (0, Math_1.getDaysFromTo)(pr.dateMerge, item.dateMerge);
+                pr.daysAwaitRelease = getDaysFromTo(pr.dateMerge, item.dateMerge);
                 const task = statisticsByTasks.totalInfoByName.get(pr.task);
                 if (!task)
                     return;
@@ -60,7 +58,7 @@ class StatisticsByRelease {
             });
             item.totalPR = item.prIds.length;
             if (prev) {
-                prev.daysAwaitNextRelease = (0, Math_1.getDaysFromTo)(prev.dateMerge, item.dateCreate);
+                prev.daysAwaitNextRelease = getDaysFromTo(prev.dateMerge, item.dateCreate);
             }
             prev = item;
             return item;
@@ -75,7 +73,7 @@ _StatisticsByRelease_instances = new WeakSet(), _StatisticsByRelease_updateDateI
     statistic.to.dayInMonth = commit.dayInMonth;
     statistic.to.year = commit.year;
     statistic.to.timestamp = commit.timestamp;
-    const delayInDays = (0, Math_1.getDaysFromTo)(statistic.dateCreate, statistic.dateMerge);
+    const delayInDays = getDaysFromTo(statistic.dateCreate, statistic.dateMerge);
     statistic.delayInDays = (delayInDays > 1 ? (delayInDays - 1) : 0) || statistic.delayInDays;
 }, _StatisticsByRelease_updatePRInRelease = function _StatisticsByRelease_updatePRInRelease(branch, commit) {
     const statistic = this.release[branch];
@@ -119,4 +117,5 @@ _StatisticsByRelease_instances = new WeakSet(), _StatisticsByRelease_updateDateI
     };
     return true;
 };
-exports.default = StatisticsByRelease;
+
+module.exports = StatisticsByRelease;

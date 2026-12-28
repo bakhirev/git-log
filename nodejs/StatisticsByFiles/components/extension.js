@@ -1,11 +1,9 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _FileGripByExtension_instances, _FileGripByExtension_updateFile, _FileGripByExtension_addNewFile;
-Object.defineProperty(exports, "__esModule", { value: true });
 const IGNORE_LIST = new Set([
     '.eslintrc',
     '.gitignore',
@@ -56,4 +54,5 @@ _FileGripByExtension_instances = new WeakSet(), _FileGripByExtension_updateFile 
         removedFiles: file.action === 'D' ? 1 : 0,
     });
 };
-exports.default = FileGripByExtension;
+
+module.exports = FileGripByExtension;

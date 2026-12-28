@@ -5,12 +5,20 @@ const { collectReportData } = require('./createJsonReport');
 const modifyMd = require('./mdModifier');
 
 function writeMarkdownReport(reportData, outputDir) {
-  const markdown = modifyMd(
+  const mdDir = path.join(outputDir, 'md');
+  fs.rmSync(mdDir, { recursive: true, force: true });
+  fs.mkdirSync(mdDir, { recursive: true });
+
+  const files = modifyMd(
     reportData.modifiedCommitsJson,
     reportData.modifiedFilesJson,
   );
 
-  fs.writeFileSync(path.join(outputDir, 'report.md'), markdown);
+  Object.entries(files).forEach(([fileName, markdown]) => {
+    const safeName = path.basename(fileName);
+    if (!safeName || safeName === '.' || safeName === '..') return;
+    fs.writeFileSync(path.join(mdDir, safeName), markdown);
+  });
 }
 
 function createMarkdownReport(logText, outputDir) {
@@ -19,5 +27,7 @@ function createMarkdownReport(logText, outputDir) {
   return reportData;
 }
 
-module.exports = createMarkdownReport;
-module.exports.writeMarkdownReport = writeMarkdownReport;
+module.exports = {
+  createMarkdownReport,
+  writeMarkdownReport,
+};

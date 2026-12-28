@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const PROPERTIES = [
     { property: 'totalDays', sort: 1 },
     { property: 'totalDaysWithCommits', sort: 1 },
@@ -91,4 +89,5 @@ class StatisticsByScoring {
         });
     }
 }
-exports.default = StatisticsByScoring;
+
+module.exports = StatisticsByScoring;

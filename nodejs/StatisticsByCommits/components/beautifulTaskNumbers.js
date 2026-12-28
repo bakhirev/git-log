@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const BEAUTIFUL_NUMBERS = new Set(['1234', '12345', '123456', '1234567', '12345678']);
 function createDefaultBeautifulNumbers() {
     for (let size = 3; size < 7; size++) {
@@ -32,4 +30,5 @@ class StatisticsByBeautifulTaskNumbers {
         this.totalInfoByName.set(commit.author, statistic);
     }
 }
-exports.default = StatisticsByBeautifulTaskNumbers;
+
+module.exports = StatisticsByBeautifulTaskNumbers;

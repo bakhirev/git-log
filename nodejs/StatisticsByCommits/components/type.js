@@ -1,12 +1,10 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByType_instances, _StatisticsByType_updateCommitByType, _StatisticsByType_addCommitByType;
-Object.defineProperty(exports, "__esModule", { value: true });
-const Math_1 = require("../../Math");
+const { increment, createIncrement } = require("../../Math");
 class StatisticsByType {
     constructor() {
         _StatisticsByType_instances.add(this);
@@ -46,20 +44,21 @@ _StatisticsByType_instances = new WeakSet(), _StatisticsByType_updateCommitByTyp
     statistic.commits += 1;
     statistic.days.set(commit.timestamp, true);
     statistic.tasks.set(commit.task, true);
-    (0, Math_1.increment)(statistic.commitsByAuthors, commit.author);
+    increment(statistic.commitsByAuthors, commit.author);
     if (!statistic.daysByAuthors[commit.author])
         statistic.daysByAuthors[commit.author] = {};
-    (0, Math_1.increment)(statistic.daysByAuthors[commit.author], commit.timestamp);
+    increment(statistic.daysByAuthors[commit.author], commit.timestamp);
 }, _StatisticsByType_addCommitByType = function _StatisticsByType_addCommitByType(commit) {
     this.commits[commit.type] = {
         type: commit.type,
         commits: 1,
         days: new Map([[commit.timestamp, true]]),
         tasks: new Map([[commit.task, true]]),
-        commitsByAuthors: (0, Math_1.createIncrement)(commit.author, true),
+        commitsByAuthors: createIncrement(commit.author, true),
         daysByAuthors: {
-            [commit.author]: (0, Math_1.createIncrement)(commit.timestamp, true),
+            [commit.author]: createIncrement(commit.timestamp, true),
         },
     };
 };
-exports.default = StatisticsByType;
+
+module.exports = StatisticsByType;

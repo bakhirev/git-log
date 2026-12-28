@@ -1,7 +1,5 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-const Math_1 = require("../../Math");
-const getClearTaskMessage_1 = require("../helpers/getClearTaskMessage");
+const { getDaysFromTo } = require("../../Math");
+const getClearTaskMessage = require("../helpers/getClearTaskMessage");
 function getIndexAfterMerge(milliseconds, dateMerge) {
     return milliseconds.findIndex((millisecond) => millisecond > dateMerge);
 }
@@ -27,7 +25,7 @@ class StatisticsByPR {
     addCommit(commit) {
         if (!commit.prId)
             return;
-        const message = (0, getClearTaskMessage_1.getClearTaskMessage)(commit.message, commit.task, [commit.type], [commit.scope]);
+        const message = getClearTaskMessage(commit.message, commit.task, [commit.type], [commit.scope]);
         this.totalInfo.push({
             prId: commit.prId,
             prExternalId: commit.prExternalId,
@@ -56,7 +54,7 @@ class StatisticsByPR {
             item.dateCreate = task.lastCommit < item.dateMerge
                 ? task.lastCommit
                 : getCommitDateBeforePR(task.milliseconds, item.dateMerge);
-            item.daysInReview = (0, Math_1.getDaysFromTo)(item.dateCreate, item.dateMerge, 1);
+            item.daysInReview = getDaysFromTo(item.dateCreate, item.dateMerge, 1);
             task.prIds.push(item.prId);
             item.types = task.types;
             item.scope = task.scope;
@@ -64,13 +62,14 @@ class StatisticsByPR {
             if (prevPrId) {
                 const prevPr = this.totalInfoByName.get(prevPrId);
                 const firstWorkDay = getCommitDateAfterPR(task.milliseconds, prevPr.dateMerge);
-                item.daysWorkOnTask = (0, Math_1.getDaysFromTo)(firstWorkDay, item.dateCreate);
+                item.daysWorkOnTask = getDaysFromTo(firstWorkDay, item.dateCreate);
             }
             else {
-                item.daysWorkOnTask = (0, Math_1.getDaysFromTo)(task.firstCommit, item.dateCreate);
+                item.daysWorkOnTask = getDaysFromTo(task.firstCommit, item.dateCreate);
             }
         });
         this.totalInfo.sort((itemA, itemB) => itemB.dateMerge - itemA.dateMerge);
     }
 }
-exports.default = StatisticsByPR;
+
+module.exports = StatisticsByPR;

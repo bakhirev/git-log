@@ -1,0 +1,380 @@
+[
+  {
+    "author": "Albert Einstein",
+    "duration": 14,
+    "from": {
+      "milliseconds": 1712751496000,
+      "year": 2024,
+      "month": 3,
+      "day": 10,
+      "timestamp": "2024-04-09"
+    },
+    "to": {
+      "milliseconds": 1713964510000,
+      "year": 2024,
+      "month": 3,
+      "day": 24,
+      "timestamp": "2024-04-25"
+    }
+  },
+  {
+    "author": "Maria Curie",
+    "duration": 8,
+    "from": {
+      "milliseconds": 1702747668000,
+      "year": 2023,
+      "month": 11,
+      "day": 16,
+      "timestamp": "2023-12-15"
+    },
+    "to": {
+      "milliseconds": 1703421972000,
+      "year": 2023,
+      "month": 11,
+      "day": 24,
+      "timestamp": "2023-12-25"
+    }
+  },
+  {
+    "author": "Niels Bohr",
+    "duration": 17,
+    "from": {
+      "milliseconds": 1699103042000,
+      "year": 2023,
+      "month": 10,
+      "day": 4,
+      "timestamp": "2023-11-03"
+    },
+    "to": {
+      "milliseconds": 1700604276000,
+      "year": 2023,
+      "month": 10,
+      "day": 22,
+      "timestamp": "2023-11-23"
+    }
+  },
+  {
+    "author": "Maria Curie",
+    "duration": 143,
+    "from": {
+      "milliseconds": 1683811993000,
+      "year": 2023,
+      "month": 4,
+      "day": 11,
+      "timestamp": "2023-05-10"
+    },
+    "to": {
+      "milliseconds": 1696148058000,
+      "year": 2023,
+      "month": 9,
+      "day": 1,
+      "timestamp": "2023-10-02"
+    }
+  },
+  {
+    "author": "Niels Bohr",
+    "duration": 9,
+    "from": {
+      "milliseconds": 1690038753000,
+      "year": 2023,
+      "month": 6,
+      "day": 22,
+      "timestamp": "2023-07-21"
+    },
+    "to": {
+      "milliseconds": 1690802276000,
+      "year": 2023,
+      "month": 6,
+      "day": 31,
+      "timestamp": "2023-08-01"
+    }
+  },
+  {
+    "author": "Albert Einstein",
+    "duration": 15,
+    "from": {
+      "milliseconds": 1687007998000,
+      "year": 2023,
+      "month": 5,
+      "day": 17,
+      "timestamp": "2023-06-16"
+    },
+    "to": {
+      "milliseconds": 1688282545000,
+      "year": 2023,
+      "month": 6,
+      "day": 2,
+      "timestamp": "2023-07-03"
+    }
+  },
+  {
+    "author": "Niels Bohr",
+    "duration": 13,
+    "from": {
+      "milliseconds": 1681412899000,
+      "year": 2023,
+      "month": 3,
+      "day": 13,
+      "timestamp": "2023-04-12"
+    },
+    "to": {
+      "milliseconds": 1682516342000,
+      "year": 2023,
+      "month": 3,
+      "day": 26,
+      "timestamp": "2023-04-27"
+    }
+  },
+  {
+    "author": "Niels Bohr",
+    "duration": 35,
+    "from": {
+      "milliseconds": 1672149991000,
+      "year": 2022,
+      "month": 11,
+      "day": 27,
+      "timestamp": "2022-12-26"
+    },
+    "to": {
+      "milliseconds": 1675178438000,
+      "year": 2023,
+      "month": 0,
+      "day": 31,
+      "timestamp": "2023-02-01"
+    }
+  },
+  {
+    "author": "Albert Einstein",
+    "duration": 18,
+    "from": {
+      "milliseconds": 1672229497000,
+      "year": 2022,
+      "month": 11,
+      "day": 28,
+      "timestamp": "2022-12-27"
+    },
+    "to": {
+      "milliseconds": 1673767112000,
+      "year": 2023,
+      "month": 0,
+      "day": 15,
+      "timestamp": "2023-01-16"
+    }
+  },
+  {
+    "author": "Max Ludwig Planck",
+    "duration": 16,
+    "from": {
+      "milliseconds": 1661600557000,
+      "year": 2022,
+      "month": 7,
+      "day": 27,
+      "timestamp": "2022-08-26"
+    },
+    "to": {
+      "milliseconds": 1662990964000,
+      "year": 2022,
+      "month": 8,
+      "day": 12,
+      "timestamp": "2022-09-13"
+    }
+  },
+  {
+    "author": "Niels Bohr",
+    "duration": 8,
+    "from": {
+      "milliseconds": 1661006106000,
+      "year": 2022,
+      "month": 7,
+      "day": 20,
+      "timestamp": "2022-08-19"
+    },
+    "to": {
+      "milliseconds": 1661683710000,
+      "year": 2022,
+      "month": 7,
+      "day": 28,
+      "timestamp": "2022-08-29"
+    }
+  },
+  {
+    "author": "Max Ludwig Planck",
+    "duration": 15,
+    "from": {
+      "milliseconds": 1659442302000,
+      "year": 2022,
+      "month": 7,
+      "day": 2,
+      "timestamp": "2022-08-01"
+    },
+    "to": {
+      "milliseconds": 1660722280000,
+      "year": 2022,
+      "month": 7,
+      "day": 17,
+      "timestamp": "2022-08-18"
+    }
+  },
+  {
+    "author": "Leo Landau",
+    "duration": 12,
+    "from": {
+      "milliseconds": 1659616498000,
+      "year": 2022,
+      "month": 7,
+      "day": 4,
+      "timestamp": "2022-08-03"
+    },
+    "to": {
+      "milliseconds": 1660637330000,
+      "year": 2022,
+      "month": 7,
+      "day": 16,
+      "timestamp": "2022-08-17"
+    }
+  },
+  {
+    "author": "Max Ludwig Planck",
+    "duration": 10,
+    "from": {
+      "milliseconds": 1654249671000,
+      "year": 2022,
+      "month": 5,
+      "day": 3,
+      "timestamp": "2022-06-02"
+    },
+    "to": {
+      "milliseconds": 1655106887000,
+      "year": 2022,
+      "month": 5,
+      "day": 13,
+      "timestamp": "2022-06-14"
+    }
+  },
+  {
+    "author": "Max Ludwig Planck",
+    "duration": 8,
+    "from": {
+      "milliseconds": 1651049576000,
+      "year": 2022,
+      "month": 3,
+      "day": 27,
+      "timestamp": "2022-04-26"
+    },
+    "to": {
+      "milliseconds": 1651732657000,
+      "year": 2022,
+      "month": 4,
+      "day": 5,
+      "timestamp": "2022-05-06"
+    }
+  },
+  {
+    "author": "Leo Landau",
+    "duration": 10,
+    "from": {
+      "milliseconds": 1650730342000,
+      "year": 2022,
+      "month": 3,
+      "day": 23,
+      "timestamp": "2022-04-22"
+    },
+    "to": {
+      "milliseconds": 1651570306000,
+      "year": 2022,
+      "month": 4,
+      "day": 3,
+      "timestamp": "2022-05-04"
+    }
+  },
+  {
+    "author": "Albert Einstein",
+    "duration": 15,
+    "from": {
+      "milliseconds": 1648889600000,
+      "year": 2022,
+      "month": 3,
+      "day": 2,
+      "timestamp": "2022-04-01"
+    },
+    "to": {
+      "milliseconds": 1650186153000,
+      "year": 2022,
+      "month": 3,
+      "day": 17,
+      "timestamp": "2022-04-18"
+    }
+  },
+  {
+    "author": "Niels Bohr",
+    "duration": 14,
+    "from": {
+      "milliseconds": 1643288939000,
+      "year": 2022,
+      "month": 0,
+      "day": 27,
+      "timestamp": "2022-01-26"
+    },
+    "to": {
+      "milliseconds": 1644503140000,
+      "year": 2022,
+      "month": 1,
+      "day": 10,
+      "timestamp": "2022-02-11"
+    }
+  },
+  {
+    "author": "Albert Einstein",
+    "duration": 8,
+    "from": {
+      "milliseconds": 1633183989000,
+      "year": 2021,
+      "month": 9,
+      "day": 2,
+      "timestamp": "2021-10-01"
+    },
+    "to": {
+      "milliseconds": 1633863699000,
+      "year": 2021,
+      "month": 9,
+      "day": 10,
+      "timestamp": "2021-10-11"
+    }
+  },
+  {
+    "author": "Leo Landau",
+    "duration": 9,
+    "from": {
+      "milliseconds": 1632492729000,
+      "year": 2021,
+      "month": 8,
+      "day": 24,
+      "timestamp": "2021-09-23"
+    },
+    "to": {
+      "milliseconds": 1633247338000,
+      "year": 2021,
+      "month": 9,
+      "day": 3,
+      "timestamp": "2021-10-04"
+    }
+  },
+  {
+    "author": "Albert Einstein",
+    "duration": 8,
+    "from": {
+      "milliseconds": 1629540225000,
+      "year": 2021,
+      "month": 7,
+      "day": 21,
+      "timestamp": "2021-08-20"
+    },
+    "to": {
+      "milliseconds": 1630229843000,
+      "year": 2021,
+      "month": 7,
+      "day": 29,
+      "timestamp": "2021-08-30"
+    }
+  }
+]

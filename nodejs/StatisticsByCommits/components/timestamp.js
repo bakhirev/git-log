@@ -1,23 +1,18 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
 var _StatisticsByTimestamp_instances, _StatisticsByTimestamp_updateCommitByTimestamp, _StatisticsByTimestamp_getDefaultCommitByTimestamp, _StatisticsByTimestamp_getTotalInfo, _StatisticsByTimestamp_getWeekendPaymentByAuthor;
-Object.defineProperty(exports, "__esModule", { value: true });
-const ApplicationConfig_1 = __importDefault(require("../../ApplicationConfig"));
-const Math_1 = require("../../Math");
-const MinMaxCounter_1 = __importDefault(require("../helpers/MinMaxCounter"));
+const applicationConfig = require("../../ApplicationConfig");
+const { increment } = require("../../Math");
+const MinMaxCounter = require("../helpers/MinMaxCounter");
 function getEmptyTotalInfo() {
     return {
         allCommitsByTimestamp: [],
-        commitsByTimestampCounter: new MinMaxCounter_1.default(),
-        changesByTimestampCounter: new MinMaxCounter_1.default(),
-        tasksByTimestampCounter: new MinMaxCounter_1.default(),
+        commitsByTimestampCounter: new MinMaxCounter(),
+        changesByTimestampCounter: new MinMaxCounter(),
+        tasksByTimestampCounter: new MinMaxCounter(),
         workByDay: [],
         weekendPayment: 0,
     };
@@ -72,7 +67,7 @@ class StatisticsByTimestamp {
 _StatisticsByTimestamp_instances = new WeakSet(), _StatisticsByTimestamp_updateCommitByTimestamp = function _StatisticsByTimestamp_updateCommitByTimestamp(statistic, commit) {
     statistic.commits += 1;
     statistic.addedAndChanges += commit.added + commit.changes;
-    (0, Math_1.increment)(statistic.tasks, commit.task);
+    increment(statistic.tasks, commit.task);
     if (!statistic.tasksByAuthor[commit.author]) {
         statistic.tasksByAuthor[commit.author] = {};
     }
@@ -100,9 +95,9 @@ _StatisticsByTimestamp_instances = new WeakSet(), _StatisticsByTimestamp_updateC
     };
 }, _StatisticsByTimestamp_getTotalInfo = function _StatisticsByTimestamp_getTotalInfo(uniqCommitsByTimestamp) {
     const allCommitsByTimestamp = Array.from(uniqCommitsByTimestamp.values());
-    const commitsCounter = new MinMaxCounter_1.default();
-    const changesCounter = new MinMaxCounter_1.default();
-    const tasksCounter = new MinMaxCounter_1.default();
+    const commitsCounter = new MinMaxCounter();
+    const changesCounter = new MinMaxCounter();
+    const tasksCounter = new MinMaxCounter();
     const workByDay = (new Array(7)).fill(0);
     allCommitsByTimestamp.forEach((current) => {
         current.tasksInDay = Object.keys(current.tasks).length;
@@ -122,10 +117,11 @@ _StatisticsByTimestamp_instances = new WeakSet(), _StatisticsByTimestamp_updateC
 }, _StatisticsByTimestamp_getWeekendPaymentByAuthor = function _StatisticsByTimestamp_getWeekendPaymentByAuthor(statistic, statisticsByAuthor) {
     if (!statisticsByAuthor || statisticsByAuthor.isStaff)
         return 0;
-    const salaryInMonth = ApplicationConfig_1.default.getMiddleSalaryInMonth();
+    const salaryInMonth = applicationConfig.getMiddleSalaryInMonth();
     const salaryInDay = (salaryInMonth / 22) * 2;
     const saturday = statistic.workByDay[5] * salaryInDay;
     const sunday = statistic.workByDay[6] * salaryInDay;
     return saturday + sunday;
 };
-exports.default = StatisticsByTimestamp;
+
+module.exports = StatisticsByTimestamp;

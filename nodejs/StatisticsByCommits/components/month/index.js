@@ -1,16 +1,11 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
 var _StatisticsByMonth_instances, _StatisticsByMonth_getKey, _StatisticsByMonth_updateCommit, _StatisticsByMonth_addNewCommit;
-Object.defineProperty(exports, "__esModule", { value: true });
-const day_1 = __importDefault(require("./day"));
-const helpers_1 = require("../../helpers");
+const StatisticsByDay = require("./day");
+const { incrementUniqValues, createUniqValues } = require("../../helpers");
 class StatisticsByMonth {
     constructor() {
         _StatisticsByMonth_instances.add(this);
@@ -61,8 +56,8 @@ class StatisticsByMonth {
 _StatisticsByMonth_instances = new WeakSet(), _StatisticsByMonth_getKey = function _StatisticsByMonth_getKey(commit) {
     return `${commit.year}-${commit.month}`;
 }, _StatisticsByMonth_updateCommit = function _StatisticsByMonth_updateCommit(statistic, commit) {
-    (0, helpers_1.incrementUniqValues)(statistic.usersNumber, commit.author);
-    (0, helpers_1.incrementUniqValues)(statistic.tasksNumber, commit.task);
+    incrementUniqValues(statistic.usersNumber, commit.author);
+    incrementUniqValues(statistic.tasksNumber, commit.task);
     statistic.days.addCommit(commit);
     if (statistic.days.maxCommitsInDay > this.maxCommitsInDay) {
         this.maxCommitsInDay = statistic.days.maxCommitsInDay;
@@ -74,9 +69,10 @@ _StatisticsByMonth_instances = new WeakSet(), _StatisticsByMonth_getKey = functi
         year: commit.year,
         milliseconds: commit.milliseconds,
         date: new Date(commit.milliseconds),
-        days: new day_1.default(commit),
-        tasksNumber: (0, helpers_1.createUniqValues)(commit.task),
-        usersNumber: (0, helpers_1.createUniqValues)(commit.author),
+        days: new StatisticsByDay(commit),
+        tasksNumber: createUniqValues(commit.task),
+        usersNumber: createUniqValues(commit.author),
     });
 };
-exports.default = StatisticsByMonth;
+
+module.exports = StatisticsByMonth;

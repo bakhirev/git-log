@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const createJsonReport = require('./createJsonReport');
+const { createJsonReport } = require('./createJsonReport');
 const { writeMarkdownReport } = require('./createMarkdownReport');
 
 function unwrapLog(text) {
@@ -34,7 +34,7 @@ function runDebug() {
   const reportData = createJsonReport(content, outputDir);
   writeMarkdownReport(reportData, outputDir);
 
-  console.log(`Assayo: debug json and markdown were saved to ${outputDir}`);
+  console.log(`Assayo: debug json and md folders were saved to ${outputDir}`);
 }
 
 if (require.main === module) {

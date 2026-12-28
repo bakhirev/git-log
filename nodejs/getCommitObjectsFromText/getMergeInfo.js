@@ -1,7 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.getGithubPrInfo = getGithubPrInfo;
-exports.getGitlabPrInfo = getGitlabPrInfo;
 /* "Merge pull request #3 in repository from TASK-123-add-profile to master"
  * "Merge pull request #3 from facebook/compiler into master"
  * "Merge pull request #3 from facebook/compiler"
@@ -29,3 +25,8 @@ function getGitlabPrInfo(text) {
         ? [branch, toBranch, server]
         : [branch, server, undefined]; // branch, toBranch
 }
+
+module.exports = {
+  getGithubPrInfo,
+  getGitlabPrInfo,
+};

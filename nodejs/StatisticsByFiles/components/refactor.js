@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 function isCorrectFile(file) {
     return !(file.action === 'D'
         || file.path.length < 3
@@ -32,4 +30,5 @@ class FileGripByRefactor {
         this.files = [];
     }
 }
-exports.default = FileGripByRefactor;
+
+module.exports = FileGripByRefactor;

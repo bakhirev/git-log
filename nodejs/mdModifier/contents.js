@@ -32,22 +32,63 @@ const TABLE_OF_CONTENTS = {
   },
 };
 
-function renderTableOfContents(contents = TABLE_OF_CONTENTS) {
+// Empty string skips the module. The same file name concatenates content from several modules.
+const OUTPUT_FILES = {
+  statisticsByCommits: {
+    firstLastCommit: '',
+    team: 'index.md',
+    author: 'index.md',
+    company: 'index.md',
+    country: '',
+    scope: '',
+    type: 'type.md',
+    timestamp: '',
+    month: '',
+    week: '',
+    beautifulTaskNumbers: '',
+    pr: '',
+    tasks: 'index.md',
+    release: '',
+    scoring: '',
+    taskCodes: 'index.md',
+    taskNumbersDate: '',
+    absence: '',
+    server: '',
+    service: '',
+    email: '',
+  },
+  statisticsByFiles: {
+    files: 'files.md',
+    extension: 'files.md',
+    type: 'type.md',
+    tree: 'files.md',
+    removedTree: 'files.md',
+    refactor: 'files.md',
+  },
+};
+
+function renderTableOfContents(contents = TABLE_OF_CONTENTS, outputFiles = OUTPUT_FILES) {
   const lines = ['## Contents', ''];
+  let index = 1;
 
   Object.entries(contents).forEach(([section, items]) => {
-    lines.push(`### ${section}`, '');
+    const sectionLines = [];
 
     if (items && typeof items === 'object' && !Array.isArray(items)) {
-      Object.entries(items).forEach(([key, value], index) => {
+      Object.entries(items).forEach(([key, value]) => {
         if (!value) return;
-        lines.push(`${lines.length + 1}) ${value || key}`);
+        const fileName = outputFiles?.[section]?.[key];
+        if (!fileName) return;
+        sectionLines.push(`${index}) ${value || key} (${fileName})`);
+        index += 1;
       });
-    } else {
-      lines.push(section);
+    } else if (section) {
+      sectionLines.push(section);
     }
 
-    lines.push('');
+    if (!sectionLines.length) return;
+
+    lines.push(`### ${section}`, '', ...sectionLines, '');
   });
 
   return lines.join('\n').trim();
@@ -56,4 +97,5 @@ function renderTableOfContents(contents = TABLE_OF_CONTENTS) {
 module.exports = {
   renderTableOfContents,
   TABLE_OF_CONTENTS,
+  OUTPUT_FILES,
 };

@@ -1,11 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.POPULAR_TYPES = void 0;
-exports.getTypeAndScope = getTypeAndScope;
-exports.getTask = getTask;
-exports.getTaskNumber = getTaskNumber;
-exports.getTaskCode = getTaskCode;
-exports.POPULAR_TYPES = [
+const POPULAR_TYPES = [
     'refactor',
     'feat',
     'chore',
@@ -38,7 +31,7 @@ const REPLACE_TYPES = {
     'code style': 'refactor',
 };
 function getType(message) {
-    const findType = exports.POPULAR_TYPES.find((item) => message.indexOf(item) !== -1);
+    const findType = POPULAR_TYPES.find((item) => message.indexOf(item) !== -1);
     return REPLACE_TYPES[findType || ''] || findType;
 }
 function getScope(message) {
@@ -97,3 +90,11 @@ function getTaskNumber(task) {
 function getTaskCode(task) {
     return (task || '').replace(/[^A-Z]+/gim, '');
 }
+
+module.exports = {
+  POPULAR_TYPES,
+  getTypeAndScope,
+  getTask,
+  getTaskNumber,
+  getTaskCode,
+};

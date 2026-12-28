@@ -1,8 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.getNumStatInfo = getNumStatInfo;
-exports.getRawInfo = getRawInfo;
-exports.getInfoFromPath = getInfoFromPath;
 function getFilePath(path) {
     // 0	0	"UI tests/\\320\\224\\320\\276\\320\\272\\321\\203\\320/my_lock.lock"
     const formattedPath = path[path.length - 1] === '"'
@@ -113,3 +108,9 @@ function getInfoFromPath(path) {
         changedLines: 0,
     };
 }
+
+module.exports = {
+  getNumStatInfo,
+  getRawInfo,
+  getInfoFromPath,
+};

@@ -1,11 +1,5 @@
-"use strict";
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.default = getInfoFromNameAndEmail;
-const Commit_1 = require("../Commit");
-const getYearFromLogin_1 = __importDefault(require("./getYearFromLogin"));
+const { EmailType } = require("../Commit");
+const getYearFromLogin = require("./getYearFromLogin");
 const PUBLIC_SERVICES = [
     'icloud',
     'google',
@@ -55,31 +49,31 @@ function getInfoFromNameAndEmail(author, email) {
         ? 'MacBook'
         : '';
     // getEmailType
-    let emailType = Commit_1.EmailType.UNKNOWN;
+    let emailType = EmailType.UNKNOWN;
     if (isMailService) {
-        emailType = Commit_1.EmailType.MAIL;
+        emailType = EmailType.MAIL;
     }
     else if (device) {
-        emailType = Commit_1.EmailType.DEVICE;
+        emailType = EmailType.DEVICE;
     }
     else if (isIP.test(email || '')) {
-        emailType = Commit_1.EmailType.NETWORK;
+        emailType = EmailType.NETWORK;
     }
     else if (isGitHub.test(server || '')) {
-        emailType = Commit_1.EmailType.GITHUB;
+        emailType = EmailType.GITHUB;
     }
     else if (parts.length > 2) {
-        emailType = Commit_1.EmailType.ACCOUNT;
+        emailType = EmailType.ACCOUNT;
     }
     else if (companyByEmail && parts.length == 2) {
-        emailType = Commit_1.EmailType.COMPANY;
+        emailType = EmailType.COMPANY;
     }
     // getYearOfBirth
-    const yearOfBirth = emailType === Commit_1.EmailType.MAIL
-        ? (0, getYearFromLogin_1.default)(login)
+    const yearOfBirth = emailType === EmailType.MAIL
+        ? getYearFromLogin(login)
         : 0;
     // getGithubLogin
-    const githubLogin = emailType === Commit_1.EmailType.GITHUB
+    const githubLogin = emailType === EmailType.GITHUB
         ? login.split('+').pop() // 123456789+bakhirev
         : '';
     // getCompanyName
@@ -87,10 +81,12 @@ function getInfoFromNameAndEmail(author, email) {
     if (companyByAuthor) {
         company = companyByAuthor;
     }
-    else if (emailType === Commit_1.EmailType.COMPANY || emailType === Commit_1.EmailType.ACCOUNT) {
+    else if (emailType === EmailType.COMPANY || emailType === EmailType.ACCOUNT) {
         company = (/(dev)|(local)|(prod)/i).test(companyByEmail) || parts.length > 2
             ? ''
             : companyByEmail;
     }
     return { company, domain, device, emailType, yearOfBirth, githubLogin };
 }
+
+module.exports = getInfoFromNameAndEmail;

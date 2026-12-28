@@ -102,5 +102,7 @@ function toMarkdown(value, headingLevel = 4) {
   return String(value);
 }
 
-module.exports = toMarkdown;
-module.exports.arrayOfObjectsToMarkdownTable = arrayOfObjectsToMarkdownTable;
+module.exports = {
+  toMarkdown,
+  arrayOfObjectsToMarkdownTable,
+};

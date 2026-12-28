@@ -1,9 +1,9 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const getCommitObjectsFromText = require('./getCommitObjectsFromText').default;
-const statisticsByCommits = require('./StatisticsByCommits').default;
-const statisticsByFiles = require('./StatisticsByFiles').default;
+const getCommitObjectsFromText = require('./getCommitObjectsFromText');
+const statisticsByCommits = require('./StatisticsByCommits');
+const statisticsByFiles = require('./StatisticsByFiles');
 const toJson = require('./toJson');
 const modifyJson = require('./jsonModifier');
 
@@ -40,19 +40,25 @@ function collectReportData(logText) {
   };
 }
 
-function writeJsonReport(reportData, outputDir) {
-  fs.writeFileSync(
-    path.join(outputDir, 'commits.json'),
-    JSON.stringify(reportData.commitsDump, null, 2),
-  );
+function writeJsonFile(filePath, value) {
+  fs.writeFileSync(filePath, JSON.stringify(value, null, 2));
+}
 
-  fs.writeFileSync(
-    path.join(outputDir, 'report.json'),
-    JSON.stringify({
-      statisticsByCommits: reportData.modifiedCommitsJson,
-      statisticsByFiles: reportData.modifiedFilesJson,
-    }, null, 2),
-  );
+function writeJsonSection(section, jsonDir, prefix = '') {
+  Object.keys(section || {}).forEach((name) => {
+    const value = section[name];
+    if (value === undefined) return;
+    writeJsonFile(path.join(jsonDir, `${prefix}${name}.json`), value);
+  });
+}
+
+function writeJsonReport(reportData, outputDir) {
+  const jsonDir = path.join(outputDir, 'json');
+  fs.mkdirSync(jsonDir, { recursive: true });
+
+  writeJsonFile(path.join(outputDir, 'commits.json'), reportData.commitsDump);
+  writeJsonSection(reportData.modifiedCommitsJson, jsonDir);
+  writeJsonSection(reportData.modifiedFilesJson, jsonDir, 'files-');
 }
 
 function createJsonReport(logText, outputDir) {
@@ -61,6 +67,8 @@ function createJsonReport(logText, outputDir) {
   return reportData;
 }
 
-module.exports = createJsonReport;
-module.exports.collectReportData = collectReportData;
-module.exports.writeJsonReport = writeJsonReport;
+module.exports = {
+  createJsonReport,
+  collectReportData,
+  writeJsonReport,
+};

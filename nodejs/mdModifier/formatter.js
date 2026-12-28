@@ -45,6 +45,16 @@ function getItems(value) {
   return [];
 }
 
+function collapseInlineSpaces(text) {
+  return String(text)
+    .split('\n')
+    .map((line) => {
+      const indent = (line.match(/^[ \t]*/) || [''])[0];
+      return indent + line.slice(indent.length).replaceAll(/[ \t]+/g, ' ');
+    })
+    .join('\n');
+}
+
 class Template {
   constructor(values) {
     this.values = values;
@@ -70,7 +80,10 @@ class Template {
     return this;
   }
   string(templateString) {
-    const template = templateString.trim().replaceAll(/[\r\n]+/g, '');
+    const template = templateString
+      .trim()
+      .replaceAll(/[\r\n]+/g, '')
+      .replaceAll(/[^\S\r\n]+/g, ' ');
     return Array.isArray(this.values)
       ? this.getStringForArray(template)
       : this.getStringForObject(template, this.values);
@@ -87,9 +100,7 @@ class Template {
       const value = this.getValueByFormatter(data[key], formatter);
       text = text.replaceAll(`{${key}}`, `${value}`);
     }
-    return this._prefix + text
-      .replaceAll('[unknown]', '')
-      .replaceAll(/\s+/g, ' ');
+    return collapseInlineSpaces(`${this._prefix}${text}`.replaceAll('[unknown]', ''));
   }
   getValueByFormatter(value, formatter) {
     if (Array.isArray(value)) {
@@ -105,16 +116,14 @@ function template(values) {
 }
 
 function getString(template, data = {}, formatter = (v) => v) {
-  let text = template;
+  let text = String(template || '').replaceAll(/\s+/g, ' ');
   for (const key in data) {
     let value = formatter(data[key]);
     if (Array.isArray(value)) value = value.join(', ');
     if (!value && value !== 0) value = 'unknown';
     text = text.replaceAll(`{${key}}`, `${value}`);
   }
-  return text
-    .replaceAll('[unknown]', '')
-    .replaceAll(/\s+/g, ' ');
+  return collapseInlineSpaces(text.replaceAll('[unknown]', ''));
 }
 
 module.exports = {

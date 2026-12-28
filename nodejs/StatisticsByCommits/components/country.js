@@ -1,13 +1,11 @@
-"use strict";
 var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
     return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 };
 var _StatisticsByCountry_instances, _StatisticsByCountry_addAuthor;
-Object.defineProperty(exports, "__esModule", { value: true });
-const Math_1 = require("../../Math");
-const getCountryDistance_1 = require("../../getCommitObjectsFromText/getCountryDistance");
+const { increment } = require("../../Math");
+const { getVpnList, getTravels } = require("../../getCommitObjectsFromText/getCountryDistance");
 class StatisticsByCountry {
     constructor() {
         _StatisticsByCountry_instances.add(this);
@@ -24,12 +22,12 @@ class StatisticsByCountry {
     }
     updateTotalInfo(statisticsByAuthor) {
         statisticsByAuthor.totalInfo.forEach((author) => {
-            const vpnList = (0, getCountryDistance_1.getVpnList)(author.countries || []);
-            author.countries = (0, getCountryDistance_1.getTravels)(author.countries || [], vpnList);
+            const vpnList = getVpnList(author.countries || []);
+            author.countries = getTravels(author.countries || [], vpnList);
             __classPrivateFieldGet(this, _StatisticsByCountry_instances, "m", _StatisticsByCountry_addAuthor).call(this, author.lastCountry || 'unknown', author.author);
-            (0, Math_1.increment)(this.devices, author.device || 'unknown');
+            increment(this.devices, author.device || 'unknown');
             Array.from(vpnList.keys()).forEach((country) => {
-                (0, Math_1.increment)(this.vpn, country);
+                increment(this.vpn, country);
             });
         });
         this.totalInfo = Array.from(this.countries.values())
@@ -49,4 +47,5 @@ _StatisticsByCountry_instances = new WeakSet(), _StatisticsByCountry_addAuthor =
         });
     }
 };
-exports.default = StatisticsByCountry;
+
+module.exports = StatisticsByCountry;
