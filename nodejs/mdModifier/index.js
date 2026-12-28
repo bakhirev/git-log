@@ -20,10 +20,13 @@ const modifyServer = require('./components/server');
 const modifyService = require('./components/service');
 const modifyEmail = require('./components/email');
 const toMarkdown = require('./toMarkdown');
-const renderTableOfContents = require('./contents');
+const {
+  renderTableOfContents,
+  TABLE_OF_CONTENTS,
+} = require('./contents');
 
 const COMMIT_COMPONENT_MODIFIERS = {
-  firstLastCommit: modifyFirstLastCommit,
+  // firstLastCommit: modifyFirstLastCommit,
   author: modifyAuthor,
   company: modifyCompany,
   country: modifyCountry,
@@ -43,21 +46,21 @@ const COMMIT_COMPONENT_MODIFIERS = {
   absence: modifyAbsence,
   server: modifyServer,
   service: modifyService,
-  email: modifyEmail,
+  // email: modifyEmail,
 };
 
 function modifyMd(statisticsByCommits, statisticsByFiles) {
   const commitsJson = statisticsByCommits || {};
   const parts = ['# Assayo report', '', renderTableOfContents(), '', '## statisticsByCommits'];
 
-  Object.keys(COMMIT_COMPONENT_MODIFIERS).forEach((componentName) => {
+  Object.entries(TABLE_OF_CONTENTS.statisticsByCommits).forEach(([componentName, title]) => {
+    if (!COMMIT_COMPONENT_MODIFIERS[componentName]) return;
     const markdown = COMMIT_COMPONENT_MODIFIERS[componentName](
       commitsJson[componentName],
     );
-    if (!markdown) {
-      return;
-    }
-    parts.push('', `### ${componentName}`, '', markdown);
+    if (!markdown || !title) return;
+
+    parts.push('', `### ${title}`, '', markdown);
   });
 
   const filesMarkdown = toMarkdown(statisticsByFiles, 3);

@@ -1,38 +1,29 @@
 const { template } = require('../formatter');
 
-const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
-
 const TEXT = `
-          The team sent {commits} commits over {totalDaysWithCommits} days with commits
-          ({totalWeekendsDaysWithCommits} weekend days with commits), averaging {totalTaskInDay}
-          tasks per day. Commits by weekday: {commitsByDay}.`;
-
-const ABOUT_MONEY = `
-          Based on the number of days, the total amount spent on salary was {totalMoney}$.
-          Among them, payment for work on a day off {totalMoneyInWeekend}$, payment for days when
-          there were no commits {totalMoneyLosses}$, with commits {totalMoneyWorked}$.`;
+          This repository contains {commits} commits. They were made between __ and ___
+          ({totalDaysWithCommits} days with commits, including {totalWeekendsDaysWithCommits} weekends).
+          On average, {totalTaskInDay} tasks are worked on per day.
+          Number of commits by day (from Monday to Sunday): {commitsByDay}.
+          If a person consistently made commits to this repository, then we assume that he
+          worked on a permanent basis and received a fixed salary (and the payment on weekends was x2).
+          If we take the average salary in this industry to be $3000, then taking into account the number
+          of people and their schedule, we can estimate: the cost of the entire project (\${totalMoney}),
+          payment for weekend work (\${totalMoneyInWeekend}), and the cost of paid days without commits
+          (\${totalMoneyLosses}).`;
 
 function modifyTeam(data) {
-  if (!data || typeof data !== 'object') {
-    return '';
-  }
+  const getShortNumber = (value) => Number(value || 0).toFixed(1);
 
-  const commitsByDay = (data.commitsByDay || [])
-    .map((commits, index) => `${DAYS[index] || `day ${index}`} (${commits})`)
-    .join(', ');
-
-  return template({
-    ...data,
-    commitsByDay,
-    totalTaskInDay: Number(data.totalTaskInDay || 0).toFixed(2),
-  })
+  return template(data)
     .formatter({
       totalMoney: Math.ceil,
       totalMoneyInWeekend: Math.ceil,
       totalMoneyLosses: Math.ceil,
       totalMoneyWorked: Math.ceil,
+      totalTaskInDay: getShortNumber,
     })
-    .string(TEXT + ABOUT_MONEY);
+    .string(TEXT);
 }
 
 module.exports = modifyTeam;

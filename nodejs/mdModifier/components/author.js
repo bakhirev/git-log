@@ -28,7 +28,7 @@ function getUserDescription(list, isAddMoney) {
       ...item,
       countries,
       companies,
-      index
+      index: index + 1,
     })
       .formatter({
         types: getListWithCount,

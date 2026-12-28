@@ -1,7 +1,8 @@
-const keepOnlyTotalInfo = require('../keepOnlyTotalInfo');
-
 function modifyFirstLastCommit(firstLastCommit) {
-  return keepOnlyTotalInfo(firstLastCommit);
+  return {
+    first: firstLastCommit.minData,
+    last: firstLastCommit.maxData,
+  };
 }
 
 module.exports = modifyFirstLastCommit;

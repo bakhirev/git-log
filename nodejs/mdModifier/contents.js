@@ -1,10 +1,10 @@
 const TABLE_OF_CONTENTS = {
   statisticsByCommits: {
     firstLastCommit: '',
-    author: '',
-    company: '',
+    team: 'Common information about repository',
+    author: 'Users who take commits',
+    company: 'Companies where the users worked',
     country: '',
-    team: '',
     scope: '',
     type: '',
     timestamp: '',
@@ -12,10 +12,10 @@ const TABLE_OF_CONTENTS = {
     week: '',
     beautifulTaskNumbers: '',
     pr: '',
-    tasks: '',
+    tasks: 'List of tasks',
     release: '',
     scoring: '',
-    taskCodes: '',
+    taskCodes: 'Departments where the users worked',
     taskNumbersDate: '',
     absence: '',
     server: '',
@@ -32,10 +32,6 @@ const TABLE_OF_CONTENTS = {
   },
 };
 
-function formatEntry(key, value) {
-  return value ? `${key}: ${value}` : `${key}:`;
-}
-
 function renderTableOfContents(contents = TABLE_OF_CONTENTS) {
   const lines = ['## Contents', ''];
 
@@ -43,11 +39,12 @@ function renderTableOfContents(contents = TABLE_OF_CONTENTS) {
     lines.push(`### ${section}`, '');
 
     if (items && typeof items === 'object' && !Array.isArray(items)) {
-      Object.entries(items).forEach(([key, value]) => {
-        lines.push(formatEntry(key, value));
+      Object.entries(items).forEach(([key, value], index) => {
+        if (!value) return;
+        lines.push(`${lines.length + 1}) ${value || key}`);
       });
     } else {
-      lines.push(formatEntry(section, items));
+      lines.push(section);
     }
 
     lines.push('');
@@ -56,5 +53,7 @@ function renderTableOfContents(contents = TABLE_OF_CONTENTS) {
   return lines.join('\n').trim();
 }
 
-module.exports = renderTableOfContents;
-module.exports.TABLE_OF_CONTENTS = TABLE_OF_CONTENTS;
+module.exports = {
+  renderTableOfContents,
+  TABLE_OF_CONTENTS,
+};
