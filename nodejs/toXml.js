@@ -10,7 +10,7 @@ function escapeXml(value) {
 }
 
 function isXmlName(name) {
-  return XML_NAME.test(String(name));
+  return XML_NAME.test(name);
 }
 
 function indent(level) {
@@ -23,41 +23,40 @@ function openTag(tag, attrs) {
   return `<${tag} ${parts.join(' ')}>`;
 }
 
+function selfClose(tag, attrs) {
+  return openTag(tag, attrs).replace(/>$/, '/>');
+}
+
 function renderValue(value, tag, level, attrs) {
   const pad = indent(level);
 
-  if (value === null || value === undefined) {
-    return `${pad}${openTag(tag, attrs).replace(/>$/, '/>')}`;
+  if (value === null) {
+    return `${pad}${selfClose(tag, attrs)}`;
   }
 
-  const valueType = typeof value;
-  if (valueType === 'number' || valueType === 'string' || valueType === 'boolean') {
+  if (typeof value !== 'object') {
     return `${pad}${openTag(tag, attrs)}${escapeXml(value)}</${tag}>`;
   }
 
   if (Array.isArray(value)) {
     if (value.length === 0) {
-      return `${pad}${openTag(tag, attrs).replace(/>$/, '/>')}`;
+      return `${pad}${selfClose(tag, attrs)}`;
     }
     const children = value.map((item) => renderValue(item, 'item', level + 1));
     return `${pad}${openTag(tag, attrs)}\n${children.join('\n')}\n${pad}</${tag}>`;
   }
 
-  if (valueType === 'object') {
-    const keys = Object.keys(value);
-    if (keys.length === 0) {
-      return `${pad}${openTag(tag, attrs).replace(/>$/, '/>')}`;
-    }
-    const children = keys.map((key) => {
-      if (isXmlName(key)) {
-        return renderValue(value[key], key, level + 1);
-      }
-      return renderValue(value[key], 'entry', level + 1, { name: key });
-    });
-    return `${pad}${openTag(tag, attrs)}\n${children.join('\n')}\n${pad}</${tag}>`;
+  const keys = Object.keys(value);
+  if (keys.length === 0) {
+    return `${pad}${selfClose(tag, attrs)}`;
   }
-
-  return `${pad}${openTag(tag, attrs)}${escapeXml(value)}</${tag}>`;
+  const children = keys.map((key) => {
+    if (isXmlName(key)) {
+      return renderValue(value[key], key, level + 1);
+    }
+    return renderValue(value[key], 'entry', level + 1, { name: key });
+  });
+  return `${pad}${openTag(tag, attrs)}\n${children.join('\n')}\n${pad}</${tag}>`;
 }
 
 function toXml(value, rootName = 'root') {
