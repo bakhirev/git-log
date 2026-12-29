@@ -6,14 +6,19 @@ const statisticsByCommits = require('./StatisticsByCommits');
 const statisticsByFiles = require('./StatisticsByFiles');
 const toJson = require('./toJson');
 const modifyJson = require('./jsonModifier');
+const { filterCommitsByMilliseconds } = require('./dateFilter');
 
-function collectReportData(logText) {
+function collectReportData(logText, options = {}) {
   const dump = String(logText || '').split(/\r?\n/);
 
   statisticsByCommits.clear();
   statisticsByFiles.clear();
 
-  const commits = getCommitObjectsFromText(dump);
+  const commits = filterCommitsByMilliseconds(
+    getCommitObjectsFromText(dump),
+    options.sinceMs,
+    options.untilMs,
+  );
   const commitsDump = toJson(commits);
 
   commits.sort((a, b) => a.milliseconds - b.milliseconds);
@@ -52,11 +57,27 @@ function writeJsonSection(section, jsonDir, prefix = '') {
   });
 }
 
-function writeJsonReport(reportData, outputDir) {
+function omitFileChanges(commitsDump) {
+  if (!Array.isArray(commitsDump)) return commitsDump;
+
+  return commitsDump.map((commit) => {
+    if (!commit || typeof commit !== 'object' || Array.isArray(commit)) {
+      return commit;
+    }
+    const { fileChanges, ...rest } = commit;
+    return rest;
+  });
+}
+
+function writeJsonReport(reportData, outputDir, options = {}) {
   const jsonDir = path.join(outputDir, 'json');
   fs.mkdirSync(jsonDir, { recursive: true });
 
-  writeJsonFile(path.join(outputDir, 'commits.json'), reportData.commitsDump);
+  const commitsDump = options.compact
+    ? omitFileChanges(reportData.commitsDump)
+    : reportData.commitsDump;
+
+  writeJsonFile(path.join(outputDir, 'commits.json'), commitsDump);
   writeJsonSection(reportData.modifiedCommitsJson, jsonDir);
   writeJsonSection(reportData.modifiedFilesJson, jsonDir, 'files-');
 }
