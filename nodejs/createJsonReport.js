@@ -6,19 +6,14 @@ const statisticsByCommits = require('./StatisticsByCommits');
 const statisticsByFiles = require('./StatisticsByFiles');
 const toJson = require('./toJson');
 const modifyJson = require('./jsonModifier');
-const { filterCommitsByMilliseconds } = require('./dateFilter');
 
-function collectReportData(logText, options = {}) {
+function collectReportData(logText) {
   const dump = String(logText || '').split(/\r?\n/);
 
   statisticsByCommits.clear();
   statisticsByFiles.clear();
 
-  const commits = filterCommitsByMilliseconds(
-    getCommitObjectsFromText(dump),
-    options.sinceMs,
-    options.untilMs,
-  );
+  const commits = getCommitObjectsFromText(dump);
   const commitsDump = toJson(commits);
 
   commits.sort((a, b) => a.milliseconds - b.milliseconds);

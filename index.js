@@ -13,7 +13,6 @@ const showMessage = argv.includes('--debug')
   : () => {};
 
 const { HELP_TEXT } = require('./nodejs/help');
-const { parseOptionalDateBound } = require('./nodejs/dateFilter');
 
 function wantsHelp(args) {
   return args.includes('--help') || args.includes('-h');
@@ -45,9 +44,52 @@ function onFatalError(error) {
   console.error(`Assayo: ${message}`);
 }
 
+function getArgValue(args, name) {
+  const prefix = `${name}=`;
+
+  for (let i = 0; i < args.length; i += 1) {
+    const arg = args[i];
+    if (arg === name) {
+      const value = args[i + 1];
+      if (value == null || value === '' || String(value).startsWith('-')) {
+        throw new Error(`${name} requires a value`);
+      }
+      return value;
+    }
+    if (typeof arg === 'string' && arg.startsWith(prefix)) {
+      const value = arg.slice(prefix.length);
+      if (!value) {
+        throw new Error(`${name} requires a value`);
+      }
+      return value;
+    }
+  }
+
+  return undefined;
+}
+
+function quoteArg(value) {
+  return `"${String(value).replace(/"/g, '')}"`;
+}
+
 function getSaveLogCommand(fileName) {
   const raw = argv.includes('--no-file') ? '' : '--raw --numstat';
-  return `git --no-pager log ${raw} --oneline --all --reverse --date=iso-strict --pretty=format:"%ad>%aN>%aE>%s" > ${fileName}`;
+  const since = getArgValue(argv, '--since');
+  const until = getArgValue(argv, '--until');
+  const author = getArgValue(argv, '--author');
+  const branch = getArgValue(argv, '--branch');
+  const pathFilter = getArgValue(argv, '--path');
+  const revision = branch ? quoteArg(branch) : '--all';
+  const extra = [];
+
+  if (since) extra.push(`--since=${quoteArg(since)}`);
+  if (until) extra.push(`--until=${quoteArg(until)}`);
+  if (author) extra.push(`--author=${quoteArg(author)}`);
+
+  const filters = extra.length ? ` ${extra.join(' ')}` : '';
+  const pathspec = pathFilter ? ` -- ${quoteArg(pathFilter)}` : '';
+
+  return `git --no-pager log ${raw} --oneline ${revision} --reverse --date=iso-strict --pretty=format:"%ad>%aN>%aE>%s"${filters}${pathspec} > ${fileName}`;
 }
 
 (async function main() {
@@ -58,9 +100,6 @@ function getSaveLogCommand(fileName) {
     process.stdout.write(HELP_TEXT);
     return;
   }
-
-  const sinceMs = parseOptionalDateBound(argv, '--since');
-  const untilMs = parseOptionalDateBound(argv, '--until');
 
   // folder, when library was saved
   const SOURCE_DIR = 'assayo';
@@ -107,7 +146,7 @@ function getSaveLogCommand(fileName) {
   if (wantJson || wantXml || wantYaml || wantToon || wantMarkdown || wantConsole) {
     const { collectReportData, writeJsonReport } = require('./nodejs/createJsonReport');
     const jsonDir = path.resolve('./', DIST_DIR);
-    const reportData = collectReportData(content, { sinceMs, untilMs });
+    const reportData = collectReportData(content);
 
     if (wantJson) {
       showMessage('json report was be started');
@@ -150,9 +189,20 @@ function getSaveLogCommand(fileName) {
     }
 
     if (wantJson || wantXml || wantYaml || wantToon || wantMarkdown) {
+      showMessage('schema files were be started');
+      const { copySchemas } = require('./nodejs/copySchemas');
+      copySchemas(jsonDir);
+      showMessage('schema files were saved');
+
       showMessage('llms.txt was be started');
       const { writeLlmsFile } = require('./nodejs/llms');
-      writeLlmsFile(jsonDir);
+      writeLlmsFile(jsonDir, {
+        json: wantJson,
+        xml: wantXml,
+        yaml: wantYaml,
+        toon: wantToon,
+        markdown: wantMarkdown,
+      });
       showMessage('llms.txt was saved');
     }
   }

@@ -13,8 +13,11 @@ Options:
   --toon       Save TOON statistics to ./assayo
   --markdown   Save Markdown reports to ./assayo/md
   --no-html    Do not copy the HTML report; still create ./assayo for data files
-  --since DATE Keep commits at or after DATE (YYYY-MM-DD or ISO datetime)
-  --until DATE Keep commits at or before DATE (YYYY-MM-DD or ISO datetime)
+  --since DATE Keep commits at or after DATE (git log --since)
+  --until DATE Keep commits at or before DATE (git log --until)
+  --author NAME Keep commits by author (git log --author)
+  --branch NAME Read commits from branch instead of all refs
+  --path PATH  Keep commits that touch PATH
   --no-file    Do not save information about file changes in log
   --debug      Show information about log processing
 `;
