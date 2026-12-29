@@ -4,7 +4,8 @@ const TEXT = `
           {index}) {company} provided {totalAuthors} employees from {from} to {to}
           ({totalDays} days on this project, {totalDaysWorked} days with commits).
           They closed {totalTasks} tasks. The average task size was {linesInTask} lines.
-          Current status "{status}". Details by author:{authors}Details by departments:{taskCodes}`;
+          Current status company "{status}".
+          Details by employees:{authors}Details by departments:{taskCodes}`;
 
 function modifyCompany(data) {
   return getItems(data).map((item, index) => {

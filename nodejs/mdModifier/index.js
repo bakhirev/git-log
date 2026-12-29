@@ -75,7 +75,7 @@ function collectCommitModules(commitsJson, files, outputFiles) {
     if (!fileName || !COMMIT_COMPONENT_MODIFIERS[componentName]) return;
 
     const markdown = COMMIT_COMPONENT_MODIFIERS[componentName](
-      commitsJson[componentName],
+      commitsJson[componentName], commitsJson,
     );
     if (!markdown) return;
 

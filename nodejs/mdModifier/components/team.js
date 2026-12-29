@@ -1,7 +1,7 @@
 const { template } = require('../formatter');
 
 const TEXT = `
-          This repository contains {commits} commits. They were made between __ and ___
+          This repository contains {commits} commits. They were made between {from} and {to}
           ({totalDaysWithCommits} days with commits, including {totalWeekendsDaysWithCommits} weekends).
           On average, {totalTaskInDay} tasks are worked on per day.
           Number of commits by day (from Monday to Sunday): {commitsByDay}.
@@ -12,10 +12,14 @@ const TEXT = `
           payment for weekend work (\${totalMoneyInWeekend}), and the cost of paid days without commits
           (\${totalMoneyLosses}).`;
 
-function modifyTeam(data) {
+function modifyTeam(statistic, allStatistic) {
   const getShortNumber = (value) => Number(value || 0).toFixed(1);
 
-  return template(data)
+  return template({
+    ...statistic,
+    from: allStatistic.firstLastCommit.first.timestamp,
+    to: allStatistic.firstLastCommit.last.timestamp,
+  })
     .formatter({
       totalMoney: Math.ceil,
       totalMoneyInWeekend: Math.ceil,

@@ -1,23 +1,35 @@
 const { template, formatDate, formatMonth, getItems } = require('../formatter');
 
+const COMMON = `
+          The commits are signed with task numbers. The task number prefix usually indicates
+          the department (work group) that is responsible for this area of work.
+          Thus, we can group the data by the task number prefix and obtain the following information
+          about the departments.`;
 const TEXT = `
-          Task code {taskCode} collected {tasks} tasks from {from} to {to} ({totalDays} days,
+          Task code "{taskCode}" collected {tasks} tasks from {from} to {to} ({totalDays} days,
           {totalDaysWorked} days with commits) with {totalAuthors} authors. The average task
-          size was {linesInTask} lines. Status: {status}. Authors: {authors}. Months: {months}.`;
+          size was {linesInTask} lines. Status: {status}. Authors: {authors}. Details by months: {months}`;
+const AUTHOR_INFO = `{author}: {totalTasks} tasks, {totalDays} days (from {firstCommit} to {lastCommit})`;
+const MONTH_INFO = `
+    - {year}-{month} tasks {newTaskInMonth} new, {tasksFixedThisGroup} fixed, {tasksInBacklog} in backlog.
+    The possible number of people in department {allUsersInDepartment}.`;
 
 function modifyTaskCodes(data) {
-  return getItems(data).map((item) => {
+  const common = template({}).string(COMMON);
+  return common + '\n\n' + getItems(data).map((item) => {
     const authors = template(item.authors || [])
       .formatter({
         firstCommit: formatDate,
         lastCommit: formatDate,
       })
-      .string(`{author}: {totalTasks} tasks, {totalDays} days (from {firstCommit} to {lastCommit})`);
+      .string(AUTHOR_INFO);
 
-    const months = template((item.months || []).map((month) => ({
-      ...month,
-      month: formatMonth(month.year, month.month),
-    }))).string(`{month}: {newTaskInMonth} new, {tasksFixedThisGroup} fixed, {tasksInBacklog} in backlog`);
+    const months = template(item.months || [])
+      .formatter({
+        month: formatMonth,
+      })
+      .suffix()
+      .string(MONTH_INFO);
 
     return template({
       ...item,
@@ -27,7 +39,7 @@ function modifyTaskCodes(data) {
       authors,
       months,
     }).string(TEXT);
-  }).join('\n');
+  }).join('\n\n');
 }
 
 module.exports = modifyTaskCodes;

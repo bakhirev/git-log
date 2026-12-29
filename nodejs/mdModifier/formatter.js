@@ -4,17 +4,6 @@ function getSpace(gap = 2) {
   return (new Array(gap)).fill(' ').join('');
 }
 
-function getTextBlock(data, gap = 2) {
-  const text = [];
-  const space = getSpace(gap);
-  for (let id in data) {
-    let value = data[id];
-    if (Array.isArray(value)) value = value.join(', ');
-    if (value || value === 0) text.push(`${id}: ${value}`);
-  }
-  return space + text.join(`\n${space}`);
-}
-
 function getListWithCount(data) {
   return Object.entries(data).map(([key, value]) => `${key} (${value})`).join(', ');
 }
@@ -26,16 +15,26 @@ function getList(list, template, gap = 4) {
   return `\n${text}`;
 }
 
-function formatDate(value) {
-  if (!value) return '';
-  const time = new Date(value)
+function formatDate(timestamp) {
+  return getFormattedDate(timestamp, false);
+}
+function formatDateTime(timestamp) {
+  return getFormattedDate(timestamp, true);
+}
+
+function getFormattedDate(timestamp, withTime) {
+  if (!timestamp) return '';
+  const time = new Date(timestamp)
   if (isNaN(time)) return '';
+  if (withTime) {
+    return time.toISOString().slice(0, 10).replace('T', ' ');
+  }
   return time.toISOString().slice(0, 10);
 }
 
-function formatMonth(year, month) {
-  if (year === undefined || month === undefined) return '';
-  return `${year}-${String(Number(month) + 1).padStart(2, '0')}`;
+function formatMonth(month) {
+  if (!month && month !== 0) return '';
+  return String(Number(month) + 1).padStart(2, '0');
 }
 
 function getItems(value) {
@@ -58,7 +57,7 @@ function collapseInlineSpaces(text) {
 class Template {
   constructor(values) {
     this.values = values;
-    this._prefix = getSpace();
+    this._prefix = '';
     this._suffix = ', ';
     this.formatterCallbackByKey = {};
     this.formatterCallback = (v) => v;
@@ -68,7 +67,7 @@ class Template {
     return this;
   }
   suffix(suffix) {
-    this._suffix = suffix;
+    this._suffix = suffix ?? '\n';
     return this;
   }
   formatter(callbacks) {
@@ -115,25 +114,13 @@ function template(values) {
   return new Template(values);
 }
 
-function getString(template, data = {}, formatter = (v) => v) {
-  let text = String(template || '').replaceAll(/\s+/g, ' ');
-  for (const key in data) {
-    let value = formatter(data[key]);
-    if (Array.isArray(value)) value = value.join(', ');
-    if (!value && value !== 0) value = 'unknown';
-    text = text.replaceAll(`{${key}}`, `${value}`);
-  }
-  return collapseInlineSpaces(text.replaceAll('[unknown]', ''));
-}
-
 module.exports = {
-  getTextBlock,
   getListWithCount,
   getList,
   formatDate,
+  formatDateTime,
   formatMonth,
   getItems,
   getSpace,
-  getString,
   template,
 };
