@@ -1,0 +1,196 @@
+first:
+  date: "2021-02-09T16:08:15+03:00"
+  day: 1
+  dayInMonth: 9
+  hours: 16
+  minutes: 8
+  month: 1
+  year: 2021
+  week: 2021-W7
+  timezone: "+03:00"
+  timestamp: "2021-02-09"
+  milliseconds: 1612876095000
+  author: Albert Einstein
+  email: "instein@emap.de"
+  emailType: 2
+  message: Initialize project using Create React App
+  company: EMAP
+  country: Russia or Belarus or Turkey
+  device: ""
+  text: Initialize project using Create React App
+  type: ""
+  scope: ""
+  fileChanges:
+    - id: .gitignore
+      path: .gitignore
+      action: A
+      addedLines: 23
+      removedLines: 0
+      changedLines: 0
+    - id: readme.md
+      path: README.md
+      action: A
+      addedLines: 46
+      removedLines: 0
+      changedLines: 0
+    - id: package-lock.json
+      path: package-lock.json
+      action: A
+      addedLines: 37699
+      removedLines: 0
+      changedLines: 0
+    - id: package.json
+      path: package.json
+      action: A
+      addedLines: 43
+      removedLines: 0
+      changedLines: 0
+    - id: public/favicon.ico
+      path: public/favicon.ico
+      action: A
+      addedLines: 0
+      removedLines: 0
+      changedLines: 0
+    - id: public/index.html
+      path: public/index.html
+      action: A
+      addedLines: 43
+      removedLines: 0
+      changedLines: 0
+    - id: public/logo192.png
+      path: public/logo192.png
+      action: A
+      addedLines: 0
+      removedLines: 0
+      changedLines: 0
+    - id: public/logo512.png
+      path: public/logo512.png
+      action: A
+      addedLines: 0
+      removedLines: 0
+      changedLines: 0
+    - id: public/manifest.json
+      path: public/manifest.json
+      action: A
+      addedLines: 25
+      removedLines: 0
+      changedLines: 0
+    - id: public/robots.txt
+      path: public/robots.txt
+      action: A
+      addedLines: 3
+      removedLines: 0
+      changedLines: 0
+    - id: src/app.css
+      path: src/App.css
+      action: A
+      addedLines: 38
+      removedLines: 0
+      changedLines: 0
+    - id: src/app.test.tsx
+      path: src/App.test.tsx
+      action: A
+      addedLines: 9
+      removedLines: 0
+      changedLines: 0
+    - id: src/app.tsx
+      path: src/App.tsx
+      action: A
+      addedLines: 26
+      removedLines: 0
+      changedLines: 0
+    - id: src/index.css
+      path: src/index.css
+      action: A
+      addedLines: 13
+      removedLines: 0
+      changedLines: 0
+    - id: src/index.tsx
+      path: src/index.tsx
+      action: A
+      addedLines: 17
+      removedLines: 0
+      changedLines: 0
+    - id: src/logo.svg
+      path: src/logo.svg
+      action: A
+      addedLines: 1
+      removedLines: 0
+      changedLines: 0
+    - id: src/react-app-env.d.ts
+      path: src/react-app-env.d.ts
+      action: A
+      addedLines: 1
+      removedLines: 0
+      changedLines: 0
+    - id: src/reportwebvitals.ts
+      path: src/reportWebVitals.ts
+      action: A
+      addedLines: 15
+      removedLines: 0
+      changedLines: 0
+    - id: src/setuptests.ts
+      path: src/setupTests.ts
+      action: A
+      addedLines: 5
+      removedLines: 0
+      changedLines: 0
+    - id: tsconfig.json
+      path: tsconfig.json
+      action: A
+      addedLines: 26
+      removedLines: 0
+      changedLines: 0
+  task: ""
+  taskNumber: ""
+  taskCode: ""
+  changes: 0
+  added: 38033
+  removed: 0
+last:
+  date: "2024-05-24T10:15:21+03:00"
+  day: 4
+  dayInMonth: 24
+  hours: 10
+  minutes: 15
+  month: 4
+  year: 2024
+  week: 2024-W21
+  timezone: "+03:00"
+  timestamp: "2024-05-24"
+  milliseconds: 1716534921000
+  author: Albert Einstein
+  email: "instein@emap.de"
+  emailType: 2
+  message: "JIRA-1227 fix(profile): change validation"
+  company: EMAP
+  country: Russia or Belarus or Turkey
+  device: ""
+  text: change validation
+  type: fix
+  scope: profile
+  fileChanges:
+    - id: src/ts/pages/builder/helpers/access-details/validationrules.test.ts
+      path: src/ts/pages/Builder/helpers/access-details/validationRules.test.ts
+      action: M
+      addedLines: 7
+      removedLines: 0
+      changedLines: 2
+    - id: src/ts/pages/builder/helpers/access-details/validationrules.ts
+      path: src/ts/pages/Builder/helpers/access-details/validationRules.ts
+      action: M
+      addedLines: 14
+      removedLines: 0
+      changedLines: 0
+    - id: src/ts/pages/builder/pages/accessdetails.tsx
+      path: src/ts/pages/Builder/pages/AccessDetails.tsx
+      action: M
+      addedLines: 0
+      removedLines: 4
+      changedLines: 1
+  task: JIRA-1227
+  taskNumber: 1227
+  taskCode: JIRA
+  changes: 3
+  added: 21
+  removed: 4

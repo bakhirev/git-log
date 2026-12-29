@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<country>
+  <vpn>
+    <entry name="Thailand or Vietnam or Indonesia">1</entry>
+  </vpn>
+  <devices>
+    <unknown>13</unknown>
+    <MacBook>1</MacBook>
+  </devices>
+  <totalInfo>
+    <item>
+      <country>Russia or Belarus or Turkey</country>
+      <employments>
+        <item>Albert Einstein</item>
+        <item>Niels Bohr</item>
+        <item>Leo Landau</item>
+        <item>Maria Curie</item>
+        <item>Max Ludwig Planck</item>
+        <item>Eric Arthur Blair</item>
+        <item>Franz Kafka</item>
+        <item>Joseph John Thomson</item>
+        <item>Erwin Schrödinger</item>
+        <item>Gustav Ludwig Hertz</item>
+        <item>Ernest Rutherford</item>
+        <item>Wilhelm Röntgen [bot]</item>
+      </employments>
+    </item>
+    <item>
+      <country>France</country>
+      <employments>
+        <item>Louis de Broglie</item>
+      </employments>
+    </item>
+    <item>
+      <country>Russia</country>
+      <employments>
+        <item>Werner Heisenberg</item>
+      </employments>
+    </item>
+  </totalInfo>
+</country>

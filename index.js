@@ -65,10 +65,13 @@ function getSaveLogCommand(fileName) {
     .replace(/\$/gim, 'S');
   fs.writeFileSync(fileName, `R(f\`${content}\`);`);
 
-  // 4. If --json or --markdown is set, parse git log and save statistics
+  // 4. If --json, --xml, --yaml, --toon or --markdown is set, parse git log and save statistics
   const wantJson = argv.includes('--json');
+  const wantXml = argv.includes('--xml');
+  const wantYaml = argv.includes('--yaml');
+  const wantToon = argv.includes('--toon');
   const wantMarkdown = argv.includes('--markdown');
-  if (wantJson || wantMarkdown) {
+  if (wantJson || wantXml || wantYaml || wantToon || wantMarkdown) {
     const { collectReportData, writeJsonReport } = require('./nodejs/createJsonReport');
     const jsonDir = path.resolve('./', DIST_DIR);
     const reportData = collectReportData(content);
@@ -77,6 +80,27 @@ function getSaveLogCommand(fileName) {
       showMessage('json report was be started');
       writeJsonReport(reportData, jsonDir);
       showMessage('json files were saved');
+    }
+
+    if (wantXml) {
+      showMessage('xml report was be started');
+      const { writeXmlReport } = require('./nodejs/createXmlReport');
+      writeXmlReport(reportData, jsonDir);
+      showMessage('xml files were saved');
+    }
+
+    if (wantYaml) {
+      showMessage('yaml report was be started');
+      const { writeYamlReport } = require('./nodejs/createYamlReport');
+      writeYamlReport(reportData, jsonDir);
+      showMessage('yaml files were saved');
+    }
+
+    if (wantToon) {
+      showMessage('toon report was be started');
+      const { writeToonReport } = require('./nodejs/createToonReport');
+      writeToonReport(reportData, jsonDir);
+      showMessage('toon files were saved');
     }
 
     if (wantMarkdown) {

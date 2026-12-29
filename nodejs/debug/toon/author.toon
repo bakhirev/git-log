@@ -1,0 +1,635 @@
+list[14]: Albert Einstein,Niels Bohr,Leo Landau,Maria Curie,Max Ludwig Planck,Louis de Broglie,Eric Arthur Blair,Franz Kafka,Joseph John Thomson,Erwin Schrödinger,Gustav Ludwig Hertz,Ernest Rutherford,"Wilhelm Röntgen [bot]",Werner Heisenberg
+employment:
+  active[2]: Albert Einstein,Niels Bohr
+  dismissed[4]: Leo Landau,Maria Curie,Max Ludwig Planck,Louis de Broglie
+  staff[8]: Eric Arthur Blair,Franz Kafka,Joseph John Thomson,Erwin Schrödinger,Gustav Ludwig Hertz,Ernest Rutherford,"Wilhelm Röntgen [bot]",Werner Heisenberg
+totalInfo[14]:
+  - author: Albert Einstein
+    commits: 4167
+    commitsByDayAndHour[7]:
+      - [24]: 5,5,2,0,0,0,0,2,6,56,116,127,103,86,76,72,67,49,16,2,5,8,10,8
+      - [24]: 7,1,0,0,0,0,0,1,14,93,119,104,111,56,97,68,50,18,0,0,3,3,5,5
+      - [24]: 6,7,0,0,0,1,0,0,4,61,75,95,125,88,86,77,51,40,0,0,7,2,0,8
+      - [24]: 15,11,0,0,0,0,0,5,12,82,116,118,106,80,88,69,72,31,4,0,2,3,0,3
+      - [24]: 8,1,0,0,0,0,0,0,9,84,134,127,107,78,71,91,50,35,10,3,4,3,1,2
+      - [24]: 1,1,0,0,0,0,0,0,0,8,12,11,13,10,3,8,7,5,2,7,5,8,10,8
+      - [24]: 7,7,0,0,0,0,0,0,0,3,12,17,14,4,1,0,0,2,10,2,4,7,1,13
+    commitsByHour[24]: 49,33,2,0,0,1,0,8,45,387,584,599,579,402,422,385,297,180,42,14,30,34,27,47
+    firstCommit: 1612876095000
+    firstCommitTimestamp: 2021-02-09
+    lastCommit: 1716534921000
+    lastCommitTimestamp: 2024-05-24
+    lastCommitTimezone: "+03:00"
+    lastCompany: LUXOFT
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 1200
+    totalDaysWithCommits: 747
+    totalWeekendsDaysWithCommits: 47
+    totalDaysWithoutCommits: 0
+    emails[4]: instein@emap.de,114356101+bakhirev@users.noreply.github.com,instein@emap.tt,instein@luxoft.de
+    device: ""
+    countries[3]{title,from,fromTimestamp,fromTimezone}:
+      Russia or Belarus or Turkey,1612876095000,2021-02-09,"+03:00"
+      Thailand or Vietnam or Indonesia,1679452027000,2023-03-22,"+07:00"
+      Russia or Belarus or Turkey,1679465032000,2023-03-22,"+03:00"
+    companies[2]{title,from,to}:
+      EMAP,1612876095000,1716534921000
+      LUXOFT,1668876828000,1669033410000
+    totalScopes: 6
+    totalTasks: 1467
+    totalTaskInDay: 1.963855421686747
+    totalTaskInChanges: 85.093387866394
+    totalTaskInCommits: 2.7874231032125767
+    totalTaskInFiles: 7.218493150684932
+    types:
+      refactor: 255
+      test: 13
+      style: 6
+      feat: 1319
+      fix: 2377
+      doc: 172
+    isStaff: false
+    isDismissed: false
+    totalMoney: 132818.18181818182
+    totalMoneyWorked: 101863.63636363637
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 12818.18181818182
+    middleMessageLength: 26.37029037676986
+    maxMessageLength: 143
+  - author: Niels Bohr
+    commits: 884
+    commitsByDayAndHour[7]:
+      - [24]: 2,3,0,0,0,0,0,0,1,8,16,18,15,24,6,22,15,19,12,3,1,4,0,2
+      - [24]: 0,0,0,0,0,0,0,0,0,4,19,29,15,15,21,21,28,9,11,0,2,0,0,0
+      - [24]: 3,0,0,0,0,0,0,0,0,4,8,7,19,17,18,20,27,15,10,3,1,3,2,1
+      - [24]: 3,1,0,0,0,0,0,0,1,3,12,18,25,24,17,13,26,13,5,2,2,2,0,1
+      - [24]: 0,0,0,0,0,0,0,0,0,11,12,11,21,27,17,17,22,21,6,7,2,0,1,2
+      - [24]: 5,0,0,0,0,0,0,0,0,0,1,1,0,0,2,1,0,0,0,1,0,1,3,2
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,1,0,1,0,2,4,8
+    commitsByHour[24]: 13,4,0,0,0,0,0,0,2,30,68,86,96,107,81,94,118,78,44,17,8,12,10,16
+    firstCommit: 1642679441000
+    firstCommitTimestamp: 2022-01-20
+    lastCommit: 1716461656000
+    lastCommitTimestamp: 2024-05-23
+    lastCommitTimezone: "+03:00"
+    lastCompany: ""
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 854
+    totalDaysWithCommits: 428
+    totalWeekendsDaysWithCommits: 25
+    totalDaysWithoutCommits: 0
+    emails[3]: bor@mail.dn,192-168-1-52.local,MacBook-Pro-Niels.local
+    device: MacBook
+    countries: null
+    companies: []
+    totalScopes: 5
+    totalTasks: 473
+    totalTaskInDay: 1.105140186915888
+    totalTaskInChanges: 88.71035940803382
+    totalTaskInCommits: 1.8689217758985202
+    totalTaskInFiles: 7.102564102564102
+    types:
+      refactor: 2
+      fix: 492
+      doc: 11
+      feat: 379
+    isStaff: false
+    isDismissed: false
+    totalMoney: 93818.18181818182
+    totalMoneyWorked: 58363.63636363637
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 6818.181818181819
+    middleMessageLength: 26.43212669683258
+    maxMessageLength: 95
+  - author: Leo Landau
+    commits: 886
+    commitsByDayAndHour[7]:
+      - [24]: 2,0,0,0,0,0,0,0,0,2,15,15,15,23,16,12,19,23,25,6,4,1,2,3
+      - [24]: 0,0,0,0,0,0,0,0,0,0,17,19,20,23,17,25,23,16,20,5,2,0,2,2
+      - [24]: 0,0,0,0,0,0,0,0,0,0,10,20,28,20,15,20,16,19,15,3,0,0,2,0
+      - [24]: 0,0,0,0,0,0,0,0,0,1,18,20,21,25,16,25,26,14,10,3,0,2,3,1
+      - [24]: 0,0,0,0,0,0,0,0,0,4,13,11,19,19,4,12,3,12,6,2,0,0,0,1
+      - [24]: 1,0,0,0,0,0,0,0,0,0,0,4,4,2,0,0,2,0,0,0,5,4,1,2
+      - [24]: 2,0,0,0,0,0,0,0,0,0,2,3,6,2,2,3,2,2,1,1,0,0,0,2
+    commitsByHour[24]: 5,0,0,0,0,0,0,0,0,7,75,92,113,114,70,97,91,86,77,20,11,7,10,11
+    firstCommit: 1616767818000
+    firstCommitTimestamp: 2021-03-26
+    lastCommit: 1663758500000
+    lastCommitTimestamp: 2022-09-21
+    lastCommitTimezone: "+03:00"
+    lastCompany: CCCP
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 544
+    totalDaysWithCommits: 309
+    totalWeekendsDaysWithCommits: 19
+    totalDaysWithoutCommits: 0
+    emails[1]: landau@cccp.com
+    device: ""
+    countries: null
+    companies[1]{title,from,to}:
+      CCCP,1616767818000,1663758500000
+    totalScopes: 5
+    totalTasks: 315
+    totalTaskInDay: 1.0194174757281553
+    totalTaskInChanges: 260.87301587301585
+    totalTaskInCommits: 2.8095238095238093
+    totalTaskInFiles: 9.268608414239482
+    types:
+      fix: 618
+      feat: 236
+      refactor: 22
+      doc: 3
+      docs: 2
+      feet: 1
+      chore: 1
+      revert: 3
+    isStaff: false
+    isDismissed: true
+    totalMoney: 62181.818181818184
+    totalMoneyWorked: 42136.36363636364
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 5181.818181818182
+    middleMessageLength: 35.26636568848758
+    maxMessageLength: 103
+  - author: Maria Curie
+    commits: 378
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,3,14,11,11,4,9,11,10,1,0,0,0,1,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,4,12,11,12,6,13,11,9,3,1,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,3,5,13,11,7,7,13,9,1,1,1,2,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,10,12,11,2,8,10,11,12,1,0,0,0,0,1
+      - [24]: 0,0,0,0,0,0,0,0,0,1,4,13,7,6,5,11,10,3,4,0,1,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,1,24,56,53,43,33,51,56,43,10,2,2,2,1,1
+    firstCommit: 1669720050000
+    firstCommitTimestamp: 2022-11-29
+    lastCommit: 1709034567000
+    lastCommitTimestamp: 2024-02-27
+    lastCommitTimezone: "+03:00"
+    lastCompany: X-RAY
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 456
+    totalDaysWithCommits: 157
+    totalWeekendsDaysWithCommits: 3
+    totalDaysWithoutCommits: 61
+    emails[1]: marry@x-ray.com
+    device: ""
+    countries: null
+    companies[1]{title,from,to}:
+      X-RAY,1669720050000,1709034567000
+    totalScopes: 5
+    totalTasks: 240
+    totalTaskInDay: 1.5286624203821657
+    totalTaskInChanges: 461.24583333333334
+    totalTaskInCommits: 1.575
+    totalTaskInFiles: 10.169491525423728
+    types:
+      fix: 226
+      feat: 148
+      revert: 1
+      doc: 3
+    isStaff: false
+    isDismissed: true
+    totalMoney: 48818.181818181816
+    totalMoneyWorked: 21409.09090909091
+    totalMoneyLosses: 8318.181818181818
+    totalMoneyInWeekend: 818.1818181818182
+    middleMessageLength: 46.18783068783069
+    maxMessageLength: 117
+  - author: Max Ludwig Planck
+    commits: 318
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,3,11,4,8,4,4,10,8,5,6,5,3,0,1,2
+      - [24]: 1,0,0,0,0,0,0,0,0,1,4,6,4,5,2,6,4,9,2,4,5,1,1,0
+      - [24]: 0,0,0,0,0,0,0,0,0,3,0,3,0,1,5,6,3,6,5,2,2,4,0,0
+      - [24]: 2,0,0,0,0,0,0,0,1,2,5,6,6,5,9,10,10,8,3,4,3,1,1,0
+      - [24]: 0,0,0,0,0,0,0,0,0,5,2,6,4,6,4,4,3,4,9,3,2,1,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,1,6,0,0,1,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,0,2,0,0,2,0,1,0
+    commitsByHour[24]: 3,0,0,0,0,0,0,0,1,14,22,26,27,21,24,37,28,34,26,24,17,7,5,2
+    firstCommit: 1642688845000
+    firstCommitTimestamp: 2022-01-20
+    lastCommit: 1679577874000
+    lastCommitTimestamp: 2023-03-23
+    lastCommitTimezone: "+03:00"
+    lastCompany: LUXOFT
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 427
+    totalDaysWithCommits: 162
+    totalWeekendsDaysWithCommits: 8
+    totalDaysWithoutCommits: 42
+    emails[1]: planck@luxoft.ge
+    device: ""
+    countries: null
+    companies[1]{title,from,to}:
+      LUXOFT,1642688845000,1679577874000
+    totalScopes: 5
+    totalTasks: 151
+    totalTaskInDay: 0.9320987654320988
+    totalTaskInChanges: 164.42384105960264
+    totalTaskInCommits: 2.1059602649006623
+    totalTaskInFiles: 8.680272108843537
+    types:
+      fix: 94
+      test: 1
+      feat: 219
+      doc: 4
+    isStaff: false
+    isDismissed: true
+    totalMoney: 47181.818181818184
+    totalMoneyWorked: 22090.909090909092
+    totalMoneyLosses: 5727.272727272728
+    totalMoneyInWeekend: 2181.818181818182
+    middleMessageLength: 35.75471698113208
+    maxMessageLength: 192
+  - author: Louis de Broglie
+    commits: 52
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,2,1,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,1,4,1,2,2,1,2,0,2,1,2,0,0,0,1
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,2,2,1,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,2,2,4,2,1,2,1,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,2,5,4,6,9,3,7,7,5,1,2,0,0,0,1
+    firstCommit: 1642764708000
+    firstCommitTimestamp: 2022-01-21
+    lastCommit: 1645563079000
+    lastCommitTimestamp: 2022-02-22
+    lastCommitTimezone: "+02:00"
+    lastCompany: ""
+    lastCountry: France
+    totalDays: 33
+    totalDaysWithCommits: 19
+    totalWeekendsDaysWithCommits: 0
+    totalDaysWithoutCommits: 0
+    emails[1]: broglie@google.fr
+    device: ""
+    countries: null
+    companies: []
+    totalScopes: 3
+    totalTasks: 14
+    totalTaskInDay: 0.7368421052631579
+    totalTaskInChanges: 220.21428571428572
+    totalTaskInCommits: 3.7142857142857144
+    totalTaskInFiles: 15.357142857142858
+    types:
+      fix: 31
+      doc: 1
+      "fix/": 2
+      "bugfix/": 1
+      feat: 17
+    isStaff: false
+    isDismissed: true
+    totalMoney: 6000
+    totalMoneyWorked: 2590.909090909091
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 30.5
+    maxMessageLength: 84
+  - author: Eric Arthur Blair
+    commits: 21
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,4,2,0
+      - [24]: 0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,1,2,2,0,1,0,0,0,1,1,0,0,0,1,3,7,2,0
+    firstCommit: 1653414838000
+    firstCommitTimestamp: 2022-05-24
+    lastCommit: 1708364614000
+    lastCommitTimestamp: 2024-02-19
+    lastCommitTimezone: "+03:00"
+    lastCompany: EVRONE
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 636
+    totalDaysWithCommits: 12
+    totalWeekendsDaysWithCommits: 4
+    totalDaysWithoutCommits: 292
+    emails[1]: 1984@evrone.com
+    device: ""
+    countries: null
+    companies[1]{title,from,to}:
+      EVRONE,1653414838000,1708364614000
+    totalScopes: 0
+    totalTasks: 1
+    totalTaskInDay: 0.08333333333333333
+    totalTaskInChanges: -17
+    totalTaskInCommits: 1
+    totalTaskInFiles: 1
+    types:
+      refactor: 1
+      revert: 2
+      feat: 1
+      fix: 1
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 21.19047619047619
+    maxMessageLength: 43
+  - author: Franz Kafka
+    commits: 2
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+    firstCommit: 1657007434000
+    firstCommitTimestamp: 2022-07-05
+    lastCommit: 1661764527000
+    lastCommitTimestamp: 2022-08-29
+    lastCommitTimezone: "+03:00"
+    lastCompany: EMAP
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 56
+    totalDaysWithCommits: 2
+    totalWeekendsDaysWithCommits: 0
+    totalDaysWithoutCommits: 25
+    emails[1]: kafka@emap.tk
+    device: ""
+    countries: null
+    companies[1]{title,from,to}:
+      EMAP,1657007434000,1661764527000
+    totalScopes: 0
+    totalTasks: 1
+    totalTaskInDay: 0.5
+    totalTaskInChanges: 7
+    totalTaskInCommits: 1
+    totalTaskInFiles: 1
+    types:
+      feat: 2
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 32
+    maxMessageLength: 40
+  - author: Joseph John Thomson
+    commits: 1
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+    firstCommit: 1673705197000
+    firstCommitTimestamp: 2023-01-14
+    lastCommit: 1673705197000
+    lastCommitTimestamp: 2023-01-14
+    lastCommitTimezone: "+03:00"
+    lastCompany: ""
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 1
+    totalDaysWithCommits: 1
+    totalWeekendsDaysWithCommits: 1
+    totalDaysWithoutCommits: 0
+    emails[1]: thomson@google.en
+    device: ""
+    countries: null
+    companies: []
+    totalScopes: 0
+    totalTasks: 1
+    totalTaskInDay: 1
+    totalTaskInChanges: 4
+    totalTaskInCommits: 1
+    totalTaskInFiles: 1
+    types:
+      refactor: 1
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 45
+    maxMessageLength: 45
+  - author: Erwin Schrödinger
+    commits: 1
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+    firstCommit: 1651671309000
+    firstCommitTimestamp: 2022-05-04
+    lastCommit: 1651671309000
+    lastCommitTimestamp: 2022-05-04
+    lastCommitTimezone: "+03:00"
+    lastCompany: ""
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 1
+    totalDaysWithCommits: 1
+    totalWeekendsDaysWithCommits: 0
+    totalDaysWithoutCommits: 0
+    emails[1]: cat@mail.au
+    device: ""
+    countries: null
+    companies: []
+    totalScopes: 0
+    totalTasks: 1
+    totalTaskInDay: 1
+    totalTaskInChanges: 4
+    totalTaskInCommits: 1
+    totalTaskInFiles: 1
+    types:
+      feat: 1
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 29
+    maxMessageLength: 29
+  - author: Gustav Ludwig Hertz
+    commits: 3
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+    firstCommit: 1655385000000
+    firstCommitTimestamp: 2022-06-16
+    lastCommit: 1663595591000
+    lastCommitTimestamp: 2022-09-19
+    lastCommitTimezone: "+03:00"
+    lastCompany: RADIO
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 96
+    totalDaysWithCommits: 2
+    totalWeekendsDaysWithCommits: 0
+    totalDaysWithoutCommits: 44
+    emails[1]: hertz@radio.fm
+    device: ""
+    countries: null
+    companies[1]{title,from,to}:
+      RADIO,1655385000000,1663595591000
+    totalScopes: 0
+    totalTasks: 0
+    totalTaskInDay: 0
+    totalTaskInChanges: 0
+    totalTaskInCommits: 0
+    totalTaskInFiles: 0
+    types:
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 40.666666666666664
+    maxMessageLength: 48
+  - author: Ernest Rutherford
+    commits: 3
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0
+    firstCommit: 1626100514000
+    firstCommitTimestamp: 2021-07-12
+    lastCommit: 1626106320000
+    lastCommitTimestamp: 2021-07-12
+    lastCommitTimezone: "+03:00"
+    lastCompany: ""
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 1
+    totalDaysWithCommits: 1
+    totalWeekendsDaysWithCommits: 0
+    totalDaysWithoutCommits: 0
+    emails[1]: rutherford@mail.nz
+    device: ""
+    countries: null
+    companies: []
+    totalScopes: 0
+    totalTasks: 0
+    totalTaskInDay: 0
+    totalTaskInChanges: 0
+    totalTaskInCommits: 0
+    totalTaskInFiles: 0
+    types:
+      feat: 2
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 33.666666666666664
+    maxMessageLength: 39
+  - author: "Wilhelm Röntgen [bot]"
+    commits: 3
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+    firstCommit: 1622640568000
+    firstCommitTimestamp: 2021-06-02
+    lastCommit: 1624981811000
+    lastCommitTimestamp: 2021-06-29
+    lastCommitTimezone: "+03:00"
+    lastCompany: BOT
+    lastCountry: Russia or Belarus or Turkey
+    totalDays: 28
+    totalDaysWithCommits: 3
+    totalWeekendsDaysWithCommits: 0
+    totalDaysWithoutCommits: 11
+    emails[1]: rontgen@x-ray.com
+    device: ""
+    countries[2]{title,from,fromTimestamp,fromTimezone}:
+      Yekaterinburg or Middle Asia or Pakistan,1622640568000,2021-06-02,"+05:00"
+      Russia or Belarus or Turkey,1624028290000,2021-06-18,"+03:00"
+    companies[1]{title,from,to}:
+      BOT,1622640568000,1624981811000
+    totalScopes: 0
+    totalTasks: 0
+    totalTaskInDay: 0
+    totalTaskInChanges: 0
+    totalTaskInCommits: 0
+    totalTaskInFiles: 0
+    types:
+      doc: 1
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 29.666666666666668
+    maxMessageLength: 38
+  - author: Werner Heisenberg
+    commits: 1
+    commitsByDayAndHour[7]:
+      - [24]: 0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+      - [24]: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    commitsByHour[24]: 0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    firstCommit: 1658726161000
+    firstCommitTimestamp: 2022-07-25
+    lastCommit: 1658726161000
+    lastCommitTimestamp: 2022-07-25
+    lastCommitTimezone: "+06:00"
+    lastCompany: ""
+    lastCountry: Russia
+    totalDays: 1
+    totalDaysWithCommits: 1
+    totalWeekendsDaysWithCommits: 0
+    totalDaysWithoutCommits: 0
+    emails[1]: heisenberg@mail.de
+    device: ""
+    countries: null
+    companies: []
+    totalScopes: 0
+    totalTasks: 0
+    totalTaskInDay: 0
+    totalTaskInChanges: 0
+    totalTaskInCommits: 0
+    totalTaskInFiles: 0
+    types:
+      test: 1
+    isStaff: true
+    isDismissed: true
+    totalMoney: 0
+    totalMoneyWorked: 0
+    totalMoneyLosses: 0
+    totalMoneyInWeekend: 0
+    middleMessageLength: 26
+    maxMessageLength: 26

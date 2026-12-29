@@ -1,0 +1,12 @@
+vpn:
+  "Thailand or Vietnam or Indonesia": 1
+devices:
+  unknown: 13
+  MacBook: 1
+totalInfo[3]:
+  - country: Russia or Belarus or Turkey
+    employments[12]: Albert Einstein,Niels Bohr,Leo Landau,Maria Curie,Max Ludwig Planck,Eric Arthur Blair,Franz Kafka,Joseph John Thomson,Erwin Schrödinger,Gustav Ludwig Hertz,Ernest Rutherford,"Wilhelm Röntgen [bot]"
+  - country: France
+    employments[1]: Louis de Broglie
+  - country: Russia
+    employments[1]: Werner Heisenberg

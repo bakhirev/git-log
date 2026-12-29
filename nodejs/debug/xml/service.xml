@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service>
+  <item>
+    <type>PR_GITHUB</type>
+    <commits>180</commits>
+    <from>2021-02-16</from>
+    <to>2021-06-11</to>
+  </item>
+  <item>
+    <type>PR_BITBUCKET</type>
+    <commits>2956</commits>
+    <from>2021-06-15</from>
+    <to>2024-05-22</to>
+  </item>
+</service>

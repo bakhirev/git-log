@@ -1,0 +1,92 @@
+[4]:
+  - taskCode: TASK
+    tasks: 2326
+    from: 1613033861000
+    to: 1716461656000
+    authors[10]{author,totalDays,totalDaysInProject,totalTasks,firstCommit,lastCommit}:
+      Albert Einstein,727,1192,1409,1613033861000,1715936431000
+      Niels Bohr,428,854,473,1642679441000,1716461656000
+      Leo Landau,309,544,315,1616767818000,1663758500000
+      Maria Curie,150,456,234,1669720050000,1709034567000
+      Max Ludwig Planck,162,427,151,1642688845000,1679577874000
+      Louis de Broglie,19,33,14,1642764708000,1645563079000
+      Eric Arthur Blair,1,1,1,1672399795000,1672399795000
+      Franz Kafka,1,1,1,1657007434000,1657007434000
+      Joseph John Thomson,1,1,1,1673705197000,1673705197000
+      Erwin Schrödinger,1,1,1,1651671309000,1651671309000
+    months[33]{month,year,newTaskInMonth,tasksFixedThisGroup,tasksInBacklog,tasksForThisGroup,tasksPerUser,programmistInThisGroup,allProgrammistInDepartment,allUsersInDepartment,allMiddleUsersInDepartment}:
+      3,2024,257,33,55,88,44,2,6,11,9
+      2,2024,202,59,60,119,60,2,4,7,9
+      1,2024,354,86,97,183,61,3,6,11,9
+      0,2024,238,63,61,124,42,3,6,11,12
+      11,2023,304,57,49,106,36,3,9,16,14
+      10,2023,552,82,97,179,60,3,10,17,15
+      9,2023,502,70,120,190,64,3,8,14,12
+      8,2023,300,62,106,168,84,2,4,7,9
+      7,2023,325,56,118,174,87,2,4,7,7
+      6,2023,302,52,90,142,71,2,5,9,9
+      3,2023,272,82,45,127,43,3,7,12,10
+      2,2023,252,128,46,174,44,4,6,11,15
+      1,2023,916,112,156,268,67,4,14,23,19
+      0,2023,852,88,91,179,60,3,15,25,23
+      11,2022,982,162,158,320,80,4,13,22,21
+      10,2022,765,120,204,324,81,4,10,17,18
+      9,2022,737,80,151,231,77,3,10,17,19
+      8,2022,641,65,106,171,43,4,15,25,19
+      7,2022,376,67,113,180,45,4,9,16,17
+      6,2022,354,93,121,214,54,4,7,12,13
+      5,2022,385,95,141,236,59,4,7,12,13
+      4,2022,459,88,140,228,57,4,9,16,14
+      3,2022,305,68,85,153,39,4,8,14,15
+      0,2022,215,48,60,108,22,5,10,17,14
+      11,2021,209,40,40,80,40,2,6,11,14
+      10,2021,233,30,28,58,29,2,9,16,12
+      9,2021,262,57,56,113,57,2,5,9,12
+      8,2021,302,58,56,114,57,2,6,11,9
+      7,2021,277,73,100,173,87,2,4,7,9
+      6,2021,230,39,66,105,53,2,5,9,7
+      5,2021,149,38,48,86,43,2,4,7,7
+      4,2021,99,29,32,61,31,2,4,7,6
+      3,2021,118,40,44,84,42,2,3,5,5
+    totalDays: 1198
+    totalDaysWorked: 862
+    totalAuthors: 10
+    isActive: true
+    linesInTask: 92
+  - taskCode: JIRA
+    tasks: 41
+    from: 1710491842000
+    to: 1716534921000
+    authors[1]{author,totalDays,totalDaysInProject,totalTasks,firstCommit,lastCommit}:
+      Albert Einstein,30,70,41,1710491842000,1716534921000
+    months: []
+    totalDays: 70
+    totalDaysWorked: 30
+    totalAuthors: 1
+    isActive: true
+    linesInTask: 20
+  - taskCode: TRACKER
+    tasks: 18
+    from: 1681802968000
+    to: 1683725593000
+    authors[2]{author,totalDays,totalDaysInProject,totalTasks,firstCommit,lastCommit}:
+      Albert Einstein,8,10,13,1681802968000,1682629933000
+      Maria Curie,7,23,5,1681809024000,1683725593000
+    months: []
+    totalDays: 23
+    totalDaysWorked: 11
+    totalAuthors: 2
+    isActive: false
+    linesInTask: 5191
+  - taskCode: SUDO
+    tasks: 1
+    from: 1613133030000
+    to: 1613133717000
+    authors[1]{author,totalDays,totalDaysInProject,totalTasks,firstCommit,lastCommit}:
+      Albert Einstein,1,1,1,1613133030000,1613133717000
+    months: []
+    totalDays: 1
+    totalDaysWorked: 1
+    totalAuthors: 1
+    isActive: false
+    linesInTask: 31

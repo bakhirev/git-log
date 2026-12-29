@@ -1,0 +1,208 @@
+[42]:
+  - extension: tsx
+    task: TASK-9
+    path: App.test.tsx
+    files: 508
+    removedFiles: 954
+  - extension: ts
+    task: TASK-9
+    path: react-app-env.d.ts
+    files: 319
+    removedFiles: 912
+  - extension: scss
+    task: TASK-9
+    path: index.scss
+    files: 140
+    removedFiles: 212
+  - extension: html
+    task: TASK-311
+    path: index.html
+    files: 4
+    removedFiles: 4
+  - extension: js
+    task: TASK-13
+    path: generateFlagComponents.js
+    files: 3
+    removedFiles: 11
+  - extension: md
+    task: TASK-8
+    path: README.md
+    files: 2
+    removedFiles: 4
+  - extension: svg
+    task: TASK-9
+    path: logo.svg
+    files: 2
+    removedFiles: 1581
+  - extension: json
+    task: TRACKER-2808
+    path: manifest.json
+    files: 1
+    removedFiles: 7
+  - extension: Dockerfile
+    task: TASK-75
+    path: Dockerfile
+    files: 1
+    removedFiles: 0
+  - extension: conf
+    task: TASK-70
+    path: nginx.conf
+    files: 1
+    removedFiles: 5
+  - extension: cjs
+    task: TASK-16
+    path: HttpMock.cjs
+    files: 1
+    removedFiles: 12
+  - extension: npmrc
+    task: TASK-2276
+    path: .npmrc
+    files: 1
+    removedFiles: 0
+  - extension: mailmap
+    task: TASK-3382
+    path: .mailmap
+    files: 1
+    removedFiles: 0
+  - extension: env
+    task: TRACKER-2808
+    path: .env
+    files: 1
+    removedFiles: 0
+  - extension: development
+    task: TRACKER-2808
+    path: .env.development
+    files: 1
+    removedFiles: 0
+  - extension: ci
+    task: TRACKER-2808
+    path: Dockerfile.ci
+    files: 1
+    removedFiles: 0
+  - extension: ico
+    path: favicon.ico
+    files: 0
+    removedFiles: 1
+  - extension: png
+    path: logo192.png
+    files: 0
+    removedFiles: 37
+  - extension: txt
+    task: TASK-0000
+    path: robots.txt
+    files: 0
+    removedFiles: 1
+  - extension: css
+    path: App.css
+    files: 0
+    removedFiles: 5
+  - extension: snap
+    task: TASK-13
+    path: Accordion.test.tsx.snap
+    files: 0
+    removedFiles: 44
+  - extension: eot
+    task: TASK-13
+    path: bettaGroupUI-Medium.eot
+    files: 0
+    removedFiles: 3
+  - extension: ttf
+    task: TASK-13
+    path: bettaGroupUI-Medium.ttf
+    files: 0
+    removedFiles: 7
+  - extension: woff
+    task: TASK-13
+    path: bettaGroupUI-Medium.woff
+    files: 0
+    removedFiles: 6
+  - extension: woff2
+    task: TASK-13
+    path: bettaGroupUI-Medium.woff2
+    files: 0
+    removedFiles: 3
+  - extension: ijmap
+    task: TASK-13
+    path: MaterialIcons-Regular.ijmap
+    files: 0
+    removedFiles: 1
+  - extension: yml
+    task: TASK-175
+    path: docker-compose.yml
+    files: 0
+    removedFiles: 1
+  - extension: yaml
+    task: TASK-313
+    path: Chart.yaml
+    files: 0
+    removedFiles: 18
+  - extension: tpl
+    task: TASK-313
+    path: _helpers.tpl
+    files: 0
+    removedFiles: 1
+  - extension: jpg
+    task: TASK-347
+    path: authorization.jpg
+    files: 0
+    removedFiles: 1
+  - extension: vue
+    task: TASK-962
+    path: ExcelTableBody.vue
+    files: 0
+    removedFiles: 4
+  - extension: coreStyle
+    task: TASK-5131
+    path: coreStyle
+    files: 0
+    removedFiles: 1
+  - extension: browserlistrc
+    task: TRACKER-2808
+    path: .browserlistrc
+    files: 0
+    removedFiles: 1
+  - extension: dockerignore
+    task: TRACKER-2808
+    path: .dockerignore
+    files: 0
+    removedFiles: 1
+  - extension: production
+    task: TRACKER-2808
+    path: .env.production
+    files: 0
+    removedFiles: 1
+  - extension: gitattributes
+    task: TRACKER-2808
+    path: .gitattributes
+    files: 0
+    removedFiles: 1
+  - extension: commit-msg
+    task: TRACKER-2808
+    path: commit-msg
+    files: 0
+    removedFiles: 1
+  - extension: pre-commit
+    task: TRACKER-2808
+    path: pre-commit
+    files: 0
+    removedFiles: 1
+  - extension: stylelintignore
+    task: TRACKER-2808
+    path: .stylelintignore
+    files: 0
+    removedFiles: 1
+  - extension: versionrc
+    task: TRACKER-2808
+    path: .versionrc
+    files: 0
+    removedFiles: 1
+  - extension: dio
+    task: TRACKER-2808
+    path: arch.dio
+    files: 0
+    removedFiles: 1
+  - extension: sh
+    task: TRACKER-2808
+    path: start-nginx.sh
+    files: 0
+    removedFiles: 1

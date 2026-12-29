@@ -1,0 +1,217 @@
+- company: EMAP
+  from: 1612876095000
+  to: 1716534921000
+  authors:
+    - author: Albert Einstein
+      totalDaysWorked: 744
+      totalDaysInProject: 1200
+      totalTasks: 1464
+      taskCodes:
+        - TASK
+        - SUDO
+        - TRACKER
+        - JIRA
+      firstCommit: 1612876095000
+      lastCommit: 1716534921000
+    - author: Franz Kafka
+      totalDaysWorked: 2
+      totalDaysInProject: 56
+      totalTasks: 1
+      taskCodes:
+        - TASK
+      firstCommit: 1657007434000
+      lastCommit: 1661764527000
+  taskCodes:
+    - taskCode: TASK
+      totalDaysWorked: 724
+      totalTasks: 1407
+      totalAuthors: 2
+      authors:
+        - Albert Einstein
+        - Franz Kafka
+      firstCommit: 1613033861000
+      lastCommit: 1715936431000
+    - taskCode: JIRA
+      totalDaysWorked: 30
+      totalTasks: 41
+      totalAuthors: 1
+      authors:
+        - Albert Einstein
+      firstCommit: 1710491842000
+      lastCommit: 1716534921000
+    - taskCode: TRACKER
+      totalDaysWorked: 8
+      totalTasks: 13
+      totalAuthors: 1
+      authors:
+        - Albert Einstein
+      firstCommit: 1681802968000
+      lastCommit: 1682629933000
+  totalTasks: 1465
+  totalTaskCodes: 3
+  totalDays: 1200
+  totalDaysWorked: 744
+  totalAuthors: 2
+  isActive: true
+  linesInTask: 115
+- company: CCCP
+  from: 1616767818000
+  to: 1663758500000
+  authors:
+    - author: Leo Landau
+      totalDaysWorked: 309
+      totalDaysInProject: 544
+      totalTasks: 315
+      taskCodes:
+        - TASK
+      firstCommit: 1616767818000
+      lastCommit: 1663758500000
+  taskCodes:
+    - taskCode: TASK
+      totalDaysWorked: 309
+      totalTasks: 315
+      totalAuthors: 1
+      authors:
+        - Leo Landau
+      firstCommit: 1616767818000
+      lastCommit: 1663758500000
+  totalTasks: 315
+  totalTaskCodes: 1
+  totalDays: 544
+  totalDaysWorked: 309
+  totalAuthors: 1
+  isActive: false
+  linesInTask: 118
+- company: X-RAY
+  from: 1669720050000
+  to: 1709034567000
+  authors:
+    - author: Maria Curie
+      totalDaysWorked: 157
+      totalDaysInProject: 456
+      totalTasks: 240
+      taskCodes:
+        - TASK
+        - TRACKER
+        - TASKK
+      firstCommit: 1669720050000
+      lastCommit: 1709034567000
+  taskCodes:
+    - taskCode: TASK
+      totalDaysWorked: 150
+      totalTasks: 234
+      totalAuthors: 1
+      authors:
+        - Maria Curie
+      firstCommit: 1669720050000
+      lastCommit: 1709034567000
+    - taskCode: TRACKER
+      totalDaysWorked: 7
+      totalTasks: 5
+      totalAuthors: 1
+      authors:
+        - Maria Curie
+      firstCommit: 1681809024000
+      lastCommit: 1683725593000
+  totalTasks: 240
+  totalTaskCodes: 2
+  totalDays: 456
+  totalDaysWorked: 157
+  totalAuthors: 1
+  isActive: false
+  linesInTask: 813
+- company: LUXOFT
+  from: 1642688845000
+  to: 1679577874000
+  authors:
+    - author: Max Ludwig Planck
+      totalDaysWorked: 162
+      totalDaysInProject: 427
+      totalTasks: 151
+      taskCodes:
+        - TASK
+      firstCommit: 1642688845000
+      lastCommit: 1679577874000
+    - author: Albert Einstein
+      totalDaysWorked: 3
+      totalDaysInProject: 2
+      totalTasks: 5
+      taskCodes:
+        - TASK
+      firstCommit: 1668876828000
+      lastCommit: 1669033410000
+  taskCodes:
+    - taskCode: TASK
+      totalDaysWorked: 164
+      totalTasks: 156
+      totalAuthors: 2
+      authors:
+        - Max Ludwig Planck
+        - Albert Einstein
+      firstCommit: 1642688845000
+      lastCommit: 1679577874000
+  totalTasks: 156
+  totalTaskCodes: 1
+  totalDays: 427
+  totalDaysWorked: 164
+  totalAuthors: 2
+  isActive: false
+  linesInTask: 90
+- company: EVRONE
+  from: 1653414838000
+  to: 1708364614000
+  authors:
+    - author: Eric Arthur Blair
+      totalDaysWorked: 12
+      totalDaysInProject: 636
+      totalTasks: 1
+      taskCodes:
+        - TASK
+      firstCommit: 1653414838000
+      lastCommit: 1708364614000
+  taskCodes: []
+  totalTasks: 1
+  totalTaskCodes: 0
+  totalDays: 636
+  totalDaysWorked: 12
+  totalAuthors: 1
+  isActive: false
+  linesInTask: 9
+- company: BOT
+  from: 1622640568000
+  to: 1624981811000
+  authors:
+    - author: "Wilhelm Röntgen [bot]"
+      totalDaysWorked: 3
+      totalDaysInProject: 28
+      totalTasks: 0
+      taskCodes: []
+      firstCommit: 1622640568000
+      lastCommit: 1624981811000
+  taskCodes: []
+  totalTasks: 0
+  totalTaskCodes: 0
+  totalDays: 28
+  totalDaysWorked: 3
+  totalAuthors: 1
+  isActive: false
+  linesInTask: 10
+- company: RADIO
+  from: 1655385000000
+  to: 1663595591000
+  authors:
+    - author: Gustav Ludwig Hertz
+      totalDaysWorked: 2
+      totalDaysInProject: 96
+      totalTasks: 0
+      taskCodes: []
+      firstCommit: 1655385000000
+      lastCommit: 1663595591000
+  taskCodes: []
+  totalTasks: 0
+  totalTaskCodes: 0
+  totalDays: 96
+  totalDaysWorked: 2
+  totalAuthors: 1
+  isActive: false
+  linesInTask: 5

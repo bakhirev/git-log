@@ -1,0 +1,491 @@
+- taskCode: TASK
+  tasks: 2326
+  from: 1613033861000
+  to: 1716461656000
+  authors:
+    - author: Albert Einstein
+      totalDays: 727
+      totalDaysInProject: 1192
+      totalTasks: 1409
+      firstCommit: 1613033861000
+      lastCommit: 1715936431000
+    - author: Niels Bohr
+      totalDays: 428
+      totalDaysInProject: 854
+      totalTasks: 473
+      firstCommit: 1642679441000
+      lastCommit: 1716461656000
+    - author: Leo Landau
+      totalDays: 309
+      totalDaysInProject: 544
+      totalTasks: 315
+      firstCommit: 1616767818000
+      lastCommit: 1663758500000
+    - author: Maria Curie
+      totalDays: 150
+      totalDaysInProject: 456
+      totalTasks: 234
+      firstCommit: 1669720050000
+      lastCommit: 1709034567000
+    - author: Max Ludwig Planck
+      totalDays: 162
+      totalDaysInProject: 427
+      totalTasks: 151
+      firstCommit: 1642688845000
+      lastCommit: 1679577874000
+    - author: Louis de Broglie
+      totalDays: 19
+      totalDaysInProject: 33
+      totalTasks: 14
+      firstCommit: 1642764708000
+      lastCommit: 1645563079000
+    - author: Eric Arthur Blair
+      totalDays: 1
+      totalDaysInProject: 1
+      totalTasks: 1
+      firstCommit: 1672399795000
+      lastCommit: 1672399795000
+    - author: Franz Kafka
+      totalDays: 1
+      totalDaysInProject: 1
+      totalTasks: 1
+      firstCommit: 1657007434000
+      lastCommit: 1657007434000
+    - author: Joseph John Thomson
+      totalDays: 1
+      totalDaysInProject: 1
+      totalTasks: 1
+      firstCommit: 1673705197000
+      lastCommit: 1673705197000
+    - author: Erwin Schrödinger
+      totalDays: 1
+      totalDaysInProject: 1
+      totalTasks: 1
+      firstCommit: 1651671309000
+      lastCommit: 1651671309000
+  months:
+    - month: 3
+      year: 2024
+      newTaskInMonth: 257
+      tasksFixedThisGroup: 33
+      tasksInBacklog: 55
+      tasksForThisGroup: 88
+      tasksPerUser: 44
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 6
+      allUsersInDepartment: 11
+      allMiddleUsersInDepartment: 9
+    - month: 2
+      year: 2024
+      newTaskInMonth: 202
+      tasksFixedThisGroup: 59
+      tasksInBacklog: 60
+      tasksForThisGroup: 119
+      tasksPerUser: 60
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 4
+      allUsersInDepartment: 7
+      allMiddleUsersInDepartment: 9
+    - month: 1
+      year: 2024
+      newTaskInMonth: 354
+      tasksFixedThisGroup: 86
+      tasksInBacklog: 97
+      tasksForThisGroup: 183
+      tasksPerUser: 61
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 6
+      allUsersInDepartment: 11
+      allMiddleUsersInDepartment: 9
+    - month: 0
+      year: 2024
+      newTaskInMonth: 238
+      tasksFixedThisGroup: 63
+      tasksInBacklog: 61
+      tasksForThisGroup: 124
+      tasksPerUser: 42
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 6
+      allUsersInDepartment: 11
+      allMiddleUsersInDepartment: 12
+    - month: 11
+      year: 2023
+      newTaskInMonth: 304
+      tasksFixedThisGroup: 57
+      tasksInBacklog: 49
+      tasksForThisGroup: 106
+      tasksPerUser: 36
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 9
+      allUsersInDepartment: 16
+      allMiddleUsersInDepartment: 14
+    - month: 10
+      year: 2023
+      newTaskInMonth: 552
+      tasksFixedThisGroup: 82
+      tasksInBacklog: 97
+      tasksForThisGroup: 179
+      tasksPerUser: 60
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 10
+      allUsersInDepartment: 17
+      allMiddleUsersInDepartment: 15
+    - month: 9
+      year: 2023
+      newTaskInMonth: 502
+      tasksFixedThisGroup: 70
+      tasksInBacklog: 120
+      tasksForThisGroup: 190
+      tasksPerUser: 64
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 8
+      allUsersInDepartment: 14
+      allMiddleUsersInDepartment: 12
+    - month: 8
+      year: 2023
+      newTaskInMonth: 300
+      tasksFixedThisGroup: 62
+      tasksInBacklog: 106
+      tasksForThisGroup: 168
+      tasksPerUser: 84
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 4
+      allUsersInDepartment: 7
+      allMiddleUsersInDepartment: 9
+    - month: 7
+      year: 2023
+      newTaskInMonth: 325
+      tasksFixedThisGroup: 56
+      tasksInBacklog: 118
+      tasksForThisGroup: 174
+      tasksPerUser: 87
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 4
+      allUsersInDepartment: 7
+      allMiddleUsersInDepartment: 7
+    - month: 6
+      year: 2023
+      newTaskInMonth: 302
+      tasksFixedThisGroup: 52
+      tasksInBacklog: 90
+      tasksForThisGroup: 142
+      tasksPerUser: 71
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 5
+      allUsersInDepartment: 9
+      allMiddleUsersInDepartment: 9
+    - month: 3
+      year: 2023
+      newTaskInMonth: 272
+      tasksFixedThisGroup: 82
+      tasksInBacklog: 45
+      tasksForThisGroup: 127
+      tasksPerUser: 43
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 7
+      allUsersInDepartment: 12
+      allMiddleUsersInDepartment: 10
+    - month: 2
+      year: 2023
+      newTaskInMonth: 252
+      tasksFixedThisGroup: 128
+      tasksInBacklog: 46
+      tasksForThisGroup: 174
+      tasksPerUser: 44
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 6
+      allUsersInDepartment: 11
+      allMiddleUsersInDepartment: 15
+    - month: 1
+      year: 2023
+      newTaskInMonth: 916
+      tasksFixedThisGroup: 112
+      tasksInBacklog: 156
+      tasksForThisGroup: 268
+      tasksPerUser: 67
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 14
+      allUsersInDepartment: 23
+      allMiddleUsersInDepartment: 19
+    - month: 0
+      year: 2023
+      newTaskInMonth: 852
+      tasksFixedThisGroup: 88
+      tasksInBacklog: 91
+      tasksForThisGroup: 179
+      tasksPerUser: 60
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 15
+      allUsersInDepartment: 25
+      allMiddleUsersInDepartment: 23
+    - month: 11
+      year: 2022
+      newTaskInMonth: 982
+      tasksFixedThisGroup: 162
+      tasksInBacklog: 158
+      tasksForThisGroup: 320
+      tasksPerUser: 80
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 13
+      allUsersInDepartment: 22
+      allMiddleUsersInDepartment: 21
+    - month: 10
+      year: 2022
+      newTaskInMonth: 765
+      tasksFixedThisGroup: 120
+      tasksInBacklog: 204
+      tasksForThisGroup: 324
+      tasksPerUser: 81
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 10
+      allUsersInDepartment: 17
+      allMiddleUsersInDepartment: 18
+    - month: 9
+      year: 2022
+      newTaskInMonth: 737
+      tasksFixedThisGroup: 80
+      tasksInBacklog: 151
+      tasksForThisGroup: 231
+      tasksPerUser: 77
+      programmistInThisGroup: 3
+      allProgrammistInDepartment: 10
+      allUsersInDepartment: 17
+      allMiddleUsersInDepartment: 19
+    - month: 8
+      year: 2022
+      newTaskInMonth: 641
+      tasksFixedThisGroup: 65
+      tasksInBacklog: 106
+      tasksForThisGroup: 171
+      tasksPerUser: 43
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 15
+      allUsersInDepartment: 25
+      allMiddleUsersInDepartment: 19
+    - month: 7
+      year: 2022
+      newTaskInMonth: 376
+      tasksFixedThisGroup: 67
+      tasksInBacklog: 113
+      tasksForThisGroup: 180
+      tasksPerUser: 45
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 9
+      allUsersInDepartment: 16
+      allMiddleUsersInDepartment: 17
+    - month: 6
+      year: 2022
+      newTaskInMonth: 354
+      tasksFixedThisGroup: 93
+      tasksInBacklog: 121
+      tasksForThisGroup: 214
+      tasksPerUser: 54
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 7
+      allUsersInDepartment: 12
+      allMiddleUsersInDepartment: 13
+    - month: 5
+      year: 2022
+      newTaskInMonth: 385
+      tasksFixedThisGroup: 95
+      tasksInBacklog: 141
+      tasksForThisGroup: 236
+      tasksPerUser: 59
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 7
+      allUsersInDepartment: 12
+      allMiddleUsersInDepartment: 13
+    - month: 4
+      year: 2022
+      newTaskInMonth: 459
+      tasksFixedThisGroup: 88
+      tasksInBacklog: 140
+      tasksForThisGroup: 228
+      tasksPerUser: 57
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 9
+      allUsersInDepartment: 16
+      allMiddleUsersInDepartment: 14
+    - month: 3
+      year: 2022
+      newTaskInMonth: 305
+      tasksFixedThisGroup: 68
+      tasksInBacklog: 85
+      tasksForThisGroup: 153
+      tasksPerUser: 39
+      programmistInThisGroup: 4
+      allProgrammistInDepartment: 8
+      allUsersInDepartment: 14
+      allMiddleUsersInDepartment: 15
+    - month: 0
+      year: 2022
+      newTaskInMonth: 215
+      tasksFixedThisGroup: 48
+      tasksInBacklog: 60
+      tasksForThisGroup: 108
+      tasksPerUser: 22
+      programmistInThisGroup: 5
+      allProgrammistInDepartment: 10
+      allUsersInDepartment: 17
+      allMiddleUsersInDepartment: 14
+    - month: 11
+      year: 2021
+      newTaskInMonth: 209
+      tasksFixedThisGroup: 40
+      tasksInBacklog: 40
+      tasksForThisGroup: 80
+      tasksPerUser: 40
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 6
+      allUsersInDepartment: 11
+      allMiddleUsersInDepartment: 14
+    - month: 10
+      year: 2021
+      newTaskInMonth: 233
+      tasksFixedThisGroup: 30
+      tasksInBacklog: 28
+      tasksForThisGroup: 58
+      tasksPerUser: 29
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 9
+      allUsersInDepartment: 16
+      allMiddleUsersInDepartment: 12
+    - month: 9
+      year: 2021
+      newTaskInMonth: 262
+      tasksFixedThisGroup: 57
+      tasksInBacklog: 56
+      tasksForThisGroup: 113
+      tasksPerUser: 57
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 5
+      allUsersInDepartment: 9
+      allMiddleUsersInDepartment: 12
+    - month: 8
+      year: 2021
+      newTaskInMonth: 302
+      tasksFixedThisGroup: 58
+      tasksInBacklog: 56
+      tasksForThisGroup: 114
+      tasksPerUser: 57
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 6
+      allUsersInDepartment: 11
+      allMiddleUsersInDepartment: 9
+    - month: 7
+      year: 2021
+      newTaskInMonth: 277
+      tasksFixedThisGroup: 73
+      tasksInBacklog: 100
+      tasksForThisGroup: 173
+      tasksPerUser: 87
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 4
+      allUsersInDepartment: 7
+      allMiddleUsersInDepartment: 9
+    - month: 6
+      year: 2021
+      newTaskInMonth: 230
+      tasksFixedThisGroup: 39
+      tasksInBacklog: 66
+      tasksForThisGroup: 105
+      tasksPerUser: 53
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 5
+      allUsersInDepartment: 9
+      allMiddleUsersInDepartment: 7
+    - month: 5
+      year: 2021
+      newTaskInMonth: 149
+      tasksFixedThisGroup: 38
+      tasksInBacklog: 48
+      tasksForThisGroup: 86
+      tasksPerUser: 43
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 4
+      allUsersInDepartment: 7
+      allMiddleUsersInDepartment: 7
+    - month: 4
+      year: 2021
+      newTaskInMonth: 99
+      tasksFixedThisGroup: 29
+      tasksInBacklog: 32
+      tasksForThisGroup: 61
+      tasksPerUser: 31
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 4
+      allUsersInDepartment: 7
+      allMiddleUsersInDepartment: 6
+    - month: 3
+      year: 2021
+      newTaskInMonth: 118
+      tasksFixedThisGroup: 40
+      tasksInBacklog: 44
+      tasksForThisGroup: 84
+      tasksPerUser: 42
+      programmistInThisGroup: 2
+      allProgrammistInDepartment: 3
+      allUsersInDepartment: 5
+      allMiddleUsersInDepartment: 5
+  totalDays: 1198
+  totalDaysWorked: 862
+  totalAuthors: 10
+  isActive: true
+  linesInTask: 92
+- taskCode: JIRA
+  tasks: 41
+  from: 1710491842000
+  to: 1716534921000
+  authors:
+    - author: Albert Einstein
+      totalDays: 30
+      totalDaysInProject: 70
+      totalTasks: 41
+      firstCommit: 1710491842000
+      lastCommit: 1716534921000
+  months: []
+  totalDays: 70
+  totalDaysWorked: 30
+  totalAuthors: 1
+  isActive: true
+  linesInTask: 20
+- taskCode: TRACKER
+  tasks: 18
+  from: 1681802968000
+  to: 1683725593000
+  authors:
+    - author: Albert Einstein
+      totalDays: 8
+      totalDaysInProject: 10
+      totalTasks: 13
+      firstCommit: 1681802968000
+      lastCommit: 1682629933000
+    - author: Maria Curie
+      totalDays: 7
+      totalDaysInProject: 23
+      totalTasks: 5
+      firstCommit: 1681809024000
+      lastCommit: 1683725593000
+  months: []
+  totalDays: 23
+  totalDaysWorked: 11
+  totalAuthors: 2
+  isActive: false
+  linesInTask: 5191
+- taskCode: SUDO
+  tasks: 1
+  from: 1613133030000
+  to: 1613133717000
+  authors:
+    - author: Albert Einstein
+      totalDays: 1
+      totalDaysInProject: 1
+      totalTasks: 1
+      firstCommit: 1613133030000
+      lastCommit: 1613133717000
+  months: []
+  totalDays: 1
+  totalDaysWorked: 1
+  totalAuthors: 1
+  isActive: false
+  linesInTask: 31

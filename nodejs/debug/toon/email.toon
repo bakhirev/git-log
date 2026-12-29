@@ -1,0 +1,20 @@
+[19]{author,email,from,to,company,type}:
+  Albert Einstein,instein@emap.de,1612876095000,1716534921000,EMAP,2
+  Albert Einstein,instein@emap.tt,1664255952000,1664255952000,EMAP,2
+  Albert Einstein,instein@luxoft.de,1668876828000,1669033410000,LUXOFT,2
+  Albert Einstein,114356101+bakhirev@users.noreply.github.com,1653373229000,1653373229000,"",4
+  Niels Bohr,bor@mail.dn,1642679441000,1716461656000,"",1
+  Niels Bohr,192-168-1-52.local,1667213414000,1667213414000,"",5
+  Niels Bohr,MacBook-Pro-Niels.local,1667221651000,1667221651000,"",6
+  Leo Landau,landau@cccp.com,1616767818000,1663758500000,CCCP,2
+  Maria Curie,marry@x-ray.com,1669720050000,1709034567000,X-RAY,2
+  Max Ludwig Planck,planck@luxoft.ge,1642688845000,1679577874000,LUXOFT,2
+  Louis de Broglie,broglie@google.fr,1642764708000,1645563079000,"",1
+  Eric Arthur Blair,1984@evrone.com,1653414838000,1708364614000,EVRONE,2
+  Franz Kafka,kafka@emap.tk,1657007434000,1661764527000,EMAP,2
+  Joseph John Thomson,thomson@google.en,1673705197000,1673705197000,"",1
+  Erwin Schrödinger,cat@mail.au,1651671309000,1651671309000,"",1
+  Gustav Ludwig Hertz,hertz@radio.fm,1655385000000,1663595591000,RADIO,2
+  Ernest Rutherford,rutherford@mail.nz,1626100514000,1626106320000,"",1
+  "Wilhelm Röntgen [bot]",rontgen@x-ray.com,1622640568000,1624981811000,BOT,2
+  Werner Heisenberg,heisenberg@mail.de,1658726161000,1658726161000,"",1

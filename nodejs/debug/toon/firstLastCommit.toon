@@ -1,0 +1,81 @@
+first:
+  date: "2021-02-09T16:08:15+03:00"
+  day: 1
+  dayInMonth: 9
+  hours: 16
+  minutes: 8
+  month: 1
+  year: 2021
+  week: 2021-W7
+  timezone: "+03:00"
+  timestamp: 2021-02-09
+  milliseconds: 1612876095000
+  author: Albert Einstein
+  email: instein@emap.de
+  emailType: 2
+  message: Initialize project using Create React App
+  company: EMAP
+  country: Russia or Belarus or Turkey
+  device: ""
+  text: Initialize project using Create React App
+  type: ""
+  scope: ""
+  fileChanges[20]{id,path,action,addedLines,removedLines,changedLines}:
+    .gitignore,.gitignore,A,23,0,0
+    readme.md,README.md,A,46,0,0
+    package-lock.json,package-lock.json,A,37699,0,0
+    package.json,package.json,A,43,0,0
+    public/favicon.ico,public/favicon.ico,A,0,0,0
+    public/index.html,public/index.html,A,43,0,0
+    public/logo192.png,public/logo192.png,A,0,0,0
+    public/logo512.png,public/logo512.png,A,0,0,0
+    public/manifest.json,public/manifest.json,A,25,0,0
+    public/robots.txt,public/robots.txt,A,3,0,0
+    src/app.css,src/App.css,A,38,0,0
+    src/app.test.tsx,src/App.test.tsx,A,9,0,0
+    src/app.tsx,src/App.tsx,A,26,0,0
+    src/index.css,src/index.css,A,13,0,0
+    src/index.tsx,src/index.tsx,A,17,0,0
+    src/logo.svg,src/logo.svg,A,1,0,0
+    src/react-app-env.d.ts,src/react-app-env.d.ts,A,1,0,0
+    src/reportwebvitals.ts,src/reportWebVitals.ts,A,15,0,0
+    src/setuptests.ts,src/setupTests.ts,A,5,0,0
+    tsconfig.json,tsconfig.json,A,26,0,0
+  task: ""
+  taskNumber: ""
+  taskCode: ""
+  changes: 0
+  added: 38033
+  removed: 0
+last:
+  date: "2024-05-24T10:15:21+03:00"
+  day: 4
+  dayInMonth: 24
+  hours: 10
+  minutes: 15
+  month: 4
+  year: 2024
+  week: 2024-W21
+  timezone: "+03:00"
+  timestamp: 2024-05-24
+  milliseconds: 1716534921000
+  author: Albert Einstein
+  email: instein@emap.de
+  emailType: 2
+  message: "JIRA-1227 fix(profile): change validation"
+  company: EMAP
+  country: Russia or Belarus or Turkey
+  device: ""
+  text: change validation
+  type: fix
+  scope: profile
+  fileChanges[3]{id,path,action,addedLines,removedLines,changedLines}:
+    src/ts/pages/builder/helpers/access-details/validationrules.test.ts,src/ts/pages/Builder/helpers/access-details/validationRules.test.ts,M,7,0,2
+    src/ts/pages/builder/helpers/access-details/validationrules.ts,src/ts/pages/Builder/helpers/access-details/validationRules.ts,M,14,0,0
+    src/ts/pages/builder/pages/accessdetails.tsx,src/ts/pages/Builder/pages/AccessDetails.tsx,M,0,4,1
+  task: JIRA-1227
+  taskNumber: 1227
+  taskCode: JIRA
+  changes: 3
+  added: 21
+  removed: 4

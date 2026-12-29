@@ -36,10 +36,10 @@ Task code "TASK" collected 2326 tasks from 2021-02-11 to 2024-05-23 (1198 days, 
 - 2021-07 tasks 230 new, 39 fixed, 66 in backlog. The possible number of people in department 9.
 - 2021-06 tasks 149 new, 38 fixed, 48 in backlog. The possible number of people in department 7.
 - 2021-05 tasks 99 new, 29 fixed, 32 in backlog. The possible number of people in department 7.
-- 2021-04 tasks 118 new, 40 fixed, 44 in backlog. The possible number of people in department 5..
+- 2021-04 tasks 118 new, 40 fixed, 44 in backlog. The possible number of people in department 5.
 
-Task code "JIRA" collected 41 tasks from 2024-03-15 to 2024-05-24 (70 days, 30 days with commits) with 1 authors. The average task size was 20 lines. Status: still active. Authors: Albert Einstein: 41 tasks, 30 days (from 2024-03-15 to 2024-05-24). Details by months: unknown.
+Task code "JIRA" collected 41 tasks from 2024-03-15 to 2024-05-24 (70 days, 30 days with commits) with 1 authors. The average task size was 20 lines. Status: still active. Authors: Albert Einstein: 41 tasks, 30 days (from 2024-03-15 to 2024-05-24). Details by months: unknown
 
-Task code "TRACKER" collected 18 tasks from 2023-04-18 to 2023-05-10 (23 days, 11 days with commits) with 2 authors. The average task size was 5191 lines. Status: no longer active. Authors: Albert Einstein: 13 tasks, 8 days (from 2023-04-18 to 2023-04-27), Maria Curie: 5 tasks, 7 days (from 2023-04-18 to 2023-05-10). Details by months: unknown.
+Task code "TRACKER" collected 18 tasks from 2023-04-18 to 2023-05-10 (23 days, 11 days with commits) with 2 authors. The average task size was 5191 lines. Status: no longer active. Authors: Albert Einstein: 13 tasks, 8 days (from 2023-04-18 to 2023-04-27), Maria Curie: 5 tasks, 7 days (from 2023-04-18 to 2023-05-10). Details by months: unknown
 
-Task code "SUDO" collected 1 tasks from 2021-02-12 to 2021-02-12 (1 days, 1 days with commits) with 1 authors. The average task size was 31 lines. Status: no longer active. Authors: Albert Einstein: 1 tasks, 1 days (from 2021-02-12 to 2021-02-12). Details by months: unknown.
+Task code "SUDO" collected 1 tasks from 2021-02-12 to 2021-02-12 (1 days, 1 days with commits) with 1 authors. The average task size was 31 lines. Status: no longer active. Authors: Albert Einstein: 1 tasks, 1 days (from 2021-02-12 to 2021-02-12). Details by months: unknown
