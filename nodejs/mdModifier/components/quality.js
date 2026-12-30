@@ -12,15 +12,15 @@ const SUMMARY = `
        Regular commits {regularCommits}. System commits {systemCommits}. By author:
        {br}|| author || task || type || scope ||
        {br}| --- | --- | --- | --- |
-       {byAuthor}`;
+       {br}{byAuthor}`;
 
 function modify(data) {
-  return template(data)
-    .formatter({
-      byAuthor: (days) => template(days)
-        .suffix()
-        .string(`{br}| {author} | {taskShare} | {typeShare} | {scopeShare} |`),
-    })
+  return template({
+    ...data,
+    byAuthor: template(data.byAuthor)
+      .suffix()
+      .string(`| {author} | {taskShare} | {typeShare} | {scopeShare} |`),
+  })
     .suffix('\n\n')
     .string(SUMMARY);
 }

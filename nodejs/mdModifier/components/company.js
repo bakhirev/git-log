@@ -5,7 +5,7 @@ const TEXT = `
           ({totalDays} days on this project, {totalDaysWorked} days with commits).
           They closed {totalTasks} tasks. The average task size was {linesInTask} lines.
           Current status company "{status}".
-          Details by employees:{authors}Details by departments:{taskCodes}`;
+          Details by employees: {br}{authors} Details by departments: {br}{taskCodes}{br}`;
 
 function modifyCompany(data) {
   return getItems(data).map((item, index) => {
@@ -26,7 +26,7 @@ function modifyCompany(data) {
       from: formatDate(item.from),
       to: formatDate(item.to),
       status: item.isActive ? 'still active' : 'no longer active',
-      authors: authors ? `\n${authors}\n` : '\n',
+      authors: authors ? `${authors}\n` : '\n',
       taskCodes: taskCodes ? `\n${taskCodes}\n` : '\n',
       index: index + 1,
     }).string(TEXT);

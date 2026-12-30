@@ -11,7 +11,7 @@ const ITEM = `
 function modify(data) {
   return SUMMARY + template(data)
     .formatter({
-      task: (task) => ` [${task}]`,
+      task: (task) => task ? ` [${task}]` : '',
       dateCreate: formatDate,
       dateMerge: formatDate,
     })

@@ -108,13 +108,14 @@ class Template {
     }
     return `${this._prefix}${text}`
       .replaceAll(`{br}`, '\n')
-      .replaceAll('[unknown]', '');
+      .replaceAll('[]', '')
+      .replaceAll(';, ', ';');
   }
   getValueByFormatter(value, formatter) {
     if (Array.isArray(value)) {
       return value.filter(v => v).map(formatter).join(', ');
     }
-    if (!value && value !== 0) return 'unknown';
+    if (!value && value !== 0) return '';
     return formatter(value);
   }
 }
