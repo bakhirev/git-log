@@ -1,35 +1,28 @@
-const { template, formatMonth, getListWithCount, getItems } = require('../formatter');
+const { template, formatMonth, getListWithCount } = require('../formatter');
 
-const SUMMARY_TEXT = `
-          The busiest day in the log had {maxCommitsInDay} commits.`;
+const SUMMARY = `The busiest day in the log had  commits.\n\n`;
 
-const TEXT = `
-          In {month}, {totalUsersNumber} authors ({authors}) worked on {totalTasksNumber} tasks.
-          Commits by day: {days}.`;
+const MONTH = `
+          # {year}-{month}
+          {id}Commits by day: {days}
+          {id}Total: {totalUsersNumber} authors ({authors}) worked on {totalTasksNumber} tasks.`;
 
-function modifyMonth(data) {
-  const items = getItems(data);
-  const blocks = items.map((item) => {
-    const days = template(item.days || [])
+const DAY = `{timestamp} commits by author: {commitsNumberByAuthor};`;
+
+function modify(data) {
+    return SUMMARY + template(data)
       .formatter({
-        commitsNumberByAuthor: getListWithCount,
+        id: () => '\n\n',
+        month: formatMonth,
+        days: (days) => '\n' + template(days)
+          .formatter({
+            commitsNumberByAuthor: getListWithCount,
+          })
+          .suffix()
+          .string(DAY),
       })
-      .string(`{timestamp}: {commitsNumber} commits ({commitsNumberByAuthor})`);
-
-    return template({
-      ...item,
-      month: formatMonth(item.year, item.month) || item.id,
-      days,
-    }).string(TEXT);
-  });
-
-  if (data && data.maxCommitsInDay) {
-    blocks.unshift(template({
-      maxCommitsInDay: data.maxCommitsInDay,
-    }).string(SUMMARY_TEXT));
-  }
-
-  return blocks.join('\n');
+      .suffix('\n\n')
+      .string(MONTH);
 }
 
-module.exports = modifyMonth;
+module.exports = modify;

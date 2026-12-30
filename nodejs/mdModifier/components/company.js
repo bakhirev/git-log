@@ -14,11 +14,11 @@ function modifyCompany(data) {
         firstCommit: formatDate,
         lastCommit: formatDate,
       })
-      .suffix('\n')
+      .suffix()
       .string(`- {author}: {totalTasks} tasks, {totalDaysWorked} days (from {firstCommit} to {lastCommit});`);
 
     const taskCodes = template(item.taskCodes || [])
-      .suffix('\n')
+      .suffix()
       .string(`- {taskCode}: {totalTasks} tasks, {totalAuthors} employee;`);
 
     return template({

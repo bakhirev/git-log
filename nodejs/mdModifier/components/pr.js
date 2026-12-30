@@ -1,21 +1,22 @@
-const { template, formatDate, getItems } = require('../formatter');
+const { template, formatDate } = require('../formatter');
 
-const TEXT = `
-          Pull request {pr} "{description}" was created by {author} from {company} for task {task}
-          on {created} and merged on {merged} (branch {branch}). It spent {daysInReview} days in
-          review, {daysWorkOnTask} days of work on the task and {daysAwaitRelease} days waiting
-          for release. Types: {types}. Scope: {scope}.`;
+const SUMMARY = `Pull requests\n\n`;
 
-function modifyPr(data) {
-  return getItems(data).map((item) => template({
-    ...item,
-    pr: item.prExternalId || item.prId,
-    created: formatDate(item.dateCreate),
-    merged: formatDate(item.dateMergeFull || item.dateMerge),
-    daysAwaitRelease: item.daysAwaitRelease,
-    types: item.types?.length ? item.types : undefined,
-    scope: item.scope?.length ? item.scope : undefined,
-  }).string(TEXT)).join('\n');
+const ITEM = `
+          #{prExternalId}{task}: {description} (was created {dateCreate},
+           in review {daysInReview} days,
+           merged {dateMerge},
+           await release {daysAwaitRelease} days)`;
+
+function modify(data) {
+  return SUMMARY + template(data)
+    .formatter({
+      task: (task) => ` [${task}]`,
+      dateCreate: formatDate,
+      dateMerge: formatDate,
+    })
+    .suffix()
+    .string(ITEM);
 }
 
-module.exports = modifyPr;
+module.exports = modify;

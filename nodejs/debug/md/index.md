@@ -7,10 +7,11 @@
 1) Common information about repository (index.md)
 2) Users who take commits (index.md)
 3) Companies where the users worked (index.md)
-4) Type of tasks (tasks.md)
-5) List of tasks (tasks.md)
-6) Change log (CHANGELOG.md)
-7) Departments where the users worked (departments.md)
+4) quality (index.md)
+5) Type of tasks (tasks.md)
+6) List of tasks (tasks.md)
+7) Change log (CHANGELOG.md)
+8) Departments where the users worked (departments.md)
 
 
 ## statisticsByCommits
@@ -82,3 +83,25 @@ Details by departments:
 ### team
 
 This repository contains 6720 commits. They were made between 2021-02-09 and 2024-05-24 (1845 days with commits, including 107 weekends). On average, 3.1 tasks are worked on per day. Number of commits by day (from Monday to Sunday): 1339, 1282, 1181, 1334, 1242, 178, 164. If a person consistently made commits to this repository, then we assume that he worked on a permanent basis and received a fixed salary (and the payment on weekends was x2). If we take the average salary in this industry to be $3000, then taking into account the number of people and their schedule, we can estimate: the cost of the entire project ($390819), payment for weekend work ($27819), and the cost of paid days without commits ($14046).
+
+### quality
+
+For the heuristic to work well, commits must be signed in the “Conventional Commits” format. The adherence coefficient for this practice for commits in this repository: with task 9780 commits (1.455), with type 9305 commits (1.384), with scope 2915 commits (0.434). Reference values: less than 0.5 is very poor (users do not fill in the data, the heuristic misses), greater than 1 is very good (the heuristic works very accurately). Regular commits 6722. System commits 4383. By author: 
+|| author || task || type || scope || 
+| --- | --- | --- | --- | 
+| Albert Einstein | 1.522 | 1.442 | 0.431 |, 
+| Git Hub | 0 | 0 | 0 |, 
+| Erwin Schrödinger | 1 | 1 | 0 |, 
+| Werner Heisenberg | 0 | 1 | 0 |, 
+| Joseph John Thomson | 11 | 11 | 5 |, 
+| Franz Kafka | 0.5 | 1 | 0 |, 
+| Wilhelm Röntgen [bot] | 0 | 0.333 | 0 |, 
+| Ernest Rutherford | 0 | 0.667 | 0 |, 
+| Gustav Ludwig Hertz | 0 | 0 | 0 |, 
+| Eric Arthur Blair | 1.238 | 1.524 | 0.286 |, 
+| Louis de Broglie | 1.577 | 1.442 | 0.365 |, 
+| Leo Landau | 1.713 | 1.568 | 0.665 |, 
+| Hendrik Lorentz | 0 | 0 | 0 |, 
+| Max Ludwig Planck | 1.311 | 1.286 | 0.23 |, 
+| Maria Curie | 1 | 1 | 0.188 |, 
+| Niels Bohr | 1.132 | 1.124 | 0.399 |

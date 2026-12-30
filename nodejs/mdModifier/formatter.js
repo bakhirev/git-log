@@ -116,7 +116,7 @@ class Template {
       const value = this.getValueByFormatter(data[key], formatter);
       text = text.replaceAll(`{${key}}`, `${value}`);
     }
-    return collapseInlineSpaces(`${this._prefix}${text}`.replaceAll('[unknown]', ''));
+    return collapseInlineSpaces(`${this._prefix}${text}`.replaceAll('[unknown]', '')).replaceAll(`{br}`, '\n');
   }
   getValueByFormatter(value, formatter) {
     if (Array.isArray(value)) {

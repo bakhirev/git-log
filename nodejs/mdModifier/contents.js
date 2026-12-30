@@ -1,10 +1,10 @@
 const TABLE_OF_CONTENTS = {
   statisticsByCommits: {
-    firstLastCommit: '',
     team: 'Common information about repository',
     author: 'Users who take commits',
     company: 'Companies where the users worked',
     scope: '',
+    quality: 'quality',
     type: 'Type of tasks',
     timestamp: '',
     month: '',
@@ -34,7 +34,7 @@ const TABLE_OF_CONTENTS = {
 // Empty string skips the module. The same file name concatenates content from several modules.
 const OUTPUT_FILES = {
   statisticsByCommits: {
-    firstLastCommit: '',
+    quality: 'index.md',
     team: 'index.md',
     author: 'index.md',
     company: 'index.md',
@@ -43,7 +43,7 @@ const OUTPUT_FILES = {
     timestamp: '',
     month: 'month.md',
     week: '',
-    pr: '',
+    pr: 'pull_requests.md',
     tasks: 'tasks.md',
     release: 'CHANGELOG.md',
     scoring: '',

@@ -55,11 +55,11 @@ class StatisticsByQuality {
       increment(totalInfo, 'withScope', author.withScope);
       author.typeShare = getShare(author.withType, author.regularCommits);
       author.taskShare = getShare(author.withTask, author.regularCommits);
-      author.withScope = getShare(author.withScope, author.regularCommits);
+      author.scopeShare = getShare(author.withScope, author.regularCommits);
     });
     totalInfo.typeShare = getShare(totalInfo.withType, totalInfo.regularCommits);
     totalInfo.taskShare = getShare(totalInfo.withTask, totalInfo.regularCommits);
-    totalInfo.withScope = getShare(totalInfo.withScope, totalInfo.regularCommits);
+    totalInfo.scopeShare = getShare(totalInfo.withScope, totalInfo.regularCommits);
 
     this.totalInfo = totalInfo;
     this.commits = new Map();

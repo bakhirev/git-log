@@ -10,7 +10,7 @@ const EMAIL_TYPES = {
   7: 'unknown',
 };
 
-const COMMON = `A list of all email addresses and the periods during which they were used.\n\n`;
+const COMMON = `A list of all email addresses and the periods during which they were used.\n`;
 const TEXT = `- {author} used email "{email}" ({type}{company}) between {from} and {to};`;
 
 function modifyEmail(data) {
@@ -29,7 +29,7 @@ function modifyEmail(data) {
       from: formatDate,
       to: formatDate,
     })
-    .suffix('\n')
+    .suffix()
     .string(TEXT);
 }
 

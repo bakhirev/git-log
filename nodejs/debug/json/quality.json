@@ -5,10 +5,11 @@
       "regularCommits": 4167,
       "withType": 6007,
       "withTask": 6342,
-      "withScope": 0.431,
+      "withScope": 1797,
       "systemCommits": 3086,
       "typeShare": 1.442,
-      "taskShare": 1.522
+      "taskShare": 1.522,
+      "scopeShare": 0.431
     },
     {
       "author": "Git Hub",
@@ -17,7 +18,8 @@
       "withTask": 1,
       "withScope": 0,
       "typeShare": 0,
-      "taskShare": 0
+      "taskShare": 0,
+      "scopeShare": 0
     },
     {
       "author": "Erwin Schrödinger",
@@ -26,7 +28,8 @@
       "withTask": 1,
       "withScope": 0,
       "typeShare": 1,
-      "taskShare": 1
+      "taskShare": 1,
+      "scopeShare": 0
     },
     {
       "author": "Werner Heisenberg",
@@ -35,7 +38,8 @@
       "withTask": 0,
       "withScope": 0,
       "typeShare": 1,
-      "taskShare": 0
+      "taskShare": 0,
+      "scopeShare": 0
     },
     {
       "author": "Joseph John Thomson",
@@ -45,7 +49,8 @@
       "withScope": 5,
       "regularCommits": 1,
       "typeShare": 11,
-      "taskShare": 11
+      "taskShare": 11,
+      "scopeShare": 5
     },
     {
       "author": "Franz Kafka",
@@ -54,7 +59,8 @@
       "withTask": 1,
       "withScope": 0,
       "typeShare": 1,
-      "taskShare": 0.5
+      "taskShare": 0.5,
+      "scopeShare": 0
     },
     {
       "author": "Wilhelm Röntgen [bot]",
@@ -63,7 +69,8 @@
       "withTask": 0,
       "withScope": 0,
       "typeShare": 0.333,
-      "taskShare": 0
+      "taskShare": 0,
+      "scopeShare": 0
     },
     {
       "author": "Ernest Rutherford",
@@ -72,7 +79,8 @@
       "withTask": 0,
       "withScope": 0,
       "typeShare": 0.667,
-      "taskShare": 0
+      "taskShare": 0,
+      "scopeShare": 0
     },
     {
       "author": "Gustav Ludwig Hertz",
@@ -81,83 +89,92 @@
       "withTask": 0,
       "withScope": 0,
       "typeShare": 0,
-      "taskShare": 0
+      "taskShare": 0,
+      "scopeShare": 0
     },
     {
       "author": "Eric Arthur Blair",
       "regularCommits": 21,
       "withType": 32,
       "withTask": 26,
-      "withScope": 0.286,
+      "withScope": 6,
       "systemCommits": 74,
       "typeShare": 1.524,
-      "taskShare": 1.238
+      "taskShare": 1.238,
+      "scopeShare": 0.286
     },
     {
       "author": "Louis de Broglie",
       "regularCommits": 52,
       "withType": 75,
       "withTask": 82,
-      "withScope": 0.365,
+      "withScope": 19,
       "systemCommits": 34,
       "typeShare": 1.442,
-      "taskShare": 1.577
+      "taskShare": 1.577,
+      "scopeShare": 0.365
     },
     {
       "author": "Leo Landau",
       "regularCommits": 886,
       "withType": 1389,
       "withTask": 1518,
-      "withScope": 0.665,
+      "withScope": 589,
       "systemCommits": 822,
       "typeShare": 1.568,
-      "taskShare": 1.713
+      "taskShare": 1.713,
+      "scopeShare": 0.665
     },
     {
       "author": "Hendrik Lorentz",
       "systemCommits": 4,
       "withType": 2,
       "withTask": 2,
-      "withScope": 0,
+      "withScope": 2,
       "typeShare": 0,
-      "taskShare": 0
+      "taskShare": 0,
+      "scopeShare": 0
     },
     {
       "author": "Max Ludwig Planck",
       "regularCommits": 318,
       "withType": 409,
       "withTask": 417,
-      "withScope": 0.23,
+      "withScope": 73,
       "systemCommits": 147,
       "typeShare": 1.286,
-      "taskShare": 1.311
+      "taskShare": 1.311,
+      "scopeShare": 0.23
     },
     {
       "author": "Maria Curie",
       "regularCommits": 378,
       "withType": 378,
       "withTask": 378,
-      "withScope": 0.188,
+      "withScope": 71,
       "systemCommits": 24,
       "typeShare": 1,
-      "taskShare": 1
+      "taskShare": 1,
+      "scopeShare": 0.188
     },
     {
       "author": "Niels Bohr",
       "regularCommits": 884,
       "withType": 994,
       "withTask": 1001,
-      "withScope": 0.399,
+      "withScope": 353,
       "systemCommits": 160,
       "typeShare": 1.124,
-      "taskShare": 1.132
+      "taskShare": 1.132,
+      "scopeShare": 0.399
     }
   ],
   "systemCommits": 4383,
   "regularCommits": 6722,
   "withType": 9305,
   "withTask": 9780,
-  "withScope": 0.434,
+  "withScope": 2915,
   "typeShare": 1.384,
-  "taskShare": 1.455
+  "taskShare": 1.455,
+  "scopeShare": 0.434
 }

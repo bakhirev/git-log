@@ -2,7 +2,6 @@ const modifyFirstLastCommit = require('./components/firstLastCommit');
 const modifyAuthor = require('./components/author');
 const modifyTeam = require('./components/team');
 const modifyTimestamp = require('./components/timestamp');
-const modifyMonth = require('./components/month');
 const modifyFiles = require('./files/files');
 const modifyFileTree = require('./files/tree');
 const modifyRemovedTree = require('./files/removedTree');
@@ -18,7 +17,7 @@ const COMMIT_COMPONENT_MODIFIERS = {
   scope: keepOnlyTotalInfo,
   type: keepOnlyTotalInfo,
   timestamp: modifyTimestamp,
-  month: modifyMonth,
+  month: keepOnlyTotalInfo,
   week: keepOnlyTotalInfo,
   beautifulTaskNumbers: () => null,
   pr: keepOnlyTotalInfo,

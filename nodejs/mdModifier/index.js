@@ -16,6 +16,7 @@ const modifyAbsence = require('./components/absence');
 const modifyServer = require('./components/server');
 const modifyService = require('./components/service');
 const modifyEmail = require('./components/email');
+const modifyQuality = require('./components/quality');
 const { toMarkdown } = require('./toMarkdown');
 const {
   renderTableOfContents,
@@ -29,6 +30,7 @@ const COMMIT_COMPONENT_MODIFIERS = {
   team: modifyTeam,
   scope: modifyScope,
   type: modifyType,
+  quality: modifyQuality,
   timestamp: modifyTimestamp,
   month: modifyMonth,
   week: modifyWeek,
