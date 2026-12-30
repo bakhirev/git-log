@@ -1,6 +1,6 @@
 {
   "tree": {
-    "id": 0.15732806067267435,
+    "id": 0.004057301465119401,
     "name": "",
     "path": [],
     "pathString": "/",
@@ -640,7 +640,7 @@
         }
       },
       "public": {
-        "id": 0.9192676732553631,
+        "id": 0.12458757532304154,
         "name": "public",
         "path": [],
         "pathString": "/public",
@@ -1027,7 +1027,7 @@
         "totalDaysByAuthor": 14
       },
       "src": {
-        "id": 0.03458281654065121,
+        "id": 0.20942695406788348,
         "name": "src",
         "path": [],
         "pathString": "/src",
@@ -1280,7 +1280,7 @@
             }
           },
           "pages": {
-            "id": 0.22532281351115335,
+            "id": 0.45759485139296396,
             "name": "pages",
             "path": [
               "src"
@@ -1288,7 +1288,7 @@
             "pathString": "src/pages",
             "content": {
               "MainPage": {
-                "id": 0.49918002100998504,
+                "id": 0.2868360137889159,
                 "name": "MainPage",
                 "path": [
                   "src",
@@ -1297,7 +1297,7 @@
                 "pathString": "src/pages/MainPage",
                 "content": {
                   "components": {
-                    "id": 0.12419335250071883,
+                    "id": 0.26056891632879786,
                     "name": "components",
                     "path": [
                       "src",
@@ -1829,7 +1829,7 @@
                     }
                   },
                   "store": {
-                    "id": 0.3498859202285465,
+                    "id": 0.6667205836828477,
                     "name": "store",
                     "path": [
                       "src",
@@ -2004,7 +2004,7 @@
                 "totalDaysByAuthor": 4
               },
               "Authorization": {
-                "id": 0.8050942279127029,
+                "id": 0.4768119084109438,
                 "name": "Authorization",
                 "path": [
                   "src",
@@ -2078,7 +2078,7 @@
                     }
                   },
                   "components": {
-                    "id": 0.37941169304017164,
+                    "id": 0.4227990789850963,
                     "name": "components",
                     "path": [
                       "src",
@@ -2332,7 +2332,7 @@
                     }
                   },
                   "store": {
-                    "id": 0.32842162768532956,
+                    "id": 0.574515772489159,
                     "name": "store",
                     "path": [
                       "src",
@@ -2621,7 +2621,7 @@
             "totalDaysByAuthor": 4
           },
           "styles": {
-            "id": 0.17186931334243494,
+            "id": 0.016307480615174508,
             "name": "styles",
             "path": [
               "src"
@@ -3137,7 +3137,7 @@
             "totalDaysByAuthor": 43
           },
           "utils": {
-            "id": 0.4609681596409225,
+            "id": 0.8780172280901684,
             "name": "utils",
             "path": [
               "src"
@@ -3256,7 +3256,7 @@
             "totalDaysByAuthor": 2
           },
           "ts": {
-            "id": 0.4020124094085653,
+            "id": 0.3586264734338276,
             "name": "ts",
             "path": [
               "src"
@@ -3264,7 +3264,7 @@
             "pathString": "src/ts",
             "content": {
               "pages": {
-                "id": 0.2907360607328222,
+                "id": 0.5041564272096676,
                 "name": "pages",
                 "path": [
                   "src",
@@ -3273,7 +3273,7 @@
                 "pathString": "src/ts/pages",
                 "content": {
                   "Authorization": {
-                    "id": 0.05533255761421163,
+                    "id": 0.4395430881324711,
                     "name": "Authorization",
                     "path": [
                       "src",
@@ -3283,7 +3283,7 @@
                     "pathString": "src/ts/pages/Authorization",
                     "content": {
                       "components": {
-                        "id": 0.9308588104523388,
+                        "id": 0.18908581228257948,
                         "name": "components",
                         "path": [
                           "src",
@@ -4510,7 +4510,7 @@
                         }
                       },
                       "store": {
-                        "id": 0.48681004204513645,
+                        "id": 0.4236558883396735,
                         "name": "store",
                         "path": [
                           "src",
@@ -5053,7 +5053,7 @@
                         "totalDaysByAuthor": 55
                       },
                       "view": {
-                        "id": 0.8801127521905205,
+                        "id": 0.7564598899800008,
                         "name": "view",
                         "path": [
                           "src",
@@ -5356,7 +5356,7 @@
                         "totalDaysByAuthor": 28
                       },
                       "helpers": {
-                        "id": 0.030464242421297083,
+                        "id": 0.10046006001952912,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -5903,7 +5903,7 @@
                     "totalDaysByAuthor": 180
                   },
                   "MainPage": {
-                    "id": 0.6062606683320502,
+                    "id": 0.44492151624526244,
                     "name": "MainPage",
                     "path": [
                       "src",
@@ -6228,7 +6228,7 @@
                         }
                       },
                       "components": {
-                        "id": 0.4751824588169651,
+                        "id": 0.9449711021758694,
                         "name": "components",
                         "path": [
                           "src",
@@ -6403,7 +6403,7 @@
                             }
                           },
                           "tasks": {
-                            "id": 0.4557225735348196,
+                            "id": 0.0076112771798722,
                             "name": "tasks",
                             "path": [
                               "src",
@@ -7473,7 +7473,7 @@
                         "totalDaysByAuthor": 55
                       },
                       "styles": {
-                        "id": 0.9958000711623429,
+                        "id": 0.13622655700868203,
                         "name": "styles",
                         "path": [
                           "src",
@@ -8519,7 +8519,7 @@
                     "totalDaysByAuthor": 118
                   },
                   "RequestForm": {
-                    "id": 0.7899745051478098,
+                    "id": 0.6898124961683851,
                     "name": "RequestForm",
                     "path": [
                       "src",
@@ -8529,7 +8529,7 @@
                     "pathString": "src/ts/pages/RequestForm",
                     "content": {
                       "components": {
-                        "id": 0.6586973206077051,
+                        "id": 0.012548406340634921,
                         "name": "components",
                         "path": [
                           "src",
@@ -8758,7 +8758,7 @@
                     "totalDaysByAuthor": 1
                   },
                   "PageWrapper": {
-                    "id": 0.6425335424752641,
+                    "id": 0.5585945187238269,
                     "name": "PageWrapper",
                     "path": [
                       "src",
@@ -8768,7 +8768,7 @@
                     "pathString": "src/ts/pages/PageWrapper",
                     "content": {
                       "components": {
-                        "id": 0.8292649176835503,
+                        "id": 0.3704304282133283,
                         "name": "components",
                         "path": [
                           "src",
@@ -9575,7 +9575,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.16724163412797233,
+                        "id": 0.6923575442914707,
                         "name": "styles",
                         "path": [
                           "src",
@@ -10620,7 +10620,7 @@
                     "totalDaysByAuthor": 94
                   },
                   "Catalogue": {
-                    "id": 0.6639159233906637,
+                    "id": 0.5741418886781622,
                     "name": "Catalogue",
                     "path": [
                       "src",
@@ -10630,7 +10630,7 @@
                     "pathString": "src/ts/pages/Catalogue",
                     "content": {
                       "components": {
-                        "id": 0.5150091262064551,
+                        "id": 0.08673693469894872,
                         "name": "components",
                         "path": [
                           "src",
@@ -10733,7 +10733,7 @@
                             }
                           },
                           "line": {
-                            "id": 0.40225765811567427,
+                            "id": 0.6116486808832952,
                             "name": "line",
                             "path": [
                               "src",
@@ -10991,7 +10991,7 @@
                             "totalDaysByAuthor": 3
                           },
                           "categories": {
-                            "id": 0.47783545691759644,
+                            "id": 0.44413291483328365,
                             "name": "categories",
                             "path": [
                               "src",
@@ -11392,7 +11392,7 @@
                         "totalDaysByAuthor": 11
                       },
                       "styles": {
-                        "id": 0.7017955678039238,
+                        "id": 0.33792905183708577,
                         "name": "styles",
                         "path": [
                           "src",
@@ -11643,7 +11643,7 @@
                         "totalDaysByAuthor": 19
                       },
                       "store": {
-                        "id": 0.6842707594155608,
+                        "id": 0.7808637181591497,
                         "name": "store",
                         "path": [
                           "src",
@@ -12064,7 +12064,7 @@
                     "totalDaysByAuthor": 41
                   },
                   "AccessRequest": {
-                    "id": 0.871028246058954,
+                    "id": 0.7586745508873508,
                     "name": "AccessRequest",
                     "path": [
                       "src",
@@ -12074,7 +12074,7 @@
                     "pathString": "src/ts/pages/AccessRequest",
                     "content": {
                       "components": {
-                        "id": 0.2276512104733377,
+                        "id": 0.37689782415782414,
                         "name": "components",
                         "path": [
                           "src",
@@ -13225,7 +13225,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.6896985660306416,
+                        "id": 0.9864334507005592,
                         "name": "styles",
                         "path": [
                           "src",
@@ -13818,7 +13818,7 @@
                         "totalDaysByAuthor": 37
                       },
                       "helpers": {
-                        "id": 0.5763048320361308,
+                        "id": 0.9024683879979267,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -14303,7 +14303,7 @@
                     "totalDaysByAuthor": 122
                   },
                   "News": {
-                    "id": 0.1082948478083463,
+                    "id": 0.7107908548167511,
                     "name": "News",
                     "path": [
                       "src",
@@ -14313,7 +14313,7 @@
                     "pathString": "src/ts/pages/News",
                     "content": {
                       "components": {
-                        "id": 0.5681368100815023,
+                        "id": 0.6612075748637909,
                         "name": "components",
                         "path": [
                           "src",
@@ -14488,7 +14488,7 @@
                     "totalDaysByAuthor": 2
                   },
                   "Requests": {
-                    "id": 0.7671585209001277,
+                    "id": 0.646700659883639,
                     "name": "Requests",
                     "path": [
                       "src",
@@ -14498,7 +14498,7 @@
                     "pathString": "src/ts/pages/Requests",
                     "content": {
                       "styles": {
-                        "id": 0.38284964638804775,
+                        "id": 0.05845776830009386,
                         "name": "styles",
                         "path": [
                           "src",
@@ -15145,7 +15145,7 @@
                         "totalDaysByAuthor": 61
                       },
                       "store": {
-                        "id": 0.26253738083449396,
+                        "id": 0.5554131260648637,
                         "name": "store",
                         "path": [
                           "src",
@@ -15464,7 +15464,7 @@
                         "totalDaysByAuthor": 29
                       },
                       "components": {
-                        "id": 0.5875627534675336,
+                        "id": 0.16333775327105393,
                         "name": "components",
                         "path": [
                           "src",
@@ -15475,7 +15475,7 @@
                         "pathString": "src/ts/pages/Requests/components",
                         "content": {
                           "item": {
-                            "id": 0.30824440042773693,
+                            "id": 0.9347364035618484,
                             "name": "item",
                             "path": [
                               "src",
@@ -16263,7 +16263,7 @@
                             "totalDaysByAuthor": 90
                           },
                           "roadmap": {
-                            "id": 0.9134862527701975,
+                            "id": 0.9665138790850417,
                             "name": "roadmap",
                             "path": [
                               "src",
@@ -16516,7 +16516,7 @@
                             }
                           },
                           "modal": {
-                            "id": 0.16123752771288036,
+                            "id": 0.05839271742649366,
                             "name": "modal",
                             "path": [
                               "src",
@@ -17105,7 +17105,7 @@
                             "totalDaysByAuthor": 35
                           },
                           "view": {
-                            "id": 0.13771335317046218,
+                            "id": 0.03024107821665789,
                             "name": "view",
                             "path": [
                               "src",
@@ -17644,7 +17644,7 @@
                         "totalDaysByAuthor": 126
                       },
                       "helpers": {
-                        "id": 0.420651260373615,
+                        "id": 0.7125655173438069,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -18332,7 +18332,7 @@
                     "totalDaysByAuthor": 194
                   },
                   "Treatments": {
-                    "id": 0.49782183684264303,
+                    "id": 0.4918963331555669,
                     "name": "Treatments",
                     "path": [
                       "src",
@@ -18928,7 +18928,7 @@
                     "totalDaysByAuthor": 73
                   },
                   "Notifications": {
-                    "id": 0.0809938810977755,
+                    "id": 0.06604205453399759,
                     "name": "Notifications",
                     "path": [
                       "src",
@@ -18938,7 +18938,7 @@
                     "pathString": "src/ts/pages/Notifications",
                     "content": {
                       "components": {
-                        "id": 0.3412778289243974,
+                        "id": 0.13032139768618645,
                         "name": "components",
                         "path": [
                           "src",
@@ -19058,7 +19058,7 @@
                             }
                           },
                           "item": {
-                            "id": 0.26804447405557297,
+                            "id": 0.3778857081093385,
                             "name": "item",
                             "path": [
                               "src",
@@ -19798,7 +19798,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.6606219848772605,
+                        "id": 0.6139376122805942,
                         "name": "styles",
                         "path": [
                           "src",
@@ -20343,7 +20343,7 @@
                     "totalDaysByAuthor": 54
                   },
                   "Help": {
-                    "id": 0.2769269400996872,
+                    "id": 0.5202308252679314,
                     "name": "Help",
                     "path": [
                       "src",
@@ -20435,7 +20435,7 @@
                         }
                       },
                       "helpers": {
-                        "id": 0.6292774915138557,
+                        "id": 0.5501264139255096,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -20899,7 +20899,7 @@
                     "totalDaysByAuthor": 25
                   },
                   "Template": {
-                    "id": 0.3520780728800672,
+                    "id": 0.02581914791569373,
                     "name": "Template",
                     "path": [
                       "src",
@@ -20909,7 +20909,7 @@
                     "pathString": "src/ts/pages/Template",
                     "content": {
                       "components": {
-                        "id": 0.9808208633033508,
+                        "id": 0.7703705196919656,
                         "name": "components",
                         "path": [
                           "src",
@@ -23506,7 +23506,7 @@
                         }
                       },
                       "store": {
-                        "id": 0.14519125414843748,
+                        "id": 0.0943801233120185,
                         "name": "store",
                         "path": [
                           "src",
@@ -24020,7 +24020,7 @@
                         "totalDaysByAuthor": 68
                       },
                       "styles": {
-                        "id": 0.397295800752659,
+                        "id": 0.14698087831252116,
                         "name": "styles",
                         "path": [
                           "src",
@@ -24560,7 +24560,7 @@
                         "totalDaysByAuthor": 44
                       },
                       "helpers": {
-                        "id": 0.8059219537638171,
+                        "id": 0.13857049934670962,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -25664,7 +25664,7 @@
                         "totalDaysByAuthor": 113
                       },
                       "pages": {
-                        "id": 0.31099186812458823,
+                        "id": 0.2315733188901956,
                         "name": "pages",
                         "path": [
                           "src",
@@ -26468,7 +26468,7 @@
                     "totalDaysByAuthor": 310
                   },
                   "Reconciliations": {
-                    "id": 0.010398560812265645,
+                    "id": 0.6175569478515189,
                     "name": "Reconciliations",
                     "path": [
                       "src",
@@ -26929,7 +26929,7 @@
                         }
                       },
                       "components": {
-                        "id": 0.34905975647073917,
+                        "id": 0.6251006809486421,
                         "name": "components",
                         "path": [
                           "src",
@@ -26940,7 +26940,7 @@
                         "pathString": "src/ts/pages/Reconciliations/components",
                         "content": {
                           "TypeNip": {
-                            "id": 0.35064918237826936,
+                            "id": 0.8688838611172451,
                             "name": "TypeNip",
                             "path": [
                               "src",
@@ -27744,7 +27744,7 @@
                             "totalDaysByAuthor": 52
                           },
                           "template": {
-                            "id": 0.9766586196291056,
+                            "id": 0.8245058614453854,
                             "name": "template",
                             "path": [
                               "src",
@@ -28407,7 +28407,7 @@
                                 }
                               },
                               "card": {
-                                "id": 0.5736765875831475,
+                                "id": 0.4206088828793718,
                                 "name": "card",
                                 "path": [
                                   "src",
@@ -28862,7 +28862,7 @@
                             "totalDaysByAuthor": 76
                           },
                           "KIIZAI": {
-                            "id": 0.16311971516853774,
+                            "id": 0.9113174771363315,
                             "name": "KIIZAI",
                             "path": [
                               "src",
@@ -29708,7 +29708,7 @@
                                 }
                               },
                               "card": {
-                                "id": 0.19200207779814638,
+                                "id": 0.21250631679305432,
                                 "name": "card",
                                 "path": [
                                   "src",
@@ -30263,7 +30263,7 @@
                             "totalDaysByAuthor": 118
                           },
                           "modal": {
-                            "id": 0.8068862487272426,
+                            "id": 0.3077541617774804,
                             "name": "modal",
                             "path": [
                               "src",
@@ -30698,7 +30698,7 @@
                             "totalDaysByAuthor": 26
                           },
                           "agreements": {
-                            "id": 0.6545829784227815,
+                            "id": 0.5034364536628325,
                             "name": "agreements",
                             "path": [
                               "src",
@@ -31090,7 +31090,7 @@
                             "totalDaysByAuthor": 13
                           },
                           "employees": {
-                            "id": 0.1933904142613705,
+                            "id": 0.03196074454829312,
                             "name": "employees",
                             "path": [
                               "src",
@@ -31584,7 +31584,7 @@
                             "totalDaysByAuthor": 14
                           },
                           "vendors": {
-                            "id": 0.032084624091015757,
+                            "id": 0.500301235439873,
                             "name": "vendors",
                             "path": [
                               "src",
@@ -32008,7 +32008,7 @@
                                 }
                               },
                               "card": {
-                                "id": 0.20012153942522315,
+                                "id": 0.6225628495382924,
                                 "name": "card",
                                 "path": [
                                   "src",
@@ -32497,7 +32497,7 @@
                             "totalDaysByAuthor": 47
                           },
                           "dictionaries": {
-                            "id": 0.008472610072737918,
+                            "id": 0.7354312037851375,
                             "name": "dictionaries",
                             "path": [
                               "src",
@@ -32509,7 +32509,7 @@
                             "pathString": "src/ts/pages/Reconciliations/components/dictionaries",
                             "content": {
                               "card": {
-                                "id": 0.3029432711572262,
+                                "id": 0.07384095532572521,
                                 "name": "card",
                                 "path": [
                                   "src",
@@ -33458,7 +33458,7 @@
                         "totalDaysByAuthor": 216
                       },
                       "store": {
-                        "id": 0.9271744137679219,
+                        "id": 0.25465782660544833,
                         "name": "store",
                         "path": [
                           "src",
@@ -33813,7 +33813,7 @@
                         "totalDaysByAuthor": 23
                       },
                       "helpers": {
-                        "id": 0.7896310095714161,
+                        "id": 0.024662171168149172,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -33824,7 +33824,7 @@
                         "pathString": "src/ts/pages/Reconciliations/helpers",
                         "content": {
                           "template": {
-                            "id": 0.6827238343078874,
+                            "id": 0.058024443560337424,
                             "name": "template",
                             "path": [
                               "src",
@@ -34146,7 +34146,7 @@
                             "totalDaysByAuthor": 21
                           },
                           "TypeNip": {
-                            "id": 0.5439875049656757,
+                            "id": 0.6884699727914325,
                             "name": "TypeNip",
                             "path": [
                               "src",
@@ -34360,7 +34360,7 @@
                             "totalDaysByAuthor": 13
                           },
                           "request": {
-                            "id": 0.7438021432280748,
+                            "id": 0.7842587782657827,
                             "name": "request",
                             "path": [
                               "src",
@@ -34648,7 +34648,7 @@
                             }
                           },
                           "dictionaries": {
-                            "id": 0.4573496664888683,
+                            "id": 0.7807700883095762,
                             "name": "dictionaries",
                             "path": [
                               "src",
@@ -34891,7 +34891,7 @@
                         "totalDaysByAuthor": 29
                       },
                       "styles": {
-                        "id": 0.761032723957086,
+                        "id": 0.44221962173097806,
                         "name": "styles",
                         "path": [
                           "src",
@@ -35924,7 +35924,7 @@
                     "totalDaysByAuthor": 296
                   },
                   "Search": {
-                    "id": 0.6732495652999011,
+                    "id": 0.926193456014529,
                     "name": "Search",
                     "path": [
                       "src",
@@ -36171,7 +36171,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.8807715620372876,
+                        "id": 0.4943509840396808,
                         "name": "styles",
                         "path": [
                           "src",
@@ -36455,7 +36455,7 @@
                         "totalDaysByAuthor": 14
                       },
                       "components": {
-                        "id": 0.4110354045564022,
+                        "id": 0.6930256457906203,
                         "name": "components",
                         "path": [
                           "src",
@@ -36691,7 +36691,7 @@
                             }
                           },
                           "Item": {
-                            "id": 0.5196934326697589,
+                            "id": 0.5167856938698636,
                             "name": "Item",
                             "path": [
                               "src",
@@ -37052,7 +37052,7 @@
                         "totalDaysByAuthor": 23
                       },
                       "store": {
-                        "id": 0.570981918373942,
+                        "id": 0.799316250044269,
                         "name": "store",
                         "path": [
                           "src",
@@ -37272,7 +37272,7 @@
                         "totalDaysByAuthor": 18
                       },
                       "helpers": {
-                        "id": 0.911988960099317,
+                        "id": 0.8005080046766823,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -37742,7 +37742,7 @@
                     "totalDaysByAuthor": 61
                   },
                   "Profile": {
-                    "id": 0.5419323320528673,
+                    "id": 0.9568793295480585,
                     "name": "Profile",
                     "path": [
                       "src",
@@ -37752,7 +37752,7 @@
                     "pathString": "src/ts/pages/Profile",
                     "content": {
                       "components": {
-                        "id": 0.9567578465374345,
+                        "id": 0.14292605776776535,
                         "name": "components",
                         "path": [
                           "src",
@@ -38254,7 +38254,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.8649305865368331,
+                        "id": 0.7220840941775929,
                         "name": "styles",
                         "path": [
                           "src",
@@ -39100,7 +39100,7 @@
                     "totalDaysByAuthor": 40
                   },
                   "Draft": {
-                    "id": 0.2986724780725487,
+                    "id": 0.49456255361199053,
                     "name": "Draft",
                     "path": [
                       "src",
@@ -39110,7 +39110,7 @@
                     "pathString": "src/ts/pages/Draft",
                     "content": {
                       "helpers": {
-                        "id": 0.85694526385797,
+                        "id": 0.7678770581803143,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -39880,7 +39880,7 @@
                     "totalDaysByAuthor": 58
                   },
                   "Builder": {
-                    "id": 0.9258213445178161,
+                    "id": 0.9174000409721024,
                     "name": "Builder",
                     "path": [
                       "src",
@@ -39952,7 +39952,7 @@
                         }
                       },
                       "components": {
-                        "id": 0.9717458544565027,
+                        "id": 0.9266029506587204,
                         "name": "components",
                         "path": [
                           "src",
@@ -40899,7 +40899,7 @@
                             }
                           },
                           "shared": {
-                            "id": 0.06963059307437902,
+                            "id": 0.49713626435888336,
                             "name": "shared",
                             "path": [
                               "src",
@@ -42212,7 +42212,7 @@
                                 }
                               },
                               "RulesList": {
-                                "id": 0.29638669729203215,
+                                "id": 0.09786904538915608,
                                 "name": "RulesList",
                                 "path": [
                                   "src",
@@ -42752,7 +42752,7 @@
                             "totalDaysByAuthor": 151
                           },
                           "modals": {
-                            "id": 0.9958398391535694,
+                            "id": 0.341400854904347,
                             "name": "modals",
                             "path": [
                               "src",
@@ -44899,7 +44899,7 @@
                             "totalDaysByAuthor": 172
                           },
                           "agreement-rules": {
-                            "id": 0.062254285828772016,
+                            "id": 0.7385629255046481,
                             "name": "agreement-rules",
                             "path": [
                               "src",
@@ -45065,7 +45065,7 @@
                             "totalDaysByAuthor": 5
                           },
                           "autocomplete": {
-                            "id": 0.0927687136823967,
+                            "id": 0.8380160364507924,
                             "name": "autocomplete",
                             "path": [
                               "src",
@@ -45329,7 +45329,7 @@
                             "totalDaysByAuthor": 13
                           },
                           "template-item": {
-                            "id": 0.996592272041837,
+                            "id": 0.6692764180928702,
                             "name": "template-item",
                             "path": [
                               "src",
@@ -45700,7 +45700,7 @@
                             "totalDaysByAuthor": 40
                           },
                           "role-group": {
-                            "id": 0.40707346368941666,
+                            "id": 0.6402615851930513,
                             "name": "role-group",
                             "path": [
                               "src",
@@ -46697,7 +46697,7 @@
                                 }
                               },
                               "Roles": {
-                                "id": 0.034819268969620065,
+                                "id": 0.16386054217823398,
                                 "name": "Roles",
                                 "path": [
                                   "src",
@@ -47200,7 +47200,7 @@
                             "totalDaysByAuthor": 86
                           },
                           "sub-header": {
-                            "id": 0.34894054115589235,
+                            "id": 0.5570319739575923,
                             "name": "sub-header",
                             "path": [
                               "src",
@@ -47549,7 +47549,7 @@
                             }
                           },
                           "Preview": {
-                            "id": 0.3758750922079894,
+                            "id": 0.028419872129125556,
                             "name": "Preview",
                             "path": [
                               "src",
@@ -47561,7 +47561,7 @@
                             "pathString": "src/ts/pages/Builder/components/Preview",
                             "content": {
                               "Visibility": {
-                                "id": 0.452562295072064,
+                                "id": 0.3676108086610095,
                                 "name": "Visibility",
                                 "path": [
                                   "src",
@@ -47829,7 +47829,7 @@
                                 "totalDaysByAuthor": 5
                               },
                               "Incompatibility": {
-                                "id": 0.5457945790598993,
+                                "id": 0.3935315888234966,
                                 "name": "Incompatibility",
                                 "path": [
                                   "src",
@@ -48097,7 +48097,7 @@
                                 "totalDaysByAuthor": 4
                               },
                               "Empowerments": {
-                                "id": 0.4766591725800122,
+                                "id": 0.3309199007029421,
                                 "name": "Empowerments",
                                 "path": [
                                   "src",
@@ -48352,7 +48352,7 @@
                                 "totalDaysByAuthor": 7
                               },
                               "Table": {
-                                "id": 0.9952744033908512,
+                                "id": 0.8307270809538573,
                                 "name": "Table",
                                 "path": [
                                   "src",
@@ -48546,7 +48546,7 @@
                             "totalDaysByAuthor": 11
                           },
                           "ApprovedWithComments": {
-                            "id": 0.6157920735016993,
+                            "id": 0.9763667531549394,
                             "name": "ApprovedWithComments",
                             "path": [
                               "src",
@@ -49533,7 +49533,7 @@
                         "totalDaysByAuthor": 395
                       },
                       "styles": {
-                        "id": 0.10916338020945249,
+                        "id": 0.4500257924230243,
                         "name": "styles",
                         "path": [
                           "src",
@@ -51832,7 +51832,7 @@
                         }
                       },
                       "pages": {
-                        "id": 0.8158711137610235,
+                        "id": 0.6789251046569008,
                         "name": "pages",
                         "path": [
                           "src",
@@ -54532,7 +54532,7 @@
                         "totalDaysByAuthor": 225
                       },
                       "store": {
-                        "id": 0.4690774298098572,
+                        "id": 0.47646713356435877,
                         "name": "store",
                         "path": [
                           "src",
@@ -56076,7 +56076,7 @@
                         "totalDaysByAuthor": 98
                       },
                       "interfaces": {
-                        "id": 0.7457833559885194,
+                        "id": 0.5652647112750214,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -56937,7 +56937,7 @@
                         "totalDaysByAuthor": 78
                       },
                       "helpers": {
-                        "id": 0.2533821949103894,
+                        "id": 0.44279689369126374,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -56948,7 +56948,7 @@
                         "pathString": "src/ts/pages/Builder/helpers",
                         "content": {
                           "accessDetails": {
-                            "id": 0.7991333104197154,
+                            "id": 0.40076808954566423,
                             "name": "accessDetails",
                             "path": [
                               "src",
@@ -57084,7 +57084,7 @@
                             "totalDaysByAuthor": 5
                           },
                           "empowerments": {
-                            "id": 0.2232996030185006,
+                            "id": 0.20631493486010033,
                             "name": "empowerments",
                             "path": [
                               "src",
@@ -58145,7 +58145,7 @@
                             }
                           },
                           "access-details": {
-                            "id": 0.041513919781556385,
+                            "id": 0.205989724610129,
                             "name": "access-details",
                             "path": [
                               "src",
@@ -59097,7 +59097,7 @@
                             }
                           },
                           "diff-template": {
-                            "id": 0.5889426525329573,
+                            "id": 0.5019774156327887,
                             "name": "diff-template",
                             "path": [
                               "src",
@@ -59472,7 +59472,7 @@
                             "totalDaysByAuthor": 27
                           },
                           "visibility-rules": {
-                            "id": 0.8598390619838674,
+                            "id": 0.6420536450064243,
                             "name": "visibility-rules",
                             "path": [
                               "src",
@@ -59656,7 +59656,7 @@
                             "totalDaysByAuthor": 7
                           },
                           "Preview": {
-                            "id": 0.19932671458915419,
+                            "id": 0.8496138057979048,
                             "name": "Preview",
                             "path": [
                               "src",
@@ -61257,7 +61257,7 @@
                     "totalDaysByAuthor": 546
                   },
                   "TemplateZAI": {
-                    "id": 0.7234499479813092,
+                    "id": 0.7706816038630484,
                     "name": "TemplateZAI",
                     "path": [
                       "src",
@@ -61267,7 +61267,7 @@
                     "pathString": "src/ts/pages/TemplateZAI",
                     "content": {
                       "components": {
-                        "id": 0.7575752358832599,
+                        "id": 0.04310326440899537,
                         "name": "components",
                         "path": [
                           "src",
@@ -61771,7 +61771,7 @@
                             }
                           },
                           "buttons": {
-                            "id": 0.15062742994868739,
+                            "id": 0.2997090809148131,
                             "name": "buttons",
                             "path": [
                               "src",
@@ -62118,7 +62118,7 @@
                             }
                           },
                           "access-request": {
-                            "id": 0.5336772428364689,
+                            "id": 0.3951176870407229,
                             "name": "access-request",
                             "path": [
                               "src",
@@ -62785,7 +62785,7 @@
                             "totalDaysByAuthor": 75
                           },
                           "create-request": {
-                            "id": 0.9932968518910603,
+                            "id": 0.5903075181840285,
                             "name": "create-request",
                             "path": [
                               "src",
@@ -63952,7 +63952,7 @@
                             "totalDaysByAuthor": 127
                           },
                           "shared": {
-                            "id": 0.20911206932264936,
+                            "id": 0.49206361197933457,
                             "name": "shared",
                             "path": [
                               "src",
@@ -64436,7 +64436,7 @@
                             "totalDaysByAuthor": 23
                           },
                           "remove-request": {
-                            "id": 0.5351452622682364,
+                            "id": 0.32579295142071485,
                             "name": "remove-request",
                             "path": [
                               "src",
@@ -65192,7 +65192,7 @@
                         "totalDaysByAuthor": 217
                       },
                       "helpers": {
-                        "id": 0.23248309488792307,
+                        "id": 0.6608655882546162,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -65664,7 +65664,7 @@
                             }
                           },
                           "create-request": {
-                            "id": 0.8057756311564854,
+                            "id": 0.03860479846323861,
                             "name": "create-request",
                             "path": [
                               "src",
@@ -67725,7 +67725,7 @@
                             "totalDaysByAuthor": 160
                           },
                           "access-request": {
-                            "id": 0.7653118415322178,
+                            "id": 0.41571430312757396,
                             "name": "access-request",
                             "path": [
                               "src",
@@ -68935,7 +68935,7 @@
                         }
                       },
                       "interfaces": {
-                        "id": 0.5012028949665552,
+                        "id": 0.5418565790763059,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -69556,7 +69556,7 @@
                         "totalDaysByAuthor": 70
                       },
                       "store": {
-                        "id": 0.20646256909856908,
+                        "id": 0.04261996291522396,
                         "name": "store",
                         "path": [
                           "src",
@@ -70912,7 +70912,7 @@
                     "totalDaysByAuthor": 341
                   },
                   "Reports": {
-                    "id": 0.7013809457039348,
+                    "id": 0.6727639028412788,
                     "name": "Reports",
                     "path": [
                       "src",
@@ -71071,7 +71071,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.5915107736685026,
+                        "id": 0.8420942036234704,
                         "name": "styles",
                         "path": [
                           "src",
@@ -71464,7 +71464,7 @@
                         "totalDaysByAuthor": 18
                       },
                       "components": {
-                        "id": 0.3001125674579159,
+                        "id": 0.2557566687866317,
                         "name": "components",
                         "path": [
                           "src",
@@ -71475,7 +71475,7 @@
                         "pathString": "src/ts/pages/Reports/components",
                         "content": {
                           "478": {
-                            "id": 0.7699049033660377,
+                            "id": 0.47215985929668736,
                             "name": "478",
                             "path": [
                               "src",
@@ -71780,7 +71780,7 @@
                             "totalDaysByAuthor": 7
                           },
                           "900": {
-                            "id": 0.244147703912597,
+                            "id": 0.8089033367111386,
                             "name": "900",
                             "path": [
                               "src",
@@ -72057,7 +72057,7 @@
                             "totalDaysByAuthor": 4
                           },
                           "1207": {
-                            "id": 0.6025618734269234,
+                            "id": 0.7174837296413885,
                             "name": "1207",
                             "path": [
                               "src",
@@ -72528,7 +72528,7 @@
                             }
                           },
                           "AuditorIS": {
-                            "id": 0.18260807080207897,
+                            "id": 0.6463286658453089,
                             "name": "AuditorIS",
                             "path": [
                               "src",
@@ -72867,7 +72867,7 @@
                             "totalDaysByAuthor": 13
                           },
                           "AuditorZAI": {
-                            "id": 0.9594623222055791,
+                            "id": 0.5017102333624599,
                             "name": "AuditorZAI",
                             "path": [
                               "src",
@@ -73136,7 +73136,7 @@
                             "totalDaysByAuthor": 12
                           },
                           "UserHistory": {
-                            "id": 0.5694901872119458,
+                            "id": 0.8504126104224028,
                             "name": "UserHistory",
                             "path": [
                               "src",
@@ -73411,7 +73411,7 @@
                             "totalDaysByAuthor": 15
                           },
                           "UserRoles": {
-                            "id": 0.7281332799769593,
+                            "id": 0.490842437058879,
                             "name": "UserRoles",
                             "path": [
                               "src",
@@ -73577,7 +73577,7 @@
                             "totalDaysByAuthor": 8
                           },
                           "User": {
-                            "id": 0.6755837609152411,
+                            "id": 0.06398935973082165,
                             "name": "User",
                             "path": [
                               "src",
@@ -73854,7 +73854,7 @@
                             "totalDaysByAuthor": 4
                           },
                           "filters": {
-                            "id": 0.11377222059511194,
+                            "id": 0.4022153287699801,
                             "name": "filters",
                             "path": [
                               "src",
@@ -74127,7 +74127,7 @@
                             }
                           },
                           "TuzRegistry": {
-                            "id": 0.06111436840891171,
+                            "id": 0.9562518929946373,
                             "name": "TuzRegistry",
                             "path": [
                               "src",
@@ -74267,7 +74267,7 @@
                             "totalDaysByAuthor": 5
                           },
                           "SppaTypeNip": {
-                            "id": 0.9581240123372354,
+                            "id": 0.3718401660486782,
                             "name": "SppaTypeNip",
                             "path": [
                               "src",
@@ -74710,7 +74710,7 @@
                         "totalDaysByAuthor": 62
                       },
                       "helpers": {
-                        "id": 0.5874755567487502,
+                        "id": 0.23749605303373733,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -75056,7 +75056,7 @@
                     "totalDaysByAuthor": 73
                   },
                   "AllRequests": {
-                    "id": 0.5208440141182029,
+                    "id": 0.9067816093070208,
                     "name": "AllRequests",
                     "path": [
                       "src",
@@ -75214,7 +75214,7 @@
                         }
                       },
                       "components": {
-                        "id": 0.04579676568748314,
+                        "id": 0.9162505813592529,
                         "name": "components",
                         "path": [
                           "src",
@@ -75450,7 +75450,7 @@
                     "totalDaysByAuthor": 22
                   },
                   "TypeNip": {
-                    "id": 0.8622212039189432,
+                    "id": 0.9856110725724979,
                     "name": "TypeNip",
                     "path": [
                       "src",
@@ -75581,7 +75581,7 @@
                         }
                       },
                       "components": {
-                        "id": 0.5299370495424967,
+                        "id": 0.503481006277093,
                         "name": "components",
                         "path": [
                           "src",
@@ -75592,7 +75592,7 @@
                         "pathString": "src/ts/pages/TypeNip/components",
                         "content": {
                           "RequisitesForm": {
-                            "id": 0.02376275970024122,
+                            "id": 0.5946270005935738,
                             "name": "RequisitesForm",
                             "path": [
                               "src",
@@ -76174,7 +76174,7 @@
                             "totalDaysByAuthor": 49
                           },
                           "VersionMap": {
-                            "id": 0.14642603044360758,
+                            "id": 0.48109150913594667,
                             "name": "VersionMap",
                             "path": [
                               "src",
@@ -76687,7 +76687,7 @@
                             }
                           },
                           "Profile": {
-                            "id": 0.32231161091789895,
+                            "id": 0.2654360935044294,
                             "name": "Profile",
                             "path": [
                               "src",
@@ -76762,7 +76762,7 @@
                                 }
                               },
                               "Consumers": {
-                                "id": 0.2996833023128569,
+                                "id": 0.9030232153181385,
                                 "name": "Consumers",
                                 "path": [
                                   "src",
@@ -77211,7 +77211,7 @@
                                 "totalDaysByAuthor": 29
                               },
                               "AccessRights": {
-                                "id": 0.7464858861500157,
+                                "id": 0.7989635947889774,
                                 "name": "AccessRights",
                                 "path": [
                                   "src",
@@ -78223,7 +78223,7 @@
                                 "totalDaysByAuthor": 47
                               },
                               "MainInfo": {
-                                "id": 0.6287670602600621,
+                                "id": 0.0913633539636528,
                                 "name": "MainInfo",
                                 "path": [
                                   "src",
@@ -79013,7 +79013,7 @@
                             "totalDaysByAuthor": 73
                           },
                           "ProfileList": {
-                            "id": 0.8776637504105618,
+                            "id": 0.6004861601307843,
                             "name": "ProfileList",
                             "path": [
                               "src",
@@ -79433,7 +79433,7 @@
                             "totalDaysByAuthor": 30
                           },
                           "TypeNipList": {
-                            "id": 0.9742784325456901,
+                            "id": 0.9138775240715019,
                             "name": "TypeNipList",
                             "path": [
                               "src",
@@ -79838,7 +79838,7 @@
                             "totalDaysByAuthor": 25
                           },
                           "TypeNipForm": {
-                            "id": 0.8101014946041332,
+                            "id": 0.029944653851368352,
                             "name": "TypeNipForm",
                             "path": [
                               "src",
@@ -80334,7 +80334,7 @@
                             "totalDaysByAuthor": 29
                           },
                           "AgreementForm": {
-                            "id": 0.1848005987514314,
+                            "id": 0.4231955250227113,
                             "name": "AgreementForm",
                             "path": [
                               "src",
@@ -80550,7 +80550,7 @@
                             "totalDaysByAuthor": 12
                           },
                           "Archive": {
-                            "id": 0.22752535117972816,
+                            "id": 0.35188578740532617,
                             "name": "Archive",
                             "path": [
                               "src",
@@ -80817,7 +80817,7 @@
                             "totalDaysByAuthor": 21
                           },
                           "Preview": {
-                            "id": 0.8582308768419635,
+                            "id": 0.5781920745341967,
                             "name": "Preview",
                             "path": [
                               "src",
@@ -81333,7 +81333,7 @@
                         "totalDaysByAuthor": 146
                       },
                       "store": {
-                        "id": 0.6047693646775318,
+                        "id": 0.9711725591991558,
                         "name": "store",
                         "path": [
                           "src",
@@ -81707,7 +81707,7 @@
                         "totalDaysByAuthor": 17
                       },
                       "styles": {
-                        "id": 0.8246448690569117,
+                        "id": 0.5177478188810689,
                         "name": "styles",
                         "path": [
                           "src",
@@ -82487,7 +82487,7 @@
                         "totalDaysByAuthor": 43
                       },
                       "helpers": {
-                        "id": 0.08741398034558356,
+                        "id": 0.6195463714026476,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -82498,7 +82498,7 @@
                         "pathString": "src/ts/pages/TypeNip/helpers",
                         "content": {
                           "Profile": {
-                            "id": 0.8144738680555954,
+                            "id": 0.20791977263673167,
                             "name": "Profile",
                             "path": [
                               "src",
@@ -82828,7 +82828,7 @@
                             "totalDaysByAuthor": 21
                           },
                           "VersionMap": {
-                            "id": 0.43644318833124585,
+                            "id": 0.5941909004527045,
                             "name": "VersionMap",
                             "path": [
                               "src",
@@ -83178,7 +83178,7 @@
                         "totalDaysByAuthor": 28
                       },
                       "interfaces": {
-                        "id": 0.2528731260935213,
+                        "id": 0.17690445249694042,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -84032,7 +84032,7 @@
                     "totalDaysByAuthor": 172
                   },
                   "ExternalTDK": {
-                    "id": 0.16767265406709742,
+                    "id": 0.9390492365730095,
                     "name": "ExternalTDK",
                     "path": [
                       "src",
@@ -84042,7 +84042,7 @@
                     "pathString": "src/ts/pages/ExternalTDK",
                     "content": {
                       "components": {
-                        "id": 0.14474809718242732,
+                        "id": 0.665983768405891,
                         "name": "components",
                         "path": [
                           "src",
@@ -84505,7 +84505,7 @@
                         "totalDaysByAuthor": 20
                       },
                       "styles": {
-                        "id": 0.3225659903033109,
+                        "id": 0.44540308479147306,
                         "name": "styles",
                         "path": [
                           "src",
@@ -84782,7 +84782,7 @@
                         "totalDaysByAuthor": 14
                       },
                       "interfaces": {
-                        "id": 0.562507380209843,
+                        "id": 0.21712649056969524,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -84972,7 +84972,7 @@
                         "totalDaysByAuthor": 8
                       },
                       "store": {
-                        "id": 0.7937031021003813,
+                        "id": 0.4854870227594893,
                         "name": "store",
                         "path": [
                           "src",
@@ -85290,7 +85290,7 @@
                     "totalDaysByAuthor": 34
                   },
                   "Request": {
-                    "id": 0.5449317585183682,
+                    "id": 0.32646436723037553,
                     "name": "Request",
                     "path": [
                       "src",
@@ -85300,7 +85300,7 @@
                     "pathString": "src/ts/pages/Request",
                     "content": {
                       "components": {
-                        "id": 0.11070905478329518,
+                        "id": 0.2804372211053804,
                         "name": "components",
                         "path": [
                           "src",
@@ -86276,7 +86276,7 @@
                         "totalDaysByAuthor": 69
                       },
                       "helpers": {
-                        "id": 0.1172948525355264,
+                        "id": 0.5866979967837398,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -87443,7 +87443,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.8046526474021802,
+                        "id": 0.5171272626568157,
                         "name": "styles",
                         "path": [
                           "src",
@@ -88186,7 +88186,7 @@
                     "totalDaysByAuthor": 165
                   },
                   "Treatments2": {
-                    "id": 0.9508770511726825,
+                    "id": 0.8126291716507718,
                     "name": "Treatments2",
                     "path": [
                       "src",
@@ -88196,7 +88196,7 @@
                     "pathString": "src/ts/pages/Treatments2",
                     "content": {
                       "helpers": {
-                        "id": 0.25180152377807796,
+                        "id": 0.062409303841608366,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -88361,7 +88361,7 @@
                     "totalDaysByAuthor": 1
                   },
                   "AdditionalServices": {
-                    "id": 0.2217401949690363,
+                    "id": 0.3742149875823091,
                     "name": "AdditionalServices",
                     "path": [
                       "src",
@@ -88371,7 +88371,7 @@
                     "pathString": "src/ts/pages/AdditionalServices",
                     "content": {
                       "components": {
-                        "id": 0.24699456220385096,
+                        "id": 0.7499257193842936,
                         "name": "components",
                         "path": [
                           "src",
@@ -89094,7 +89094,7 @@
                         "totalDaysByAuthor": 70
                       },
                       "helpers": {
-                        "id": 0.6934470815406295,
+                        "id": 0.006788712620696691,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -93299,7 +93299,7 @@
                         "totalDaysByAuthor": 210
                       },
                       "hooks": {
-                        "id": 0.9657656520186881,
+                        "id": 0.8318092127863927,
                         "name": "hooks",
                         "path": [
                           "src",
@@ -93750,7 +93750,7 @@
                         }
                       },
                       "interfaces": {
-                        "id": 0.8927645207402362,
+                        "id": 0.0833308759984861,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -93964,7 +93964,7 @@
                         "totalDaysByAuthor": 9
                       },
                       "store": {
-                        "id": 0.7977223945997427,
+                        "id": 0.7336833990855909,
                         "name": "store",
                         "path": [
                           "src",
@@ -94818,7 +94818,7 @@
                     "totalDaysByAuthor": 238
                   },
                   "DemoCatalogue": {
-                    "id": 0.7484898186569748,
+                    "id": 0.3510658011272335,
                     "name": "DemoCatalogue",
                     "path": [
                       "src",
@@ -94828,7 +94828,7 @@
                     "pathString": "src/ts/pages/DemoCatalogue",
                     "content": {
                       "components": {
-                        "id": 0.009167620487295247,
+                        "id": 0.051102992912850476,
                         "name": "components",
                         "path": [
                           "src",
@@ -94930,7 +94930,7 @@
                             }
                           },
                           "categories": {
-                            "id": 0.00001331637667090213,
+                            "id": 0.7905560347793971,
                             "name": "categories",
                             "path": [
                               "src",
@@ -95219,7 +95219,7 @@
                             "totalDaysByAuthor": 10
                           },
                           "favorites": {
-                            "id": 0.031176036741456414,
+                            "id": 0.0585401095024326,
                             "name": "favorites",
                             "path": [
                               "src",
@@ -95558,7 +95558,7 @@
                         }
                       },
                       "store": {
-                        "id": 0.03776682344431426,
+                        "id": 0.7039530956052337,
                         "name": "store",
                         "path": [
                           "src",
@@ -95752,7 +95752,7 @@
                         "totalDaysByAuthor": 11
                       },
                       "styles": {
-                        "id": 0.26992413368760504,
+                        "id": 0.345603864987983,
                         "name": "styles",
                         "path": [
                           "src",
@@ -96133,7 +96133,7 @@
                     "totalDaysByAuthor": 22
                   },
                   "Vendors": {
-                    "id": 0.5744991433204665,
+                    "id": 0.10014230337348351,
                     "name": "Vendors",
                     "path": [
                       "src",
@@ -96236,7 +96236,7 @@
                         }
                       },
                       "components": {
-                        "id": 0.8810166302392994,
+                        "id": 0.5687777372506861,
                         "name": "components",
                         "path": [
                           "src",
@@ -96395,7 +96395,7 @@
                             }
                           },
                           "company": {
-                            "id": 0.5194036277447001,
+                            "id": 0.7674449486650754,
                             "name": "company",
                             "path": [
                               "src",
@@ -97029,7 +97029,7 @@
                             "totalDaysByAuthor": 39
                           },
                           "employees": {
-                            "id": 0.5792515208960218,
+                            "id": 0.8375731127002027,
                             "name": "employees",
                             "path": [
                               "src",
@@ -97342,7 +97342,7 @@
                                 }
                               },
                               "employees-description": {
-                                "id": 0.8323066350443478,
+                                "id": 0.5999296750104934,
                                 "name": "employees-description",
                                 "path": [
                                   "src",
@@ -97632,7 +97632,7 @@
                             "totalDaysByAuthor": 38
                           },
                           "item": {
-                            "id": 0.40239451440585783,
+                            "id": 0.892327663781786,
                             "name": "item",
                             "path": [
                               "src",
@@ -97883,7 +97883,7 @@
                             "totalDaysByAuthor": 21
                           },
                           "shared": {
-                            "id": 0.7442976429083858,
+                            "id": 0.887506336194932,
                             "name": "shared",
                             "path": [
                               "src",
@@ -98089,7 +98089,7 @@
                             "totalDaysByAuthor": 10
                           },
                           "employees-blocking": {
-                            "id": 0.9437663409006865,
+                            "id": 0.9990333640968482,
                             "name": "employees-blocking",
                             "path": [
                               "src",
@@ -98298,7 +98298,7 @@
                             "totalDaysByAuthor": 14
                           },
                           "employees-data": {
-                            "id": 0.6328595265420043,
+                            "id": 0.7869730202730472,
                             "name": "employees-data",
                             "path": [
                               "src",
@@ -98700,7 +98700,7 @@
                         "totalDaysByAuthor": 77
                       },
                       "store": {
-                        "id": 0.45112666522653,
+                        "id": 0.6260099502757343,
                         "name": "store",
                         "path": [
                           "src",
@@ -98992,7 +98992,7 @@
                         "totalDaysByAuthor": 16
                       },
                       "pages": {
-                        "id": 0.08863586537679446,
+                        "id": 0.549368552607458,
                         "name": "pages",
                         "path": [
                           "src",
@@ -99402,7 +99402,7 @@
                         "totalDaysByAuthor": 25
                       },
                       "helpers": {
-                        "id": 0.8855948558994411,
+                        "id": 0.7173461706986949,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -99798,7 +99798,7 @@
                         "totalDaysByAuthor": 31
                       },
                       "interfaces": {
-                        "id": 0.23256145787478655,
+                        "id": 0.1144487694753884,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -99985,7 +99985,7 @@
                         "totalDaysByAuthor": 7
                       },
                       "style": {
-                        "id": 0.7954051536754001,
+                        "id": 0.9037179475877667,
                         "name": "style",
                         "path": [
                           "src",
@@ -100521,7 +100521,7 @@
                     "totalDaysByAuthor": 99
                   },
                   "AuthSchema": {
-                    "id": 0.3535986353145526,
+                    "id": 0.5983544051321795,
                     "name": "AuthSchema",
                     "path": [
                       "src",
@@ -100674,7 +100674,7 @@
                         }
                       },
                       "store": {
-                        "id": 0.22766834407898484,
+                        "id": 0.46991592961685835,
                         "name": "store",
                         "path": [
                           "src",
@@ -100909,7 +100909,7 @@
                         "totalDaysByAuthor": 5
                       },
                       "components": {
-                        "id": 0.2701996967053819,
+                        "id": 0.9089174437725845,
                         "name": "components",
                         "path": [
                           "src",
@@ -101394,7 +101394,7 @@
                         "totalDaysByAuthor": 18
                       },
                       "helpers": {
-                        "id": 0.025866143618114235,
+                        "id": 0.12235718822045216,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -101639,7 +101639,7 @@
                             }
                           },
                           "converter": {
-                            "id": 0.9578313036555606,
+                            "id": 0.7015202126112805,
                             "name": "converter",
                             "path": [
                               "src",
@@ -101893,7 +101893,7 @@
                                 }
                               },
                               "KII": {
-                                "id": 0.15488440487753463,
+                                "id": 0.28395485683377353,
                                 "name": "KII",
                                 "path": [
                                   "src",
@@ -101980,7 +101980,7 @@
                                     }
                                   },
                                   "save": {
-                                    "id": 0.6165861888324762,
+                                    "id": 0.05421147205971799,
                                     "name": "save",
                                     "path": [
                                       "src",
@@ -102268,7 +102268,7 @@
                                     "totalDaysByAuthor": 14
                                   },
                                   "create": {
-                                    "id": 0.11099758332532983,
+                                    "id": 0.6186641633392771,
                                     "name": "create",
                                     "path": [
                                       "src",
@@ -102815,7 +102815,7 @@
                                         }
                                       },
                                       "hacks": {
-                                        "id": 0.05680388768111966,
+                                        "id": 0.5620701958389867,
                                         "name": "hacks",
                                         "path": [
                                           "src",
@@ -103020,7 +103020,7 @@
                                         }
                                       },
                                       "dependency": {
-                                        "id": 0.9340853098846558,
+                                        "id": 0.8142575550107223,
                                         "name": "dependency",
                                         "path": [
                                           "src",
@@ -103411,7 +103411,7 @@
                                 "totalDaysByAuthor": 42
                               },
                               "ZAI": {
-                                "id": 0.972031960979675,
+                                "id": 0.3314187511702614,
                                 "name": "ZAI",
                                 "path": [
                                   "src",
@@ -103424,7 +103424,7 @@
                                 "pathString": "src/ts/pages/AuthSchema/helpers/converter/ZAI",
                                 "content": {
                                   "ACCESS": {
-                                    "id": 0.47413051515129934,
+                                    "id": 0.60207887935136,
                                     "name": "ACCESS",
                                     "path": [
                                       "src",
@@ -103551,7 +103551,7 @@
                                     "totalDaysByAuthor": 2
                                   },
                                   "CREATE": {
-                                    "id": 0.8558006708663604,
+                                    "id": 0.6787860855447934,
                                     "name": "CREATE",
                                     "path": [
                                       "src",
@@ -104174,7 +104174,7 @@
                             "totalDaysByAuthor": 50
                           },
                           "updateState": {
-                            "id": 0.028399953245567655,
+                            "id": 0.5827292749629444,
                             "name": "updateState",
                             "path": [
                               "src",
@@ -104186,7 +104186,7 @@
                             "pathString": "src/ts/pages/AuthSchema/helpers/updateState",
                             "content": {
                               "KII": {
-                                "id": 0.16501589344310097,
+                                "id": 0.4500080402406601,
                                 "name": "KII",
                                 "path": [
                                   "src",
@@ -104510,7 +104510,7 @@
                                 "totalDaysByAuthor": 12
                               },
                               "ZAI": {
-                                "id": 0.7324560837814353,
+                                "id": 0.47498786426501427,
                                 "name": "ZAI",
                                 "path": [
                                   "src",
@@ -104963,7 +104963,7 @@
                             "totalDaysByAuthor": 17
                           },
                           "loader": {
-                            "id": 0.20415913043906309,
+                            "id": 0.20211384878527983,
                             "name": "loader",
                             "path": [
                               "src",
@@ -104975,7 +104975,7 @@
                             "pathString": "src/ts/pages/AuthSchema/helpers/loader",
                             "content": {
                               "KII": {
-                                "id": 0.04290725422197195,
+                                "id": 0.37228845924870035,
                                 "name": "KII",
                                 "path": [
                                   "src",
@@ -105514,7 +105514,7 @@
                                 }
                               },
                               "ZAI": {
-                                "id": 0.74109591534484,
+                                "id": 0.7598946045278837,
                                 "name": "ZAI",
                                 "path": [
                                   "src",
@@ -105527,7 +105527,7 @@
                                 "pathString": "src/ts/pages/AuthSchema/helpers/loader/ZAI",
                                 "content": {
                                   "ACCESS": {
-                                    "id": 0.48471487813324465,
+                                    "id": 0.056588933425164134,
                                     "name": "ACCESS",
                                     "path": [
                                       "src",
@@ -105755,7 +105755,7 @@
                                     "totalDaysByAuthor": 5
                                   },
                                   "CREATE": {
-                                    "id": 0.7013408477164527,
+                                    "id": 0.4639764699161343,
                                     "name": "CREATE",
                                     "path": [
                                       "src",
@@ -106130,7 +106130,7 @@
                                     }
                                   },
                                   "CHANGE": {
-                                    "id": 0.6910190124948288,
+                                    "id": 0.5131906806956545,
                                     "name": "CHANGE",
                                     "path": [
                                       "src",
@@ -106401,7 +106401,7 @@
                                     "totalDaysByAuthor": 3
                                   },
                                   "DELETE": {
-                                    "id": 0.1929982682815583,
+                                    "id": 0.15337081560835653,
                                     "name": "DELETE",
                                     "path": [
                                       "src",
@@ -106882,7 +106882,7 @@
                             }
                           },
                           "getInitState": {
-                            "id": 0.67974939517688,
+                            "id": 0.952769324513539,
                             "name": "getInitState",
                             "path": [
                               "src",
@@ -106894,7 +106894,7 @@
                             "pathString": "src/ts/pages/AuthSchema/helpers/getInitState",
                             "content": {
                               "KII": {
-                                "id": 0.058532863327634965,
+                                "id": 0.23648675704910427,
                                 "name": "KII",
                                 "path": [
                                   "src",
@@ -107354,7 +107354,7 @@
                             }
                           },
                           "onClick": {
-                            "id": 0.7981416876355776,
+                            "id": 0.05031151493326336,
                             "name": "onClick",
                             "path": [
                               "src",
@@ -107366,7 +107366,7 @@
                             "pathString": "src/ts/pages/AuthSchema/helpers/onClick",
                             "content": {
                               "KII": {
-                                "id": 0.11882134453385373,
+                                "id": 0.010932764922608751,
                                 "name": "KII",
                                 "path": [
                                   "src",
@@ -108200,7 +108200,7 @@
                             "totalDaysByAuthor": 16
                           },
                           "getDisableSubmitReason": {
-                            "id": 0.6612910636313694,
+                            "id": 0.8022741998233344,
                             "name": "getDisableSubmitReason",
                             "path": [
                               "src",
@@ -108212,7 +108212,7 @@
                             "pathString": "src/ts/pages/AuthSchema/helpers/getDisableSubmitReason",
                             "content": {
                               "ZAI": {
-                                "id": 0.7480921555312876,
+                                "id": 0.8246802815361957,
                                 "name": "ZAI",
                                 "path": [
                                   "src",
@@ -108593,7 +108593,7 @@
                         "totalDaysByAuthor": 67
                       },
                       "styles": {
-                        "id": 0.7242403662897097,
+                        "id": 0.933677201350257,
                         "name": "styles",
                         "path": [
                           "src",
@@ -108783,7 +108783,7 @@
                         "totalDaysByAuthor": 4
                       },
                       "interfaces": {
-                        "id": 0.0265029468293716,
+                        "id": 0.17386771863645245,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -108987,7 +108987,7 @@
                         "totalDaysByAuthor": 3
                       },
                       "pages": {
-                        "id": 0.6522136347814782,
+                        "id": 0.8799911932847939,
                         "name": "pages",
                         "path": [
                           "src",
@@ -109449,7 +109449,7 @@
                     "totalDaysByAuthor": 79
                   },
                   "Print": {
-                    "id": 0.7805728663380593,
+                    "id": 0.3838199429594099,
                     "name": "Print",
                     "path": [
                       "src",
@@ -109459,7 +109459,7 @@
                     "pathString": "src/ts/pages/Print",
                     "content": {
                       "components": {
-                        "id": 0.26272344421254545,
+                        "id": 0.7017566719089294,
                         "name": "components",
                         "path": [
                           "src",
@@ -109470,7 +109470,7 @@
                         "pathString": "src/ts/pages/Print/components",
                         "content": {
                           "900": {
-                            "id": 0.8414713535323739,
+                            "id": 0.28709680987788544,
                             "name": "900",
                             "path": [
                               "src",
@@ -109637,7 +109637,7 @@
                         "totalDaysByAuthor": 1
                       },
                       "helpers": {
-                        "id": 0.784274979786947,
+                        "id": 0.18720129276268327,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -109854,7 +109854,7 @@
                     "totalDaysByAuthor": 5
                   },
                   "AdditionalServices2": {
-                    "id": 0.21483210362490213,
+                    "id": 0.7926215673511056,
                     "name": "AdditionalServices2",
                     "path": [
                       "src",
@@ -109864,7 +109864,7 @@
                     "pathString": "src/ts/pages/AdditionalServices2",
                     "content": {
                       "components": {
-                        "id": 0.8539761769733214,
+                        "id": 0.23264475549717434,
                         "name": "components",
                         "path": [
                           "src",
@@ -110138,7 +110138,7 @@
                         "totalDaysByAuthor": 4
                       },
                       "helpers": {
-                        "id": 0.6157061647700199,
+                        "id": 0.728936499469863,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -111002,7 +111002,7 @@
                         }
                       },
                       "interfaces": {
-                        "id": 0.7094186924648809,
+                        "id": 0.20362019539319132,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -111214,7 +111214,7 @@
                     "totalDaysByAuthor": 14
                   },
                   "Request2": {
-                    "id": 0.14810575873291687,
+                    "id": 0.516519106365244,
                     "name": "Request2",
                     "path": [
                       "src",
@@ -111224,7 +111224,7 @@
                     "pathString": "src/ts/pages/Request2",
                     "content": {
                       "components": {
-                        "id": 0.954292227952791,
+                        "id": 0.2972189497973745,
                         "name": "components",
                         "path": [
                           "src",
@@ -111358,7 +111358,7 @@
                         "totalDaysByAuthor": 3
                       },
                       "helpers": {
-                        "id": 0.3551306273213217,
+                        "id": 0.8688216647383213,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -111627,7 +111627,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.8787466937978103,
+                        "id": 0.609521455165837,
                         "name": "styles",
                         "path": [
                           "src",
@@ -112045,7 +112045,7 @@
                     "totalDaysByAuthor": 9
                   },
                   "Dictionaries": {
-                    "id": 0.23609959403557612,
+                    "id": 0.5377866199605047,
                     "name": "Dictionaries",
                     "path": [
                       "src",
@@ -112055,7 +112055,7 @@
                     "pathString": "src/ts/pages/Dictionaries",
                     "content": {
                       "components": {
-                        "id": 0.2659654307682968,
+                        "id": 0.9968547759221646,
                         "name": "components",
                         "path": [
                           "src",
@@ -112190,7 +112190,7 @@
                             }
                           },
                           "dictionary": {
-                            "id": 0.5938646047409051,
+                            "id": 0.7072258300788471,
                             "name": "dictionary",
                             "path": [
                               "src",
@@ -112280,7 +112280,7 @@
                                 }
                               },
                               "Rows": {
-                                "id": 0.31482106128981346,
+                                "id": 0.45215895053318966,
                                 "name": "Rows",
                                 "path": [
                                   "src",
@@ -112746,7 +112746,7 @@
                         "totalDaysByAuthor": 6
                       },
                       "helpers": {
-                        "id": 0.7525841496234584,
+                        "id": 0.6361117679999828,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -113059,7 +113059,7 @@
                         }
                       },
                       "pages": {
-                        "id": 0.12320639324916716,
+                        "id": 0.0523998130963248,
                         "name": "pages",
                         "path": [
                           "src",
@@ -113247,7 +113247,7 @@
                         "totalDaysByAuthor": 3
                       },
                       "store": {
-                        "id": 0.5293251750918633,
+                        "id": 0.7081686753567511,
                         "name": "store",
                         "path": [
                           "src",
@@ -116204,7 +116204,7 @@
                 "totalDaysByAuthor": 1561
               },
               "helpers": {
-                "id": 0.05773794058274784,
+                "id": 0.1099721749883591,
                 "name": "helpers",
                 "path": [
                   "src",
@@ -116213,7 +116213,7 @@
                 "pathString": "src/ts/helpers",
                 "content": {
                   "validation": {
-                    "id": 0.2518446063717237,
+                    "id": 0.2106933046202103,
                     "name": "validation",
                     "path": [
                       "src",
@@ -117532,7 +117532,7 @@
                     }
                   },
                   "http": {
-                    "id": 0.4249449018711635,
+                    "id": 0.678671791111527,
                     "name": "http",
                     "path": [
                       "src",
@@ -117917,7 +117917,7 @@
                     }
                   },
                   "prompt": {
-                    "id": 0.018504769331948445,
+                    "id": 0.6300891402783212,
                     "name": "prompt",
                     "path": [
                       "src",
@@ -118456,7 +118456,7 @@
                 "totalDaysByAuthor": 151
               },
               "components": {
-                "id": 0.7234422387465316,
+                "id": 0.4520280288867691,
                 "name": "components",
                 "path": [
                   "src",
@@ -118465,7 +118465,7 @@
                 "pathString": "src/ts/components",
                 "content": {
                   "select": {
-                    "id": 0.853575890297894,
+                    "id": 0.17788571294122113,
                     "name": "select",
                     "path": [
                       "src",
@@ -118928,7 +118928,7 @@
                     "totalDaysByAuthor": 58
                   },
                   "title": {
-                    "id": 0.368129761819733,
+                    "id": 0.30855378988828375,
                     "name": "title",
                     "path": [
                       "src",
@@ -119188,7 +119188,7 @@
                     "totalDaysByAuthor": 19
                   },
                   "more": {
-                    "id": 0.6701108160419582,
+                    "id": 0.958040811281666,
                     "name": "more",
                     "path": [
                       "src",
@@ -119427,7 +119427,7 @@
                     "totalDaysByAuthor": 17
                   },
                   "form": {
-                    "id": 0.4801752459403361,
+                    "id": 0.07049132535145541,
                     "name": "form",
                     "path": [
                       "src",
@@ -119754,7 +119754,7 @@
                     "totalDaysByAuthor": 20
                   },
                   "DataLoader": {
-                    "id": 0.8867622833047362,
+                    "id": 0.004246472134813217,
                     "name": "DataLoader",
                     "path": [
                       "src",
@@ -120228,7 +120228,7 @@
                         }
                       },
                       "paginators": {
-                        "id": 0.8818583073084452,
+                        "id": 0.4330252691589358,
                         "name": "paginators",
                         "path": [
                           "src",
@@ -120866,7 +120866,7 @@
                         "totalDaysByAuthor": 41
                       },
                       "store": {
-                        "id": 0.26591906092493933,
+                        "id": 0.5297309133851303,
                         "name": "store",
                         "path": [
                           "src",
@@ -121149,7 +121149,7 @@
                         "totalDaysByAuthor": 25
                       },
                       "helpers": {
-                        "id": 0.0983847024355291,
+                        "id": 0.41969218188857094,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -121868,7 +121868,7 @@
                     }
                   },
                   "JsonSchema": {
-                    "id": 0.4697111977567767,
+                    "id": 0.16195290665832884,
                     "name": "JsonSchema",
                     "path": [
                       "src",
@@ -121878,7 +121878,7 @@
                     "pathString": "src/ts/components/JsonSchema",
                     "content": {
                       "helpers": {
-                        "id": 0.8941963662827721,
+                        "id": 0.18971552584898155,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -123084,7 +123084,7 @@
                         "totalDaysByAuthor": 107
                       },
                       "widgets": {
-                        "id": 0.5067050593858209,
+                        "id": 0.9681210434978852,
                         "name": "widgets",
                         "path": [
                           "src",
@@ -123441,7 +123441,7 @@
                         "totalDaysByAuthor": 4
                       },
                       "components": {
-                        "id": 0.8454225944311584,
+                        "id": 0.6774104135935403,
                         "name": "components",
                         "path": [
                           "src",
@@ -123592,7 +123592,7 @@
                             }
                           },
                           "widgets": {
-                            "id": 0.96265169217539,
+                            "id": 0.18749600148943968,
                             "name": "widgets",
                             "path": [
                               "src",
@@ -126378,7 +126378,7 @@
                             "totalDaysByAuthor": 227
                           },
                           "modal": {
-                            "id": 0.9673542486633333,
+                            "id": 0.10592957948336179,
                             "name": "modal",
                             "path": [
                               "src",
@@ -127566,7 +127566,7 @@
                         "totalDaysByAuthor": 256
                       },
                       "styles": {
-                        "id": 0.010738878202139812,
+                        "id": 0.2513208242092708,
                         "name": "styles",
                         "path": [
                           "src",
@@ -128877,7 +128877,7 @@
                         "totalDaysByAuthor": 110
                       },
                       "interfaces": {
-                        "id": 0.2462807931264961,
+                        "id": 0.5936799957253317,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -129221,7 +129221,7 @@
                         "totalDaysByAuthor": 24
                       },
                       "store": {
-                        "id": 0.7379490451669961,
+                        "id": 0.2519924476581934,
                         "name": "store",
                         "path": [
                           "src",
@@ -130123,7 +130123,7 @@
                     "totalDaysByAuthor": 358
                   },
                   "Banners": {
-                    "id": 0.8782348105472846,
+                    "id": 0.7378885434810032,
                     "name": "Banners",
                     "path": [
                       "src",
@@ -130336,7 +130336,7 @@
                     "totalDaysByAuthor": 11
                   },
                   "Table": {
-                    "id": 0.03839655136149722,
+                    "id": 0.5963246951527044,
                     "name": "Table",
                     "path": [
                       "src",
@@ -130346,7 +130346,7 @@
                     "pathString": "src/ts/components/Table",
                     "content": {
                       "components": {
-                        "id": 0.24361859220614557,
+                        "id": 0.27575768567049674,
                         "name": "components",
                         "path": [
                           "src",
@@ -130882,7 +130882,7 @@
                             }
                           },
                           "templates": {
-                            "id": 0.4817001904206015,
+                            "id": 0.2334305887094945,
                             "name": "templates",
                             "path": [
                               "src",
@@ -131975,7 +131975,7 @@
                             }
                           },
                           "cells": {
-                            "id": 0.05598806673529655,
+                            "id": 0.39688298318215176,
                             "name": "cells",
                             "path": [
                               "src",
@@ -132840,7 +132840,7 @@
                         }
                       },
                       "helpers": {
-                        "id": 0.6592685070798767,
+                        "id": 0.6685074489862285,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -133166,7 +133166,7 @@
                         "totalDaysByAuthor": 21
                       },
                       "styles": {
-                        "id": 0.7065942985050886,
+                        "id": 0.12731996297878956,
                         "name": "styles",
                         "path": [
                           "src",
@@ -133756,7 +133756,7 @@
                         "totalDaysByAuthor": 53
                       },
                       "interfaces": {
-                        "id": 0.592321745473205,
+                        "id": 0.6308842622508698,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -134247,7 +134247,7 @@
                     "totalDaysByAuthor": 126
                   },
                   "Select": {
-                    "id": 0.8249573225069691,
+                    "id": 0.5279194473274204,
                     "name": "Select",
                     "path": [
                       "src",
@@ -134257,7 +134257,7 @@
                     "pathString": "src/ts/components/Select",
                     "content": {
                       "components": {
-                        "id": 0.6074723246925475,
+                        "id": 0.2793883063750565,
                         "name": "components",
                         "path": [
                           "src",
@@ -134422,7 +134422,7 @@
                             }
                           },
                           "list": {
-                            "id": 0.28671847886488755,
+                            "id": 0.15024918073710058,
                             "name": "list",
                             "path": [
                               "src",
@@ -135087,7 +135087,7 @@
                             "totalDaysByAuthor": 46
                           },
                           "value": {
-                            "id": 0.9679332482509653,
+                            "id": 0.6520608841673168,
                             "name": "value",
                             "path": [
                               "src",
@@ -135748,7 +135748,7 @@
                             "totalDaysByAuthor": 22
                           },
                           "value-list": {
-                            "id": 0.15291438951339087,
+                            "id": 0.45410745729569935,
                             "name": "value-list",
                             "path": [
                               "src",
@@ -136115,7 +136115,7 @@
                             "totalDaysByAuthor": 23
                           },
                           "labels": {
-                            "id": 0.18292094704400985,
+                            "id": 0.6774744868369296,
                             "name": "labels",
                             "path": [
                               "src",
@@ -136766,7 +136766,7 @@
                         "totalDaysByAuthor": 92
                       },
                       "styles": {
-                        "id": 0.15755268646338427,
+                        "id": 0.6509458106345668,
                         "name": "styles",
                         "path": [
                           "src",
@@ -137576,7 +137576,7 @@
                         "totalDaysByAuthor": 59
                       },
                       "helpers": {
-                        "id": 0.6341285840499582,
+                        "id": 0.7846123316700634,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -138119,7 +138119,7 @@
                     "totalDaysByAuthor": 126
                   },
                   "Tag": {
-                    "id": 0.6381212596077435,
+                    "id": 0.595852938635166,
                     "name": "Tag",
                     "path": [
                       "src",
@@ -138375,7 +138375,7 @@
                     "totalDaysByAuthor": 7
                   },
                   "Hint": {
-                    "id": 0.1439898905768049,
+                    "id": 0.4221818993081755,
                     "name": "Hint",
                     "path": [
                       "src",
@@ -138598,7 +138598,7 @@
                     "totalDaysByAuthor": 14
                   },
                   "Tree": {
-                    "id": 0.2577817309124837,
+                    "id": 0.4808773312059412,
                     "name": "Tree",
                     "path": [
                       "src",
@@ -138608,7 +138608,7 @@
                     "pathString": "src/ts/components/Tree",
                     "content": {
                       "components": {
-                        "id": 0.6951791547442727,
+                        "id": 0.08264604795120112,
                         "name": "components",
                         "path": [
                           "src",
@@ -139128,7 +139128,7 @@
                     "totalDaysByAuthor": 27
                   },
                   "AccessControl": {
-                    "id": 0.05095451793168215,
+                    "id": 0.5521015651156421,
                     "name": "AccessControl",
                     "path": [
                       "src",
@@ -139483,7 +139483,7 @@
                     "totalDaysByAuthor": 36
                   },
                   "Toast": {
-                    "id": 0.6277350588431534,
+                    "id": 0.6031229674941091,
                     "name": "Toast",
                     "path": [
                       "src",
@@ -139645,7 +139645,7 @@
                     "totalDaysByAuthor": 6
                   },
                   "GroupByAlphabet": {
-                    "id": 0.6644241126569803,
+                    "id": 0.8388340848121301,
                     "name": "GroupByAlphabet",
                     "path": [
                       "src",
@@ -139655,7 +139655,7 @@
                     "pathString": "src/ts/components/GroupByAlphabet",
                     "content": {
                       "helpers": {
-                        "id": 0.31040220337801117,
+                        "id": 0.0896010245675175,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -139903,7 +139903,7 @@
                     "totalDaysByAuthor": 8
                   },
                   "Capped": {
-                    "id": 0.3602605533385621,
+                    "id": 0.77653389845707,
                     "name": "Capped",
                     "path": [
                       "src",
@@ -140032,7 +140032,7 @@
                     "totalDaysByAuthor": 4
                   },
                   "JsonSchemaForm": {
-                    "id": 0.12260309763754029,
+                    "id": 0.27124405773458005,
                     "name": "JsonSchemaForm",
                     "path": [
                       "src",
@@ -140042,7 +140042,7 @@
                     "pathString": "src/ts/components/JsonSchemaForm",
                     "content": {
                       "helpers": {
-                        "id": 0.13948071346180102,
+                        "id": 0.8268513137307459,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -140779,7 +140779,7 @@
                         }
                       },
                       "interfaces": {
-                        "id": 0.7608375105912715,
+                        "id": 0.5027652546354281,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -141274,7 +141274,7 @@
                         "totalDaysByAuthor": 27
                       },
                       "components": {
-                        "id": 0.17339729481119215,
+                        "id": 0.30091792263077355,
                         "name": "components",
                         "path": [
                           "src",
@@ -141285,7 +141285,7 @@
                         "pathString": "src/ts/components/JsonSchemaForm/components",
                         "content": {
                           "widgets": {
-                            "id": 0.9563478188996333,
+                            "id": 0.05187494141105542,
                             "name": "widgets",
                             "path": [
                               "src",
@@ -141907,7 +141907,7 @@
                         "totalDaysByAuthor": 24
                       },
                       "styles": {
-                        "id": 0.7697652389587117,
+                        "id": 0.2499188067108059,
                         "name": "styles",
                         "path": [
                           "src",
@@ -142212,7 +142212,7 @@
                     "totalDaysByAuthor": 54
                   },
                   "ModalWindow": {
-                    "id": 0.7744609508982052,
+                    "id": 0.34376945546127835,
                     "name": "ModalWindow",
                     "path": [
                       "src",
@@ -142222,7 +142222,7 @@
                     "pathString": "src/ts/components/ModalWindow",
                     "content": {
                       "components": {
-                        "id": 0.8016724220938245,
+                        "id": 0.4442489525585902,
                         "name": "components",
                         "path": [
                           "src",
@@ -142637,7 +142637,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.13301896828426085,
+                        "id": 0.7504154160879314,
                         "name": "styles",
                         "path": [
                           "src",
@@ -142952,7 +142952,7 @@
                     "totalDaysByAuthor": 19
                   },
                   "Card": {
-                    "id": 0.4949251425446477,
+                    "id": 0.9448704775777635,
                     "name": "Card",
                     "path": [
                       "src",
@@ -142962,7 +142962,7 @@
                     "pathString": "src/ts/components/Card",
                     "content": {
                       "components": {
-                        "id": 0.8387978162764753,
+                        "id": 0.42969142006193073,
                         "name": "components",
                         "path": [
                           "src",
@@ -143383,7 +143383,7 @@
                         "totalDaysByAuthor": 14
                       },
                       "interfaces": {
-                        "id": 0.09903867935942978,
+                        "id": 0.009440744539659152,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -143532,7 +143532,7 @@
                         "totalDaysByAuthor": 5
                       },
                       "styles": {
-                        "id": 0.9765225693373174,
+                        "id": 0.31518928378351263,
                         "name": "styles",
                         "path": [
                           "src",
@@ -144011,7 +144011,7 @@
                     "totalDaysByAuthor": 24
                   },
                   "ModalSideBar": {
-                    "id": 0.18593261355781499,
+                    "id": 0.04241136834362225,
                     "name": "ModalSideBar",
                     "path": [
                       "src",
@@ -144021,7 +144021,7 @@
                     "pathString": "src/ts/components/ModalSideBar",
                     "content": {
                       "components": {
-                        "id": 0.876000310363003,
+                        "id": 0.7269209476582358,
                         "name": "components",
                         "path": [
                           "src",
@@ -144277,7 +144277,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.3536829045651264,
+                        "id": 0.25260938836904157,
                         "name": "styles",
                         "path": [
                           "src",
@@ -144649,7 +144649,7 @@
                     "totalDaysByAuthor": 16
                   },
                   "TreeView": {
-                    "id": 0.3283106314580724,
+                    "id": 0.7586688570264589,
                     "name": "TreeView",
                     "path": [
                       "src",
@@ -144659,7 +144659,7 @@
                     "pathString": "src/ts/components/TreeView",
                     "content": {
                       "helpers": {
-                        "id": 0.9411996895157577,
+                        "id": 0.018663034931653,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -144782,7 +144782,7 @@
                         "totalDaysByAuthor": 2
                       },
                       "components": {
-                        "id": 0.3036171092095936,
+                        "id": 0.14398656885015415,
                         "name": "components",
                         "path": [
                           "src",
@@ -145045,7 +145045,7 @@
                     "totalDaysByAuthor": 6
                   },
                   "DropModal": {
-                    "id": 0.7971534134151641,
+                    "id": 0.3607630733340149,
                     "name": "DropModal",
                     "path": [
                       "src",
@@ -145256,7 +145256,7 @@
                     "totalDaysByAuthor": 3
                   },
                   "ConfirmOrAlert": {
-                    "id": 0.8787629825159187,
+                    "id": 0.9533694445482078,
                     "name": "ConfirmOrAlert",
                     "path": [
                       "src",
@@ -145377,7 +145377,7 @@
                     "totalDaysByAuthor": 2
                   },
                   "ProgressBar": {
-                    "id": 0.6047685227290442,
+                    "id": 0.7372346473147303,
                     "name": "ProgressBar",
                     "path": [
                       "src",
@@ -146852,7 +146852,7 @@
                 "totalDaysByAuthor": 745
               },
               "interfaces": {
-                "id": 0.8474935247987987,
+                "id": 0.41228969212272326,
                 "name": "interfaces",
                 "path": [
                   "src",
@@ -147175,7 +147175,7 @@
                     }
                   },
                   "request": {
-                    "id": 0.1258160435613962,
+                    "id": 0.4339066937115227,
                     "name": "request",
                     "path": [
                       "src",
@@ -148851,7 +148851,7 @@
                 "totalDaysByAuthor": 137
               },
               "snippets": {
-                "id": 0.3665667206267105,
+                "id": 0.861191359651449,
                 "name": "snippets",
                 "path": [
                   "src",
@@ -148860,7 +148860,7 @@
                 "pathString": "src/ts/snippets",
                 "content": {
                   "Header": {
-                    "id": 0.7035853652049462,
+                    "id": 0.09090197878930406,
                     "name": "Header",
                     "path": [
                       "src",
@@ -148870,7 +148870,7 @@
                     "pathString": "src/ts/snippets/Header",
                     "content": {
                       "components": {
-                        "id": 0.44311673600366897,
+                        "id": 0.9605602318578171,
                         "name": "components",
                         "path": [
                           "src",
@@ -149309,7 +149309,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.15037761771502267,
+                        "id": 0.7528752247417533,
                         "name": "styles",
                         "path": [
                           "src",
@@ -149870,7 +149870,7 @@
                     }
                   },
                   "Buttons": {
-                    "id": 0.7939462197520601,
+                    "id": 0.9058784035670939,
                     "name": "Buttons",
                     "path": [
                       "src",
@@ -150243,7 +150243,7 @@
                     "totalDaysByAuthor": 12
                   },
                   "HeaderLight": {
-                    "id": 0.021950332655147564,
+                    "id": 0.10437255275284119,
                     "name": "HeaderLight",
                     "path": [
                       "src",
@@ -150483,7 +150483,7 @@
                         }
                       },
                       "comopnents": {
-                        "id": 0.446420961774298,
+                        "id": 0.09408315048982485,
                         "name": "comopnents",
                         "path": [
                           "src",
@@ -150754,7 +150754,7 @@
                         "totalDaysByAuthor": 8
                       },
                       "styles": {
-                        "id": 0.7189853494161318,
+                        "id": 0.43907225207661005,
                         "name": "styles",
                         "path": [
                           "src",
@@ -151051,7 +151051,7 @@
                     "totalDaysByAuthor": 27
                   },
                   "RequestStatus": {
-                    "id": 0.7193255428058751,
+                    "id": 0.11981863536235726,
                     "name": "RequestStatus",
                     "path": [
                       "src",
@@ -151061,7 +151061,7 @@
                     "pathString": "src/ts/snippets/RequestStatus",
                     "content": {
                       "helpers": {
-                        "id": 0.16469169514561632,
+                        "id": 0.2666883577178255,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -151216,7 +151216,7 @@
                             }
                           },
                           "constants": {
-                            "id": 0.6491273258667452,
+                            "id": 0.8293056027127444,
                             "name": "constants",
                             "path": [
                               "src",
@@ -152084,7 +152084,7 @@
                         "totalDaysByAuthor": 56
                       },
                       "view": {
-                        "id": 0.5766268403640342,
+                        "id": 0.9956563827762019,
                         "name": "view",
                         "path": [
                           "src",
@@ -152236,7 +152236,7 @@
                         "totalDaysByAuthor": 4
                       },
                       "components": {
-                        "id": 0.6016474216692707,
+                        "id": 0.009335174970105165,
                         "name": "components",
                         "path": [
                           "src",
@@ -152393,7 +152393,7 @@
                             }
                           },
                           "cards": {
-                            "id": 0.5746608117168919,
+                            "id": 0.006831112316518118,
                             "name": "cards",
                             "path": [
                               "src",
@@ -152861,7 +152861,7 @@
                         "totalDaysByAuthor": 32
                       },
                       "styles": {
-                        "id": 0.2119650427292381,
+                        "id": 0.9358241164698153,
                         "name": "styles",
                         "path": [
                           "src",
@@ -153413,7 +153413,7 @@
                     "totalDaysByAuthor": 87
                   },
                   "FilterPanel": {
-                    "id": 0.8828078917892788,
+                    "id": 0.9973992487690904,
                     "name": "FilterPanel",
                     "path": [
                       "src",
@@ -153423,7 +153423,7 @@
                     "pathString": "src/ts/snippets/FilterPanel",
                     "content": {
                       "components": {
-                        "id": 0.18904526819441192,
+                        "id": 0.5663775357850841,
                         "name": "components",
                         "path": [
                           "src",
@@ -154459,7 +154459,7 @@
                     "totalDaysByAuthor": 44
                   },
                   "RequestStatus2": {
-                    "id": 0.32746227026929775,
+                    "id": 0.22425663407743357,
                     "name": "RequestStatus2",
                     "path": [
                       "src",
@@ -154469,7 +154469,7 @@
                     "pathString": "src/ts/snippets/RequestStatus2",
                     "content": {
                       "components": {
-                        "id": 0.38480662404293065,
+                        "id": 0.8303586866553783,
                         "name": "components",
                         "path": [
                           "src",
@@ -154566,7 +154566,7 @@
                             }
                           },
                           "cards": {
-                            "id": 0.9399598032443448,
+                            "id": 0.19288521242310896,
                             "name": "cards",
                             "path": [
                               "src",
@@ -155208,7 +155208,7 @@
                         "totalDaysByAuthor": 11
                       },
                       "helpers": {
-                        "id": 0.36620121263538485,
+                        "id": 0.633558165857605,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -155554,7 +155554,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.8629087740440013,
+                        "id": 0.5605118405907158,
                         "name": "styles",
                         "path": [
                           "src",
@@ -155869,7 +155869,7 @@
                         "totalDaysByAuthor": 12
                       },
                       "interfaces": {
-                        "id": 0.042348943892031254,
+                        "id": 0.9044165359404899,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -156098,7 +156098,7 @@
                     "totalDaysByAuthor": 16
                   },
                   "AccessGroups": {
-                    "id": 0.7605308353732658,
+                    "id": 0.5913298911686988,
                     "name": "AccessGroups",
                     "path": [
                       "src",
@@ -156108,7 +156108,7 @@
                     "pathString": "src/ts/snippets/AccessGroups",
                     "content": {
                       "components": {
-                        "id": 0.10624763885993027,
+                        "id": 0.24852980264744096,
                         "name": "components",
                         "path": [
                           "src",
@@ -157012,7 +157012,7 @@
                         "totalDaysByAuthor": 56
                       },
                       "helpers": {
-                        "id": 0.7858371812287814,
+                        "id": 0.4006610877971649,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -157542,7 +157542,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.24831842517239489,
+                        "id": 0.5431175017866716,
                         "name": "styles",
                         "path": [
                           "src",
@@ -158167,7 +158167,7 @@
                     "totalDaysByAuthor": 111
                   },
                   "FullCard": {
-                    "id": 0.9901116389717393,
+                    "id": 0.23459699223728547,
                     "name": "FullCard",
                     "path": [
                       "src",
@@ -158177,7 +158177,7 @@
                     "pathString": "src/ts/snippets/FullCard",
                     "content": {
                       "components": {
-                        "id": 0.45913825965610666,
+                        "id": 0.8772535917621376,
                         "name": "components",
                         "path": [
                           "src",
@@ -158842,7 +158842,7 @@
                         "totalDaysByAuthor": 47
                       },
                       "styles": {
-                        "id": 0.7308814333797735,
+                        "id": 0.877818501768398,
                         "name": "styles",
                         "path": [
                           "src",
@@ -159110,7 +159110,7 @@
                         "totalDaysByAuthor": 21
                       },
                       "view": {
-                        "id": 0.9731842080836766,
+                        "id": 0.025513170395759066,
                         "name": "view",
                         "path": [
                           "src",
@@ -159558,7 +159558,7 @@
                     "totalDaysByAuthor": 69
                   },
                   "RequestForm": {
-                    "id": 0.280544419031695,
+                    "id": 0.8428971796134113,
                     "name": "RequestForm",
                     "path": [
                       "src",
@@ -159568,7 +159568,7 @@
                     "pathString": "src/ts/snippets/RequestForm",
                     "content": {
                       "components": {
-                        "id": 0.2639925046654894,
+                        "id": 0.149550343314803,
                         "name": "components",
                         "path": [
                           "src",
@@ -160264,7 +160264,7 @@
                         "totalDaysByAuthor": 42
                       },
                       "helpers": {
-                        "id": 0.459234171468081,
+                        "id": 0.3206364678147928,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -161172,7 +161172,7 @@
                     "totalDaysByAuthor": 109
                   },
                   "ControlPanel": {
-                    "id": 0.6651921777153944,
+                    "id": 0.5321152578133307,
                     "name": "ControlPanel",
                     "path": [
                       "src",
@@ -161182,7 +161182,7 @@
                     "pathString": "src/ts/snippets/ControlPanel",
                     "content": {
                       "components": {
-                        "id": 0.5614692235793743,
+                        "id": 0.942561980546022,
                         "name": "components",
                         "path": [
                           "src",
@@ -161673,7 +161673,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.9882017525061035,
+                        "id": 0.8228569169496891,
                         "name": "styles",
                         "path": [
                           "src",
@@ -162349,7 +162349,7 @@
                     "totalDaysByAuthor": 56
                   },
                   "ShortCard": {
-                    "id": 0.29519809555313903,
+                    "id": 0.493803511416235,
                     "name": "ShortCard",
                     "path": [
                       "src",
@@ -162572,7 +162572,7 @@
                     "totalDaysByAuthor": 10
                   },
                   "LinkHeader": {
-                    "id": 0.740124952430105,
+                    "id": 0.5730148704709037,
                     "name": "LinkHeader",
                     "path": [
                       "src",
@@ -162732,7 +162732,7 @@
                     "totalDaysByAuthor": 5
                   },
                   "CommentsList": {
-                    "id": 0.17969953841833775,
+                    "id": 0.9280822586971157,
                     "name": "CommentsList",
                     "path": [
                       "src",
@@ -162742,7 +162742,7 @@
                     "pathString": "src/ts/snippets/CommentsList",
                     "content": {
                       "components": {
-                        "id": 0.8811182485736682,
+                        "id": 0.8940673507436367,
                         "name": "components",
                         "path": [
                           "src",
@@ -163073,7 +163073,7 @@
                         }
                       },
                       "interfaces": {
-                        "id": 0.7162692776414725,
+                        "id": 0.09777874107035522,
                         "name": "interfaces",
                         "path": [
                           "src",
@@ -163266,7 +163266,7 @@
                         "totalDaysByAuthor": 9
                       },
                       "styles": {
-                        "id": 0.41290657519390384,
+                        "id": 0.17002571502979968,
                         "name": "styles",
                         "path": [
                           "src",
@@ -163672,7 +163672,7 @@
                     "totalDaysByAuthor": 27
                   },
                   "FilterChips": {
-                    "id": 0.7550709717116659,
+                    "id": 0.17535371977181413,
                     "name": "FilterChips",
                     "path": [
                       "src",
@@ -163856,7 +163856,7 @@
                     "totalDaysByAuthor": 6
                   },
                   "RequestStatusTRACKER": {
-                    "id": 0.4309416349539117,
+                    "id": 0.18336603601117496,
                     "name": "RequestStatusTRACKER",
                     "path": [
                       "src",
@@ -163866,7 +163866,7 @@
                     "pathString": "src/ts/snippets/RequestStatusTRACKER",
                     "content": {
                       "components": {
-                        "id": 0.45052509687423026,
+                        "id": 0.5422628280614752,
                         "name": "components",
                         "path": [
                           "src",
@@ -163967,7 +163967,7 @@
                             }
                           },
                           "cards": {
-                            "id": 0.2683101117879265,
+                            "id": 0.39222893132296643,
                             "name": "cards",
                             "path": [
                               "src",
@@ -164445,7 +164445,7 @@
                         "totalDaysByAuthor": 8
                       },
                       "helpers": {
-                        "id": 0.35685808023852483,
+                        "id": 0.8321776911711413,
                         "name": "helpers",
                         "path": [
                           "src",
@@ -164456,7 +164456,7 @@
                         "pathString": "src/ts/snippets/RequestStatusTRACKER/helpers",
                         "content": {
                           "constants": {
-                            "id": 0.26926552143379023,
+                            "id": 0.9043566520903241,
                             "name": "constants",
                             "path": [
                               "src",
@@ -164946,7 +164946,7 @@
                         }
                       },
                       "styles": {
-                        "id": 0.8292710057086521,
+                        "id": 0.8139501452948342,
                         "name": "styles",
                         "path": [
                           "src",
@@ -165344,7 +165344,7 @@
                     "totalDaysByAuthor": 20
                   },
                   "Switcher": {
-                    "id": 0.725352034036741,
+                    "id": 0.25113896157572746,
                     "name": "Switcher",
                     "path": [
                       "src",
@@ -166342,7 +166342,7 @@
                 "totalDaysByAuthor": 471
               },
               "store": {
-                "id": 0.7745390191029267,
+                "id": 0.23948327614287712,
                 "name": "store",
                 "path": [
                   "src",
@@ -166646,7 +166646,7 @@
                 "totalDaysByAuthor": 27
               },
               "api": {
-                "id": 0.7576871538085199,
+                "id": 0.42939825074109084,
                 "name": "api",
                 "path": [
                   "src",
@@ -173854,7 +173854,7 @@
             }
           },
           "assets": {
-            "id": 0.0526993977514727,
+            "id": 0.4385113258102885,
             "name": "assets",
             "path": [
               "src"
@@ -173862,7 +173862,7 @@
             "pathString": "src/assets",
             "content": {
               "custom-ui-kit": {
-                "id": 0.558277982248699,
+                "id": 0.817473905172088,
                 "name": "custom-ui-kit",
                 "path": [
                   "src",
@@ -174069,7 +174069,7 @@
             "totalDaysByAuthor": 4
           },
           "App": {
-            "id": 0.6459655144715508,
+            "id": 0.007653692283062785,
             "name": "App",
             "path": [
               "src"
@@ -178664,7 +178664,7 @@
         }
       },
       "webpack-override": {
-        "id": 0.5276450839516371,
+        "id": 0.7682982511113272,
         "name": "webpack-override",
         "path": [],
         "pathString": "/webpack-override",

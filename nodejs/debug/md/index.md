@@ -15,11 +15,7 @@
 
 ## statisticsByCommits
 
-### Common information about repository
-
-This repository contains 6720 commits. They were made between 2021-02-09 and 2024-05-24 (1845 days with commits, including 107 weekends). On average, 3.1 tasks are worked on per day. Number of commits by day (from Monday to Sunday): 1339, 1282, 1181, 1334, 1242, 178, 164. If a person consistently made commits to this repository, then we assume that he worked on a permanent basis and received a fixed salary (and the payment on weekends was x2). If we take the average salary in this industry to be $3000, then taking into account the number of people and their schedule, we can estimate: the cost of the entire project ($390819), payment for weekend work ($27819), and the cost of paid days without commits ($14046).
-
-### Users who take commits
+### author
 
 The employees who are working in this repository at the time the log is taken:
 1) Albert Einstein send 4167 commits (from 2021-02-09 to 2024-05-24, 1200 days on this project, 747 days with commits, 0 without commits) with the following types: refactor (255), test (13), style (6), feat (1319), fix (2377), doc (172). The commits mentioned the following email addresses: instein@emap.de, 114356101+bakhirev@users.noreply.github.com, instein@emap.tt, instein@luxoft.de. His location, judging by the time zone and email: Russia or Belarus or Turkey (from 2021-02-09, timezone +03:00), Thailand or Vietnam or Indonesia (from 2023-03-22, timezone +07:00), Russia or Belarus or Turkey (from 2023-03-22, timezone +03:00). His companies, judging by the email: EMAP (from 2021-02-09 to 2024-05-24), LUXOFT (from 2022-11-19 to 2022-11-21). Based on the number of days, the total amount spent on his salary was 132819$. Among them, payment for work on a day off 12819$, payment for days when there were no commits 0$, with commits 101864$.
@@ -43,7 +39,7 @@ The employees who make occasional commits but are not part of the core team:
 
 
 
-### Companies where the users worked
+### company
 
 1) EMAP provided 2 employees from 2021-02-09 to 2024-05-24 (1200 days on this project, 744 days with commits). They closed 1465 tasks. The average task size was 115 lines. Current status company "still active". Details by employees:
 - Albert Einstein: 1464 tasks, 744 days (from 2021-02-09 to 2024-05-24);
@@ -81,3 +77,8 @@ Details by departments:
 7) RADIO provided 1 employees from 2022-06-16 to 2022-09-19 (96 days on this project, 2 days with commits). They closed 0 tasks. The average task size was 5 lines. Current status company "no longer active". Details by employees:
 - Gustav Ludwig Hertz: 0 tasks, 2 days (from 2022-06-16 to 2022-09-19);
 Details by departments:
+
+
+### team
+
+This repository contains 6720 commits. They were made between 2021-02-09 and 2024-05-24 (1845 days with commits, including 107 weekends). On average, 3.1 tasks are worked on per day. Number of commits by day (from Monday to Sunday): 1339, 1282, 1181, 1334, 1242, 178, 164. If a person consistently made commits to this repository, then we assume that he worked on a permanent basis and received a fixed salary (and the payment on weekends was x2). If we take the average salary in this industry to be $3000, then taking into account the number of people and their schedule, we can estimate: the cost of the entire project ($390819), payment for weekend work ($27819), and the cost of paid days without commits ($14046).

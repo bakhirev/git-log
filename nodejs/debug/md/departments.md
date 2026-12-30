@@ -1,6 +1,6 @@
 ## statisticsByCommits
 
-### Departments where the users worked
+### taskCodes
 
 The commits are signed with task numbers. The task number prefix usually indicates the department (work group) that is responsible for this area of work. Thus, we can group the data by the task number prefix and obtain the following information about the departments.
 

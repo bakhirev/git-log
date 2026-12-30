@@ -1,14 +1,11 @@
-const modifyFirstLastCommit = require('./components/firstLastCommit');
 const modifyAuthor = require('./components/author');
 const modifyCompany = require('./components/company');
-const modifyCountry = require('./components/country');
 const modifyTeam = require('./components/team');
 const modifyScope = require('./components/scope');
 const modifyType = require('./components/type');
 const modifyTimestamp = require('./components/timestamp');
 const modifyMonth = require('./components/month');
 const modifyWeek = require('./components/week');
-const modifyBeautifulTaskNumbers = require('./components/beautifulTaskNumbers');
 const modifyPr = require('./components/pr');
 const modifyTasks = require('./components/tasks');
 const modifyRelease = require('./components/release');
@@ -18,7 +15,6 @@ const modifyTaskNumbersDate = require('./components/taskNumbersDate');
 const modifyAbsence = require('./components/absence');
 const modifyServer = require('./components/server');
 const modifyService = require('./components/service');
-const modifyEmail = require('./components/email');
 const { toMarkdown } = require('./toMarkdown');
 const {
   renderTableOfContents,
@@ -27,17 +23,14 @@ const {
 } = require('./contents');
 
 const COMMIT_COMPONENT_MODIFIERS = {
-  // firstLastCommit: modifyFirstLastCommit,
   author: modifyAuthor,
   company: modifyCompany,
-  country: modifyCountry,
   team: modifyTeam,
   scope: modifyScope,
   type: modifyType,
   timestamp: modifyTimestamp,
   month: modifyMonth,
   week: modifyWeek,
-  beautifulTaskNumbers: modifyBeautifulTaskNumbers,
   pr: modifyPr,
   tasks: modifyTasks,
   release: modifyRelease,
@@ -47,7 +40,6 @@ const COMMIT_COMPONENT_MODIFIERS = {
   absence: modifyAbsence,
   server: modifyServer,
   service: modifyService,
-  // email: modifyEmail,
 };
 
 function getOutputFileName(section, componentName, outputFiles = OUTPUT_FILES) {
@@ -76,20 +68,18 @@ function appendModule(files, fileName, section, title, markdown) {
 }
 
 function collectCommitModules(commitsJson, files, outputFiles) {
-  Object.entries(TABLE_OF_CONTENTS.statisticsByCommits).forEach(([componentName, title]) => {
+  Object.entries(commitsJson).forEach(([componentName, data]) => {
     const fileName = getOutputFileName('statisticsByCommits', componentName, outputFiles);
     if (!fileName || !COMMIT_COMPONENT_MODIFIERS[componentName]) return;
 
-    const markdown = COMMIT_COMPONENT_MODIFIERS[componentName](
-      commitsJson[componentName], commitsJson,
-    );
+    const markdown = COMMIT_COMPONENT_MODIFIERS[componentName](data, commitsJson);
     if (!markdown) return;
 
     appendModule(
       files,
       fileName,
       'statisticsByCommits',
-      title || componentName,
+      componentName,
       markdown,
     );
   });

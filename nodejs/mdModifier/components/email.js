@@ -1,4 +1,4 @@
-const { template, formatDate, getItems } = require('../formatter');
+const { template, formatDate } = require('../formatter');
 
 const EMAIL_TYPES = {
   1: 'mail',
@@ -10,16 +10,18 @@ const EMAIL_TYPES = {
   7: 'unknown',
 };
 
-const TEXT = `
-          {author} used the {type} email {email} from {company} between {from} and {to}.`;
+const COMMON = `A list of all email addresses and the periods during which they were used.\n\n`;
+const TEXT = `- {author} used email "{email}" ({type}{company}) between {from} and {to};`;
 
 function modifyEmail(data) {
-  return getItems(data).map((item) => template({
-    ...item,
-    type: EMAIL_TYPES[item.type] || item.type,
-    from: formatDate(item.from),
-    to: formatDate(item.to),
-  }).string(TEXT)).join('\n');
+  return COMMON + template(data)
+    .formatter({
+      type: (type) => EMAIL_TYPES[type] || type,
+      company: (company) => company ? ` ${company}` : '',
+      from: formatDate,
+      to: formatDate,
+    })
+    .string(TEXT);
 }
 
 module.exports = modifyEmail;

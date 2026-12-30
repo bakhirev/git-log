@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <files-tree>
   <tree>
-    <id>0.15732806067267435</id>
+    <id>0.5249819123786985</id>
     <name></name>
     <path/>
     <pathString>/</pathString>
@@ -641,7 +641,7 @@
         </changedLinesByAuthor>
       </package.json>
       <public>
-        <id>0.9192676732553631</id>
+        <id>0.16957100794037605</id>
         <name>public</name>
         <path/>
         <pathString>/public</pathString>
@@ -1028,7 +1028,7 @@
         <totalDaysByAuthor>14</totalDaysByAuthor>
       </public>
       <src>
-        <id>0.03458281654065121</id>
+        <id>0.803464833372999</id>
         <name>src</name>
         <path/>
         <pathString>/src</pathString>
@@ -1281,7 +1281,7 @@
             </changedLinesByAuthor>
           </logo.svg>
           <pages>
-            <id>0.22532281351115335</id>
+            <id>0.27610556783999374</id>
             <name>pages</name>
             <path>
               <item>src</item>
@@ -1289,7 +1289,7 @@
             <pathString>src/pages</pathString>
             <content>
               <MainPage>
-                <id>0.49918002100998504</id>
+                <id>0.2673296782581649</id>
                 <name>MainPage</name>
                 <path>
                   <item>src</item>
@@ -1298,7 +1298,7 @@
                 <pathString>src/pages/MainPage</pathString>
                 <content>
                   <components>
-                    <id>0.12419335250071883</id>
+                    <id>0.4945502860277069</id>
                     <name>components</name>
                     <path>
                       <item>src</item>
@@ -1830,7 +1830,7 @@
                     </changedLinesByAuthor>
                   </api.ts>
                   <store>
-                    <id>0.3498859202285465</id>
+                    <id>0.9167656210650537</id>
                     <name>store</name>
                     <path>
                       <item>src</item>
@@ -2005,7 +2005,7 @@
                 <totalDaysByAuthor>4</totalDaysByAuthor>
               </MainPage>
               <Authorization>
-                <id>0.8050942279127029</id>
+                <id>0.43360053979899293</id>
                 <name>Authorization</name>
                 <path>
                   <item>src</item>
@@ -2079,7 +2079,7 @@
                     </changedLinesByAuthor>
                   </api.ts>
                   <components>
-                    <id>0.37941169304017164</id>
+                    <id>0.47339963750279446</id>
                     <name>components</name>
                     <path>
                       <item>src</item>
@@ -2333,7 +2333,7 @@
                     </changedLinesByAuthor>
                   </index.tsx>
                   <store>
-                    <id>0.32842162768532956</id>
+                    <id>0.23036599842738825</id>
                     <name>store</name>
                     <path>
                       <item>src</item>
@@ -2622,7 +2622,7 @@
             <totalDaysByAuthor>4</totalDaysByAuthor>
           </pages>
           <styles>
-            <id>0.17186931334243494</id>
+            <id>0.2829546269981955</id>
             <name>styles</name>
             <path>
               <item>src</item>
@@ -3138,7 +3138,7 @@
             <totalDaysByAuthor>43</totalDaysByAuthor>
           </styles>
           <utils>
-            <id>0.4609681596409225</id>
+            <id>0.44254125715476655</id>
             <name>utils</name>
             <path>
               <item>src</item>
@@ -3257,7 +3257,7 @@
             <totalDaysByAuthor>2</totalDaysByAuthor>
           </utils>
           <ts>
-            <id>0.4020124094085653</id>
+            <id>0.37931350462290214</id>
             <name>ts</name>
             <path>
               <item>src</item>
@@ -3265,7 +3265,7 @@
             <pathString>src/ts</pathString>
             <content>
               <pages>
-                <id>0.2907360607328222</id>
+                <id>0.09486918413991063</id>
                 <name>pages</name>
                 <path>
                   <item>src</item>
@@ -3274,7 +3274,7 @@
                 <pathString>src/ts/pages</pathString>
                 <content>
                   <Authorization>
-                    <id>0.05533255761421163</id>
+                    <id>0.0399870217938918</id>
                     <name>Authorization</name>
                     <path>
                       <item>src</item>
@@ -3284,7 +3284,7 @@
                     <pathString>src/ts/pages/Authorization</pathString>
                     <content>
                       <components>
-                        <id>0.9308588104523388</id>
+                        <id>0.3376183826984488</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -4511,7 +4511,7 @@
                         </changedLinesByAuthor>
                       </index.scss>
                       <store>
-                        <id>0.48681004204513645</id>
+                        <id>0.4761760410405891</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -5054,7 +5054,7 @@
                         <totalDaysByAuthor>55</totalDaysByAuthor>
                       </store>
                       <view>
-                        <id>0.8801127521905205</id>
+                        <id>0.2394387000315632</id>
                         <name>view</name>
                         <path>
                           <item>src</item>
@@ -5357,7 +5357,7 @@
                         <totalDaysByAuthor>28</totalDaysByAuthor>
                       </view>
                       <helpers>
-                        <id>0.030464242421297083</id>
+                        <id>0.62737979412089</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -5904,7 +5904,7 @@
                     <totalDaysByAuthor>180</totalDaysByAuthor>
                   </Authorization>
                   <MainPage>
-                    <id>0.6062606683320502</id>
+                    <id>0.24984894531955804</id>
                     <name>MainPage</name>
                     <path>
                       <item>src</item>
@@ -6229,7 +6229,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <components>
-                        <id>0.4751824588169651</id>
+                        <id>0.458218429851755</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -6404,7 +6404,7 @@
                             </changedLinesByAuthor>
                           </Search.tsx>
                           <tasks>
-                            <id>0.4557225735348196</id>
+                            <id>0.4844026401641961</id>
                             <name>tasks</name>
                             <path>
                               <item>src</item>
@@ -7474,7 +7474,7 @@
                         <totalDaysByAuthor>55</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.9958000711623429</id>
+                        <id>0.7945654334040527</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -8520,7 +8520,7 @@
                     <totalDaysByAuthor>118</totalDaysByAuthor>
                   </MainPage>
                   <RequestForm>
-                    <id>0.7899745051478098</id>
+                    <id>0.0169684166920695</id>
                     <name>RequestForm</name>
                     <path>
                       <item>src</item>
@@ -8530,7 +8530,7 @@
                     <pathString>src/ts/pages/RequestForm</pathString>
                     <content>
                       <components>
-                        <id>0.6586973206077051</id>
+                        <id>0.9112193754846525</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -8759,7 +8759,7 @@
                     <totalDaysByAuthor>1</totalDaysByAuthor>
                   </RequestForm>
                   <PageWrapper>
-                    <id>0.6425335424752641</id>
+                    <id>0.28004763013227163</id>
                     <name>PageWrapper</name>
                     <path>
                       <item>src</item>
@@ -8769,7 +8769,7 @@
                     <pathString>src/ts/pages/PageWrapper</pathString>
                     <content>
                       <components>
-                        <id>0.8292649176835503</id>
+                        <id>0.695219922936524</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -9576,7 +9576,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.16724163412797233</id>
+                        <id>0.6052873183205976</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -10621,7 +10621,7 @@
                     <totalDaysByAuthor>94</totalDaysByAuthor>
                   </PageWrapper>
                   <Catalogue>
-                    <id>0.6639159233906637</id>
+                    <id>0.014614069610885627</id>
                     <name>Catalogue</name>
                     <path>
                       <item>src</item>
@@ -10631,7 +10631,7 @@
                     <pathString>src/ts/pages/Catalogue</pathString>
                     <content>
                       <components>
-                        <id>0.5150091262064551</id>
+                        <id>0.3968684672317806</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -10734,7 +10734,7 @@
                             </changedLinesByAuthor>
                           </Favorites.tsx>
                           <line>
-                            <id>0.40225765811567427</id>
+                            <id>0.6767820851275318</id>
                             <name>line</name>
                             <path>
                               <item>src</item>
@@ -10992,7 +10992,7 @@
                             <totalDaysByAuthor>3</totalDaysByAuthor>
                           </line>
                           <categories>
-                            <id>0.47783545691759644</id>
+                            <id>0.8845771664169113</id>
                             <name>categories</name>
                             <path>
                               <item>src</item>
@@ -11393,7 +11393,7 @@
                         <totalDaysByAuthor>11</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.7017955678039238</id>
+                        <id>0.7565985978429888</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -11644,7 +11644,7 @@
                         <totalDaysByAuthor>19</totalDaysByAuthor>
                       </styles>
                       <store>
-                        <id>0.6842707594155608</id>
+                        <id>0.9474051155819601</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -12065,7 +12065,7 @@
                     <totalDaysByAuthor>41</totalDaysByAuthor>
                   </Catalogue>
                   <AccessRequest>
-                    <id>0.871028246058954</id>
+                    <id>0.5452137768013509</id>
                     <name>AccessRequest</name>
                     <path>
                       <item>src</item>
@@ -12075,7 +12075,7 @@
                     <pathString>src/ts/pages/AccessRequest</pathString>
                     <content>
                       <components>
-                        <id>0.2276512104733377</id>
+                        <id>0.03658430519866074</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -13226,7 +13226,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.6896985660306416</id>
+                        <id>0.45759336318307053</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -13819,7 +13819,7 @@
                         <totalDaysByAuthor>37</totalDaysByAuthor>
                       </styles>
                       <helpers>
-                        <id>0.5763048320361308</id>
+                        <id>0.4465947456820575</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -14304,7 +14304,7 @@
                     <totalDaysByAuthor>122</totalDaysByAuthor>
                   </AccessRequest>
                   <News>
-                    <id>0.1082948478083463</id>
+                    <id>0.9179209419010669</id>
                     <name>News</name>
                     <path>
                       <item>src</item>
@@ -14314,7 +14314,7 @@
                     <pathString>src/ts/pages/News</pathString>
                     <content>
                       <components>
-                        <id>0.5681368100815023</id>
+                        <id>0.8441894840040944</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -14489,7 +14489,7 @@
                     <totalDaysByAuthor>2</totalDaysByAuthor>
                   </News>
                   <Requests>
-                    <id>0.7671585209001277</id>
+                    <id>0.8572155008634527</id>
                     <name>Requests</name>
                     <path>
                       <item>src</item>
@@ -14499,7 +14499,7 @@
                     <pathString>src/ts/pages/Requests</pathString>
                     <content>
                       <styles>
-                        <id>0.38284964638804775</id>
+                        <id>0.11028784161316785</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -15146,7 +15146,7 @@
                         <totalDaysByAuthor>61</totalDaysByAuthor>
                       </styles>
                       <store>
-                        <id>0.26253738083449396</id>
+                        <id>0.5308663380262282</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -15465,7 +15465,7 @@
                         <totalDaysByAuthor>29</totalDaysByAuthor>
                       </store>
                       <components>
-                        <id>0.5875627534675336</id>
+                        <id>0.9815421183914795</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -15476,7 +15476,7 @@
                         <pathString>src/ts/pages/Requests/components</pathString>
                         <content>
                           <item>
-                            <id>0.30824440042773693</id>
+                            <id>0.14897635598680803</id>
                             <name>item</name>
                             <path>
                               <item>src</item>
@@ -16264,7 +16264,7 @@
                             <totalDaysByAuthor>90</totalDaysByAuthor>
                           </item>
                           <roadmap>
-                            <id>0.9134862527701975</id>
+                            <id>0.6332801894427342</id>
                             <name>roadmap</name>
                             <path>
                               <item>src</item>
@@ -16517,7 +16517,7 @@
                             </changedLinesByAuthor>
                           </ConfirmAction.tsx>
                           <modal>
-                            <id>0.16123752771288036</id>
+                            <id>0.31899715744844515</id>
                             <name>modal</name>
                             <path>
                               <item>src</item>
@@ -17106,7 +17106,7 @@
                             <totalDaysByAuthor>35</totalDaysByAuthor>
                           </modal>
                           <view>
-                            <id>0.13771335317046218</id>
+                            <id>0.3950986281139631</id>
                             <name>view</name>
                             <path>
                               <item>src</item>
@@ -17645,7 +17645,7 @@
                         <totalDaysByAuthor>126</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.420651260373615</id>
+                        <id>0.9192288930362457</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -18333,7 +18333,7 @@
                     <totalDaysByAuthor>194</totalDaysByAuthor>
                   </Requests>
                   <Treatments>
-                    <id>0.49782183684264303</id>
+                    <id>0.030294808671065043</id>
                     <name>Treatments</name>
                     <path>
                       <item>src</item>
@@ -18929,7 +18929,7 @@
                     <totalDaysByAuthor>73</totalDaysByAuthor>
                   </Treatments>
                   <Notifications>
-                    <id>0.0809938810977755</id>
+                    <id>0.011986454223998244</id>
                     <name>Notifications</name>
                     <path>
                       <item>src</item>
@@ -18939,7 +18939,7 @@
                     <pathString>src/ts/pages/Notifications</pathString>
                     <content>
                       <components>
-                        <id>0.3412778289243974</id>
+                        <id>0.027459869327140507</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -19059,7 +19059,7 @@
                             </changedLinesByAuthor>
                           </NotificationsList.tsx>
                           <item>
-                            <id>0.26804447405557297</id>
+                            <id>0.5063336844246845</id>
                             <name>item</name>
                             <path>
                               <item>src</item>
@@ -19799,7 +19799,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.6606219848772605</id>
+                        <id>0.006890637595285187</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -20344,7 +20344,7 @@
                     <totalDaysByAuthor>54</totalDaysByAuthor>
                   </Notifications>
                   <Help>
-                    <id>0.2769269400996872</id>
+                    <id>0.6624335157103253</id>
                     <name>Help</name>
                     <path>
                       <item>src</item>
@@ -20436,7 +20436,7 @@
                         </changedLinesByAuthor>
                       </index.scss>
                       <helpers>
-                        <id>0.6292774915138557</id>
+                        <id>0.4289669880515439</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -20900,7 +20900,7 @@
                     <totalDaysByAuthor>25</totalDaysByAuthor>
                   </Help>
                   <Template>
-                    <id>0.3520780728800672</id>
+                    <id>0.06294044364892704</id>
                     <name>Template</name>
                     <path>
                       <item>src</item>
@@ -20910,7 +20910,7 @@
                     <pathString>src/ts/pages/Template</pathString>
                     <content>
                       <components>
-                        <id>0.9808208633033508</id>
+                        <id>0.10988233612646647</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -23507,7 +23507,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <store>
-                        <id>0.14519125414843748</id>
+                        <id>0.6527536712369054</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -24021,7 +24021,7 @@
                         <totalDaysByAuthor>68</totalDaysByAuthor>
                       </store>
                       <styles>
-                        <id>0.397295800752659</id>
+                        <id>0.17198700794853383</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -24561,7 +24561,7 @@
                         <totalDaysByAuthor>44</totalDaysByAuthor>
                       </styles>
                       <helpers>
-                        <id>0.8059219537638171</id>
+                        <id>0.9709424193803473</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -25665,7 +25665,7 @@
                         <totalDaysByAuthor>113</totalDaysByAuthor>
                       </helpers>
                       <pages>
-                        <id>0.31099186812458823</id>
+                        <id>0.8940281244929866</id>
                         <name>pages</name>
                         <path>
                           <item>src</item>
@@ -26469,7 +26469,7 @@
                     <totalDaysByAuthor>310</totalDaysByAuthor>
                   </Template>
                   <Reconciliations>
-                    <id>0.010398560812265645</id>
+                    <id>0.9820555522466794</id>
                     <name>Reconciliations</name>
                     <path>
                       <item>src</item>
@@ -26930,7 +26930,7 @@
                         </changedLinesByAuthor>
                       </ButtonsWrapper.tsx>
                       <components>
-                        <id>0.34905975647073917</id>
+                        <id>0.3935391115734318</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -26941,7 +26941,7 @@
                         <pathString>src/ts/pages/Reconciliations/components</pathString>
                         <content>
                           <TypeNip>
-                            <id>0.35064918237826936</id>
+                            <id>0.6986809704604964</id>
                             <name>TypeNip</name>
                             <path>
                               <item>src</item>
@@ -27745,7 +27745,7 @@
                             <totalDaysByAuthor>52</totalDaysByAuthor>
                           </TypeNip>
                           <template>
-                            <id>0.9766586196291056</id>
+                            <id>0.5275528074389036</id>
                             <name>template</name>
                             <path>
                               <item>src</item>
@@ -28408,7 +28408,7 @@
                                 </changedLinesByAuthor>
                               </buttons.tsx>
                               <card>
-                                <id>0.5736765875831475</id>
+                                <id>0.0068673019171777705</id>
                                 <name>card</name>
                                 <path>
                                   <item>src</item>
@@ -28863,7 +28863,7 @@
                             <totalDaysByAuthor>76</totalDaysByAuthor>
                           </template>
                           <KIIZAI>
-                            <id>0.16311971516853774</id>
+                            <id>0.9953826091192113</id>
                             <name>KIIZAI</name>
                             <path>
                               <item>src</item>
@@ -29709,7 +29709,7 @@
                                 </changedLinesByAuthor>
                               </cards.tsx>
                               <card>
-                                <id>0.19200207779814638</id>
+                                <id>0.2984029549530214</id>
                                 <name>card</name>
                                 <path>
                                   <item>src</item>
@@ -30264,7 +30264,7 @@
                             <totalDaysByAuthor>118</totalDaysByAuthor>
                           </KIIZAI>
                           <modal>
-                            <id>0.8068862487272426</id>
+                            <id>0.3251452295030932</id>
                             <name>modal</name>
                             <path>
                               <item>src</item>
@@ -30699,7 +30699,7 @@
                             <totalDaysByAuthor>26</totalDaysByAuthor>
                           </modal>
                           <agreements>
-                            <id>0.6545829784227815</id>
+                            <id>0.6801251967665735</id>
                             <name>agreements</name>
                             <path>
                               <item>src</item>
@@ -31091,7 +31091,7 @@
                             <totalDaysByAuthor>13</totalDaysByAuthor>
                           </agreements>
                           <employees>
-                            <id>0.1933904142613705</id>
+                            <id>0.9644247009525676</id>
                             <name>employees</name>
                             <path>
                               <item>src</item>
@@ -31585,7 +31585,7 @@
                             <totalDaysByAuthor>14</totalDaysByAuthor>
                           </employees>
                           <vendors>
-                            <id>0.032084624091015757</id>
+                            <id>0.6007701187199253</id>
                             <name>vendors</name>
                             <path>
                               <item>src</item>
@@ -32009,7 +32009,7 @@
                                 </changedLinesByAuthor>
                               </table.tsx>
                               <card>
-                                <id>0.20012153942522315</id>
+                                <id>0.597770405941016</id>
                                 <name>card</name>
                                 <path>
                                   <item>src</item>
@@ -32498,7 +32498,7 @@
                             <totalDaysByAuthor>47</totalDaysByAuthor>
                           </vendors>
                           <dictionaries>
-                            <id>0.008472610072737918</id>
+                            <id>0.9275001107168739</id>
                             <name>dictionaries</name>
                             <path>
                               <item>src</item>
@@ -32510,7 +32510,7 @@
                             <pathString>src/ts/pages/Reconciliations/components/dictionaries</pathString>
                             <content>
                               <card>
-                                <id>0.3029432711572262</id>
+                                <id>0.6057527203550249</id>
                                 <name>card</name>
                                 <path>
                                   <item>src</item>
@@ -33459,7 +33459,7 @@
                         <totalDaysByAuthor>216</totalDaysByAuthor>
                       </components>
                       <store>
-                        <id>0.9271744137679219</id>
+                        <id>0.09595301459937067</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -33814,7 +33814,7 @@
                         <totalDaysByAuthor>23</totalDaysByAuthor>
                       </store>
                       <helpers>
-                        <id>0.7896310095714161</id>
+                        <id>0.87402115682046</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -33825,7 +33825,7 @@
                         <pathString>src/ts/pages/Reconciliations/helpers</pathString>
                         <content>
                           <template>
-                            <id>0.6827238343078874</id>
+                            <id>0.6266666095735757</id>
                             <name>template</name>
                             <path>
                               <item>src</item>
@@ -34147,7 +34147,7 @@
                             <totalDaysByAuthor>21</totalDaysByAuthor>
                           </template>
                           <TypeNip>
-                            <id>0.5439875049656757</id>
+                            <id>0.7968868854551945</id>
                             <name>TypeNip</name>
                             <path>
                               <item>src</item>
@@ -34361,7 +34361,7 @@
                             <totalDaysByAuthor>13</totalDaysByAuthor>
                           </TypeNip>
                           <request>
-                            <id>0.7438021432280748</id>
+                            <id>0.6334663397993973</id>
                             <name>request</name>
                             <path>
                               <item>src</item>
@@ -34649,7 +34649,7 @@
                             </changedLinesByAuthor>
                           </getSimpleSort.ts>
                           <dictionaries>
-                            <id>0.4573496664888683</id>
+                            <id>0.3230823183336359</id>
                             <name>dictionaries</name>
                             <path>
                               <item>src</item>
@@ -34892,7 +34892,7 @@
                         <totalDaysByAuthor>29</totalDaysByAuthor>
                       </helpers>
                       <styles>
-                        <id>0.761032723957086</id>
+                        <id>0.8901404185219333</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -35925,7 +35925,7 @@
                     <totalDaysByAuthor>296</totalDaysByAuthor>
                   </Reconciliations>
                   <Search>
-                    <id>0.6732495652999011</id>
+                    <id>0.4726643756034239</id>
                     <name>Search</name>
                     <path>
                       <item>src</item>
@@ -36172,7 +36172,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.8807715620372876</id>
+                        <id>0.24163430336781722</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -36456,7 +36456,7 @@
                         <totalDaysByAuthor>14</totalDaysByAuthor>
                       </styles>
                       <components>
-                        <id>0.4110354045564022</id>
+                        <id>0.024589736839978005</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -36692,7 +36692,7 @@
                             </changedLinesByAuthor>
                           </Search.tsx>
                           <Item>
-                            <id>0.5196934326697589</id>
+                            <id>0.29102865258478117</id>
                             <name>Item</name>
                             <path>
                               <item>src</item>
@@ -37053,7 +37053,7 @@
                         <totalDaysByAuthor>23</totalDaysByAuthor>
                       </components>
                       <store>
-                        <id>0.570981918373942</id>
+                        <id>0.6963494459952849</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -37273,7 +37273,7 @@
                         <totalDaysByAuthor>18</totalDaysByAuthor>
                       </store>
                       <helpers>
-                        <id>0.911988960099317</id>
+                        <id>0.34044155291314304</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -37743,7 +37743,7 @@
                     <totalDaysByAuthor>61</totalDaysByAuthor>
                   </Search>
                   <Profile>
-                    <id>0.5419323320528673</id>
+                    <id>0.28304295223983</id>
                     <name>Profile</name>
                     <path>
                       <item>src</item>
@@ -37753,7 +37753,7 @@
                     <pathString>src/ts/pages/Profile</pathString>
                     <content>
                       <components>
-                        <id>0.9567578465374345</id>
+                        <id>0.9284444415769441</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -38255,7 +38255,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.8649305865368331</id>
+                        <id>0.029458956010372073</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -39101,7 +39101,7 @@
                     <totalDaysByAuthor>40</totalDaysByAuthor>
                   </Profile>
                   <Draft>
-                    <id>0.2986724780725487</id>
+                    <id>0.3878566307840362</id>
                     <name>Draft</name>
                     <path>
                       <item>src</item>
@@ -39111,7 +39111,7 @@
                     <pathString>src/ts/pages/Draft</pathString>
                     <content>
                       <helpers>
-                        <id>0.85694526385797</id>
+                        <id>0.761745422887386</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -39881,7 +39881,7 @@
                     <totalDaysByAuthor>58</totalDaysByAuthor>
                   </Draft>
                   <Builder>
-                    <id>0.9258213445178161</id>
+                    <id>0.8428304585843153</id>
                     <name>Builder</name>
                     <path>
                       <item>src</item>
@@ -39953,7 +39953,7 @@
                         </changedLinesByAuthor>
                       </NewTemplate.tsx>
                       <components>
-                        <id>0.9717458544565027</id>
+                        <id>0.13158991161109757</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -40900,7 +40900,7 @@
                             </changedLinesByAuthor>
                           </SideBar.tsx>
                           <shared>
-                            <id>0.06963059307437902</id>
+                            <id>0.3845801265967256</id>
                             <name>shared</name>
                             <path>
                               <item>src</item>
@@ -42213,7 +42213,7 @@
                                 </changedLinesByAuthor>
                               </LoadFromFile.tsx>
                               <RulesList>
-                                <id>0.29638669729203215</id>
+                                <id>0.34135467126038155</id>
                                 <name>RulesList</name>
                                 <path>
                                   <item>src</item>
@@ -42753,7 +42753,7 @@
                             <totalDaysByAuthor>151</totalDaysByAuthor>
                           </shared>
                           <modals>
-                            <id>0.9958398391535694</id>
+                            <id>0.18226325127318754</id>
                             <name>modals</name>
                             <path>
                               <item>src</item>
@@ -44900,7 +44900,7 @@
                             <totalDaysByAuthor>172</totalDaysByAuthor>
                           </modals>
                           <agreement-rules>
-                            <id>0.062254285828772016</id>
+                            <id>0.3463864186941428</id>
                             <name>agreement-rules</name>
                             <path>
                               <item>src</item>
@@ -45066,7 +45066,7 @@
                             <totalDaysByAuthor>5</totalDaysByAuthor>
                           </agreement-rules>
                           <autocomplete>
-                            <id>0.0927687136823967</id>
+                            <id>0.3356062409062073</id>
                             <name>autocomplete</name>
                             <path>
                               <item>src</item>
@@ -45330,7 +45330,7 @@
                             <totalDaysByAuthor>13</totalDaysByAuthor>
                           </autocomplete>
                           <template-item>
-                            <id>0.996592272041837</id>
+                            <id>0.4222765657297606</id>
                             <name>template-item</name>
                             <path>
                               <item>src</item>
@@ -45701,7 +45701,7 @@
                             <totalDaysByAuthor>40</totalDaysByAuthor>
                           </template-item>
                           <role-group>
-                            <id>0.40707346368941666</id>
+                            <id>0.016901237303242</id>
                             <name>role-group</name>
                             <path>
                               <item>src</item>
@@ -46698,7 +46698,7 @@
                                 </changedLinesByAuthor>
                               </AddAttribute.tsx>
                               <Roles>
-                                <id>0.034819268969620065</id>
+                                <id>0.09850162487269265</id>
                                 <name>Roles</name>
                                 <path>
                                   <item>src</item>
@@ -47201,7 +47201,7 @@
                             <totalDaysByAuthor>86</totalDaysByAuthor>
                           </role-group>
                           <sub-header>
-                            <id>0.34894054115589235</id>
+                            <id>0.17841700631195756</id>
                             <name>sub-header</name>
                             <path>
                               <item>src</item>
@@ -47550,7 +47550,7 @@
                             </changedLinesByAuthor>
                           </ConfirmAction.tsx>
                           <Preview>
-                            <id>0.3758750922079894</id>
+                            <id>0.1808011979209806</id>
                             <name>Preview</name>
                             <path>
                               <item>src</item>
@@ -47562,7 +47562,7 @@
                             <pathString>src/ts/pages/Builder/components/Preview</pathString>
                             <content>
                               <Visibility>
-                                <id>0.452562295072064</id>
+                                <id>0.6896643920215095</id>
                                 <name>Visibility</name>
                                 <path>
                                   <item>src</item>
@@ -47830,7 +47830,7 @@
                                 <totalDaysByAuthor>5</totalDaysByAuthor>
                               </Visibility>
                               <Incompatibility>
-                                <id>0.5457945790598993</id>
+                                <id>0.4712850471829222</id>
                                 <name>Incompatibility</name>
                                 <path>
                                   <item>src</item>
@@ -48098,7 +48098,7 @@
                                 <totalDaysByAuthor>4</totalDaysByAuthor>
                               </Incompatibility>
                               <Empowerments>
-                                <id>0.4766591725800122</id>
+                                <id>0.3797628552883806</id>
                                 <name>Empowerments</name>
                                 <path>
                                   <item>src</item>
@@ -48353,7 +48353,7 @@
                                 <totalDaysByAuthor>7</totalDaysByAuthor>
                               </Empowerments>
                               <Table>
-                                <id>0.9952744033908512</id>
+                                <id>0.47817951708244943</id>
                                 <name>Table</name>
                                 <path>
                                   <item>src</item>
@@ -48547,7 +48547,7 @@
                             <totalDaysByAuthor>11</totalDaysByAuthor>
                           </Preview>
                           <ApprovedWithComments>
-                            <id>0.6157920735016993</id>
+                            <id>0.6187196725624988</id>
                             <name>ApprovedWithComments</name>
                             <path>
                               <item>src</item>
@@ -49534,7 +49534,7 @@
                         <totalDaysByAuthor>395</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.10916338020945249</id>
+                        <id>0.7064164895487728</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -51833,7 +51833,7 @@
                         </changedLinesByAuthor>
                       </Main.tsx>
                       <pages>
-                        <id>0.8158711137610235</id>
+                        <id>0.010092500259049397</id>
                         <name>pages</name>
                         <path>
                           <item>src</item>
@@ -54533,7 +54533,7 @@
                         <totalDaysByAuthor>225</totalDaysByAuthor>
                       </pages>
                       <store>
-                        <id>0.4690774298098572</id>
+                        <id>0.532332110172749</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -56077,7 +56077,7 @@
                         <totalDaysByAuthor>98</totalDaysByAuthor>
                       </store>
                       <interfaces>
-                        <id>0.7457833559885194</id>
+                        <id>0.05666385271455232</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -56938,7 +56938,7 @@
                         <totalDaysByAuthor>78</totalDaysByAuthor>
                       </interfaces>
                       <helpers>
-                        <id>0.2533821949103894</id>
+                        <id>0.39992673631937725</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -56949,7 +56949,7 @@
                         <pathString>src/ts/pages/Builder/helpers</pathString>
                         <content>
                           <accessDetails>
-                            <id>0.7991333104197154</id>
+                            <id>0.19199168077623474</id>
                             <name>accessDetails</name>
                             <path>
                               <item>src</item>
@@ -57085,7 +57085,7 @@
                             <totalDaysByAuthor>5</totalDaysByAuthor>
                           </accessDetails>
                           <empowerments>
-                            <id>0.2232996030185006</id>
+                            <id>0.47975089682546634</id>
                             <name>empowerments</name>
                             <path>
                               <item>src</item>
@@ -58146,7 +58146,7 @@
                             </changedLinesByAuthor>
                           </mapper.ts>
                           <access-details>
-                            <id>0.041513919781556385</id>
+                            <id>0.3777198292301056</id>
                             <name>access-details</name>
                             <path>
                               <item>src</item>
@@ -59098,7 +59098,7 @@
                             </changedLinesByAuthor>
                           </mapper.test.ts>
                           <diff-template>
-                            <id>0.5889426525329573</id>
+                            <id>0.9755484016339578</id>
                             <name>diff-template</name>
                             <path>
                               <item>src</item>
@@ -59473,7 +59473,7 @@
                             <totalDaysByAuthor>27</totalDaysByAuthor>
                           </diff-template>
                           <visibility-rules>
-                            <id>0.8598390619838674</id>
+                            <id>0.19862242345718284</id>
                             <name>visibility-rules</name>
                             <path>
                               <item>src</item>
@@ -59657,7 +59657,7 @@
                             <totalDaysByAuthor>7</totalDaysByAuthor>
                           </visibility-rules>
                           <Preview>
-                            <id>0.19932671458915419</id>
+                            <id>0.18572470148585052</id>
                             <name>Preview</name>
                             <path>
                               <item>src</item>
@@ -61258,7 +61258,7 @@
                     <totalDaysByAuthor>546</totalDaysByAuthor>
                   </Builder>
                   <TemplateZAI>
-                    <id>0.7234499479813092</id>
+                    <id>0.9378696250148029</id>
                     <name>TemplateZAI</name>
                     <path>
                       <item>src</item>
@@ -61268,7 +61268,7 @@
                     <pathString>src/ts/pages/TemplateZAI</pathString>
                     <content>
                       <components>
-                        <id>0.7575752358832599</id>
+                        <id>0.6409548432199973</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -61772,7 +61772,7 @@
                             </changedLinesByAuthor>
                           </Template.tsx>
                           <buttons>
-                            <id>0.15062742994868739</id>
+                            <id>0.8957595034611234</id>
                             <name>buttons</name>
                             <path>
                               <item>src</item>
@@ -62119,7 +62119,7 @@
                             </changedLinesByAuthor>
                           </FormWrapper.tsx>
                           <access-request>
-                            <id>0.5336772428364689</id>
+                            <id>0.6212584622148682</id>
                             <name>access-request</name>
                             <path>
                               <item>src</item>
@@ -62786,7 +62786,7 @@
                             <totalDaysByAuthor>75</totalDaysByAuthor>
                           </access-request>
                           <create-request>
-                            <id>0.9932968518910603</id>
+                            <id>0.41852387583397443</id>
                             <name>create-request</name>
                             <path>
                               <item>src</item>
@@ -63953,7 +63953,7 @@
                             <totalDaysByAuthor>127</totalDaysByAuthor>
                           </create-request>
                           <shared>
-                            <id>0.20911206932264936</id>
+                            <id>0.5400219229356152</id>
                             <name>shared</name>
                             <path>
                               <item>src</item>
@@ -64437,7 +64437,7 @@
                             <totalDaysByAuthor>23</totalDaysByAuthor>
                           </shared>
                           <remove-request>
-                            <id>0.5351452622682364</id>
+                            <id>0.3643355177454721</id>
                             <name>remove-request</name>
                             <path>
                               <item>src</item>
@@ -65193,7 +65193,7 @@
                         <totalDaysByAuthor>217</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.23248309488792307</id>
+                        <id>0.06782017808332874</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -65665,7 +65665,7 @@
                             </changedLinesByAuthor>
                           </jsonSchemaStaticFields.ts>
                           <create-request>
-                            <id>0.8057756311564854</id>
+                            <id>0.5877548255451924</id>
                             <name>create-request</name>
                             <path>
                               <item>src</item>
@@ -67726,7 +67726,7 @@
                             <totalDaysByAuthor>160</totalDaysByAuthor>
                           </create-request>
                           <access-request>
-                            <id>0.7653118415322178</id>
+                            <id>0.02218553749284724</id>
                             <name>access-request</name>
                             <path>
                               <item>src</item>
@@ -68936,7 +68936,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <interfaces>
-                        <id>0.5012028949665552</id>
+                        <id>0.5583986616686304</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -69557,7 +69557,7 @@
                         <totalDaysByAuthor>70</totalDaysByAuthor>
                       </interfaces>
                       <store>
-                        <id>0.20646256909856908</id>
+                        <id>0.8326553453356831</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -70913,7 +70913,7 @@
                     <totalDaysByAuthor>341</totalDaysByAuthor>
                   </TemplateZAI>
                   <Reports>
-                    <id>0.7013809457039348</id>
+                    <id>0.3611781811363848</id>
                     <name>Reports</name>
                     <path>
                       <item>src</item>
@@ -71072,7 +71072,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.5915107736685026</id>
+                        <id>0.8731496899860418</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -71465,7 +71465,7 @@
                         <totalDaysByAuthor>18</totalDaysByAuthor>
                       </styles>
                       <components>
-                        <id>0.3001125674579159</id>
+                        <id>0.062359550752400184</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -71476,7 +71476,7 @@
                         <pathString>src/ts/pages/Reports/components</pathString>
                         <content>
                           <entry name="478">
-                            <id>0.7699049033660377</id>
+                            <id>0.22928080639047244</id>
                             <name>478</name>
                             <path>
                               <item>src</item>
@@ -71781,7 +71781,7 @@
                             <totalDaysByAuthor>7</totalDaysByAuthor>
                           </entry>
                           <entry name="900">
-                            <id>0.244147703912597</id>
+                            <id>0.44501971595810497</id>
                             <name>900</name>
                             <path>
                               <item>src</item>
@@ -72058,7 +72058,7 @@
                             <totalDaysByAuthor>4</totalDaysByAuthor>
                           </entry>
                           <entry name="1207">
-                            <id>0.6025618734269234</id>
+                            <id>0.7199770309928234</id>
                             <name>1207</name>
                             <path>
                               <item>src</item>
@@ -72529,7 +72529,7 @@
                             </changedLinesByAuthor>
                           </Filters.tsx>
                           <AuditorIS>
-                            <id>0.18260807080207897</id>
+                            <id>0.2478678524077429</id>
                             <name>AuditorIS</name>
                             <path>
                               <item>src</item>
@@ -72868,7 +72868,7 @@
                             <totalDaysByAuthor>13</totalDaysByAuthor>
                           </AuditorIS>
                           <AuditorZAI>
-                            <id>0.9594623222055791</id>
+                            <id>0.6110168801545593</id>
                             <name>AuditorZAI</name>
                             <path>
                               <item>src</item>
@@ -73137,7 +73137,7 @@
                             <totalDaysByAuthor>12</totalDaysByAuthor>
                           </AuditorZAI>
                           <UserHistory>
-                            <id>0.5694901872119458</id>
+                            <id>0.03271569398332452</id>
                             <name>UserHistory</name>
                             <path>
                               <item>src</item>
@@ -73412,7 +73412,7 @@
                             <totalDaysByAuthor>15</totalDaysByAuthor>
                           </UserHistory>
                           <UserRoles>
-                            <id>0.7281332799769593</id>
+                            <id>0.35936265280124746</id>
                             <name>UserRoles</name>
                             <path>
                               <item>src</item>
@@ -73578,7 +73578,7 @@
                             <totalDaysByAuthor>8</totalDaysByAuthor>
                           </UserRoles>
                           <User>
-                            <id>0.6755837609152411</id>
+                            <id>0.4220839921972407</id>
                             <name>User</name>
                             <path>
                               <item>src</item>
@@ -73855,7 +73855,7 @@
                             <totalDaysByAuthor>4</totalDaysByAuthor>
                           </User>
                           <filters>
-                            <id>0.11377222059511194</id>
+                            <id>0.6769357550271744</id>
                             <name>filters</name>
                             <path>
                               <item>src</item>
@@ -74128,7 +74128,7 @@
                             </changedLinesByAuthor>
                           </OldHeader.tsx>
                           <TuzRegistry>
-                            <id>0.06111436840891171</id>
+                            <id>0.7474862259928476</id>
                             <name>TuzRegistry</name>
                             <path>
                               <item>src</item>
@@ -74268,7 +74268,7 @@
                             <totalDaysByAuthor>5</totalDaysByAuthor>
                           </TuzRegistry>
                           <SppaTypeNip>
-                            <id>0.9581240123372354</id>
+                            <id>0.9830413698643611</id>
                             <name>SppaTypeNip</name>
                             <path>
                               <item>src</item>
@@ -74711,7 +74711,7 @@
                         <totalDaysByAuthor>62</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.5874755567487502</id>
+                        <id>0.6461792458621533</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -75057,7 +75057,7 @@
                     <totalDaysByAuthor>73</totalDaysByAuthor>
                   </Reports>
                   <AllRequests>
-                    <id>0.5208440141182029</id>
+                    <id>0.4906874965256901</id>
                     <name>AllRequests</name>
                     <path>
                       <item>src</item>
@@ -75215,7 +75215,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <components>
-                        <id>0.04579676568748314</id>
+                        <id>0.04142082749209508</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -75451,7 +75451,7 @@
                     <totalDaysByAuthor>22</totalDaysByAuthor>
                   </AllRequests>
                   <TypeNip>
-                    <id>0.8622212039189432</id>
+                    <id>0.8463009373840467</id>
                     <name>TypeNip</name>
                     <path>
                       <item>src</item>
@@ -75582,7 +75582,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <components>
-                        <id>0.5299370495424967</id>
+                        <id>0.7977588409361059</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -75593,7 +75593,7 @@
                         <pathString>src/ts/pages/TypeNip/components</pathString>
                         <content>
                           <RequisitesForm>
-                            <id>0.02376275970024122</id>
+                            <id>0.3801498746752331</id>
                             <name>RequisitesForm</name>
                             <path>
                               <item>src</item>
@@ -76175,7 +76175,7 @@
                             <totalDaysByAuthor>49</totalDaysByAuthor>
                           </RequisitesForm>
                           <VersionMap>
-                            <id>0.14642603044360758</id>
+                            <id>0.18232962596931002</id>
                             <name>VersionMap</name>
                             <path>
                               <item>src</item>
@@ -76688,7 +76688,7 @@
                             </changedLinesByAuthor>
                           </Header.tsx>
                           <Profile>
-                            <id>0.32231161091789895</id>
+                            <id>0.746554127036833</id>
                             <name>Profile</name>
                             <path>
                               <item>src</item>
@@ -76763,7 +76763,7 @@
                                 </changedLinesByAuthor>
                               </ProfileTable.tsx>
                               <Consumers>
-                                <id>0.2996833023128569</id>
+                                <id>0.3818136440992884</id>
                                 <name>Consumers</name>
                                 <path>
                                   <item>src</item>
@@ -77212,7 +77212,7 @@
                                 <totalDaysByAuthor>29</totalDaysByAuthor>
                               </Consumers>
                               <AccessRights>
-                                <id>0.7464858861500157</id>
+                                <id>0.8732301511664808</id>
                                 <name>AccessRights</name>
                                 <path>
                                   <item>src</item>
@@ -78224,7 +78224,7 @@
                                 <totalDaysByAuthor>47</totalDaysByAuthor>
                               </AccessRights>
                               <MainInfo>
-                                <id>0.6287670602600621</id>
+                                <id>0.09244992252196571</id>
                                 <name>MainInfo</name>
                                 <path>
                                   <item>src</item>
@@ -79014,7 +79014,7 @@
                             <totalDaysByAuthor>73</totalDaysByAuthor>
                           </Profile>
                           <ProfileList>
-                            <id>0.8776637504105618</id>
+                            <id>0.5309423201654688</id>
                             <name>ProfileList</name>
                             <path>
                               <item>src</item>
@@ -79434,7 +79434,7 @@
                             <totalDaysByAuthor>30</totalDaysByAuthor>
                           </ProfileList>
                           <TypeNipList>
-                            <id>0.9742784325456901</id>
+                            <id>0.9205736338989546</id>
                             <name>TypeNipList</name>
                             <path>
                               <item>src</item>
@@ -79839,7 +79839,7 @@
                             <totalDaysByAuthor>25</totalDaysByAuthor>
                           </TypeNipList>
                           <TypeNipForm>
-                            <id>0.8101014946041332</id>
+                            <id>0.6251341421804414</id>
                             <name>TypeNipForm</name>
                             <path>
                               <item>src</item>
@@ -80335,7 +80335,7 @@
                             <totalDaysByAuthor>29</totalDaysByAuthor>
                           </TypeNipForm>
                           <AgreementForm>
-                            <id>0.1848005987514314</id>
+                            <id>0.12758018390792125</id>
                             <name>AgreementForm</name>
                             <path>
                               <item>src</item>
@@ -80551,7 +80551,7 @@
                             <totalDaysByAuthor>12</totalDaysByAuthor>
                           </AgreementForm>
                           <Archive>
-                            <id>0.22752535117972816</id>
+                            <id>0.21848818422158944</id>
                             <name>Archive</name>
                             <path>
                               <item>src</item>
@@ -80818,7 +80818,7 @@
                             <totalDaysByAuthor>21</totalDaysByAuthor>
                           </Archive>
                           <Preview>
-                            <id>0.8582308768419635</id>
+                            <id>0.08530298289216942</id>
                             <name>Preview</name>
                             <path>
                               <item>src</item>
@@ -81334,7 +81334,7 @@
                         <totalDaysByAuthor>146</totalDaysByAuthor>
                       </components>
                       <store>
-                        <id>0.6047693646775318</id>
+                        <id>0.4082534252442086</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -81708,7 +81708,7 @@
                         <totalDaysByAuthor>17</totalDaysByAuthor>
                       </store>
                       <styles>
-                        <id>0.8246448690569117</id>
+                        <id>0.46486022450533093</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -82488,7 +82488,7 @@
                         <totalDaysByAuthor>43</totalDaysByAuthor>
                       </styles>
                       <helpers>
-                        <id>0.08741398034558356</id>
+                        <id>0.09785523376929961</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -82499,7 +82499,7 @@
                         <pathString>src/ts/pages/TypeNip/helpers</pathString>
                         <content>
                           <Profile>
-                            <id>0.8144738680555954</id>
+                            <id>0.6565438489378647</id>
                             <name>Profile</name>
                             <path>
                               <item>src</item>
@@ -82829,7 +82829,7 @@
                             <totalDaysByAuthor>21</totalDaysByAuthor>
                           </Profile>
                           <VersionMap>
-                            <id>0.43644318833124585</id>
+                            <id>0.5832323398344641</id>
                             <name>VersionMap</name>
                             <path>
                               <item>src</item>
@@ -83179,7 +83179,7 @@
                         <totalDaysByAuthor>28</totalDaysByAuthor>
                       </helpers>
                       <interfaces>
-                        <id>0.2528731260935213</id>
+                        <id>0.12092972637458188</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -84033,7 +84033,7 @@
                     <totalDaysByAuthor>172</totalDaysByAuthor>
                   </TypeNip>
                   <ExternalTDK>
-                    <id>0.16767265406709742</id>
+                    <id>0.2909513334426026</id>
                     <name>ExternalTDK</name>
                     <path>
                       <item>src</item>
@@ -84043,7 +84043,7 @@
                     <pathString>src/ts/pages/ExternalTDK</pathString>
                     <content>
                       <components>
-                        <id>0.14474809718242732</id>
+                        <id>0.3917699068876458</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -84506,7 +84506,7 @@
                         <totalDaysByAuthor>20</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.3225659903033109</id>
+                        <id>0.8210959883031863</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -84783,7 +84783,7 @@
                         <totalDaysByAuthor>14</totalDaysByAuthor>
                       </styles>
                       <interfaces>
-                        <id>0.562507380209843</id>
+                        <id>0.6859922609930296</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -84973,7 +84973,7 @@
                         <totalDaysByAuthor>8</totalDaysByAuthor>
                       </interfaces>
                       <store>
-                        <id>0.7937031021003813</id>
+                        <id>0.42244380670246673</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -85291,7 +85291,7 @@
                     <totalDaysByAuthor>34</totalDaysByAuthor>
                   </ExternalTDK>
                   <Request>
-                    <id>0.5449317585183682</id>
+                    <id>0.5043355406103581</id>
                     <name>Request</name>
                     <path>
                       <item>src</item>
@@ -85301,7 +85301,7 @@
                     <pathString>src/ts/pages/Request</pathString>
                     <content>
                       <components>
-                        <id>0.11070905478329518</id>
+                        <id>0.7965561407484282</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -86277,7 +86277,7 @@
                         <totalDaysByAuthor>69</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.1172948525355264</id>
+                        <id>0.19009226298476</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -87444,7 +87444,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.8046526474021802</id>
+                        <id>0.9727726725430285</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -88187,7 +88187,7 @@
                     <totalDaysByAuthor>165</totalDaysByAuthor>
                   </Request>
                   <Treatments2>
-                    <id>0.9508770511726825</id>
+                    <id>0.05047426114921616</id>
                     <name>Treatments2</name>
                     <path>
                       <item>src</item>
@@ -88197,7 +88197,7 @@
                     <pathString>src/ts/pages/Treatments2</pathString>
                     <content>
                       <helpers>
-                        <id>0.25180152377807796</id>
+                        <id>0.7939417845573907</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -88362,7 +88362,7 @@
                     <totalDaysByAuthor>1</totalDaysByAuthor>
                   </Treatments2>
                   <AdditionalServices>
-                    <id>0.2217401949690363</id>
+                    <id>0.9407173141841806</id>
                     <name>AdditionalServices</name>
                     <path>
                       <item>src</item>
@@ -88372,7 +88372,7 @@
                     <pathString>src/ts/pages/AdditionalServices</pathString>
                     <content>
                       <components>
-                        <id>0.24699456220385096</id>
+                        <id>0.14134566029749662</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -89095,7 +89095,7 @@
                         <totalDaysByAuthor>70</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.6934470815406295</id>
+                        <id>0.17490524196012536</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -93300,7 +93300,7 @@
                         <totalDaysByAuthor>210</totalDaysByAuthor>
                       </helpers>
                       <hooks>
-                        <id>0.9657656520186881</id>
+                        <id>0.8416670410057663</id>
                         <name>hooks</name>
                         <path>
                           <item>src</item>
@@ -93751,7 +93751,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <interfaces>
-                        <id>0.8927645207402362</id>
+                        <id>0.33474000757994393</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -93965,7 +93965,7 @@
                         <totalDaysByAuthor>9</totalDaysByAuthor>
                       </interfaces>
                       <store>
-                        <id>0.7977223945997427</id>
+                        <id>0.7371949892659827</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -94819,7 +94819,7 @@
                     <totalDaysByAuthor>238</totalDaysByAuthor>
                   </AdditionalServices>
                   <DemoCatalogue>
-                    <id>0.7484898186569748</id>
+                    <id>0.603368995669918</id>
                     <name>DemoCatalogue</name>
                     <path>
                       <item>src</item>
@@ -94829,7 +94829,7 @@
                     <pathString>src/ts/pages/DemoCatalogue</pathString>
                     <content>
                       <components>
-                        <id>0.009167620487295247</id>
+                        <id>0.16413446244571372</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -94931,7 +94931,7 @@
                             </changedLinesByAuthor>
                           </Categories.tsx>
                           <categories>
-                            <id>0.00001331637667090213</id>
+                            <id>0.31471117592925124</id>
                             <name>categories</name>
                             <path>
                               <item>src</item>
@@ -95220,7 +95220,7 @@
                             <totalDaysByAuthor>10</totalDaysByAuthor>
                           </categories>
                           <favorites>
-                            <id>0.031176036741456414</id>
+                            <id>0.6096019032731759</id>
                             <name>favorites</name>
                             <path>
                               <item>src</item>
@@ -95559,7 +95559,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <store>
-                        <id>0.03776682344431426</id>
+                        <id>0.6356254687087333</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -95753,7 +95753,7 @@
                         <totalDaysByAuthor>11</totalDaysByAuthor>
                       </store>
                       <styles>
-                        <id>0.26992413368760504</id>
+                        <id>0.8724229931085495</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -96134,7 +96134,7 @@
                     <totalDaysByAuthor>22</totalDaysByAuthor>
                   </DemoCatalogue>
                   <Vendors>
-                    <id>0.5744991433204665</id>
+                    <id>0.3805883185311557</id>
                     <name>Vendors</name>
                     <path>
                       <item>src</item>
@@ -96237,7 +96237,7 @@
                         </changedLinesByAuthor>
                       </treatments.module.scss>
                       <components>
-                        <id>0.8810166302392994</id>
+                        <id>0.42157936686014874</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -96396,7 +96396,7 @@
                             </changedLinesByAuthor>
                           </Template.tsx>
                           <company>
-                            <id>0.5194036277447001</id>
+                            <id>0.5680003628525856</id>
                             <name>company</name>
                             <path>
                               <item>src</item>
@@ -97030,7 +97030,7 @@
                             <totalDaysByAuthor>39</totalDaysByAuthor>
                           </company>
                           <employees>
-                            <id>0.5792515208960218</id>
+                            <id>0.1251393382217717</id>
                             <name>employees</name>
                             <path>
                               <item>src</item>
@@ -97343,7 +97343,7 @@
                                 </changedLinesByAuthor>
                               </Buttons.tsx>
                               <employees-description>
-                                <id>0.8323066350443478</id>
+                                <id>0.4862838800166802</id>
                                 <name>employees-description</name>
                                 <path>
                                   <item>src</item>
@@ -97633,7 +97633,7 @@
                             <totalDaysByAuthor>38</totalDaysByAuthor>
                           </employees>
                           <item>
-                            <id>0.40239451440585783</id>
+                            <id>0.1184990998269867</id>
                             <name>item</name>
                             <path>
                               <item>src</item>
@@ -97884,7 +97884,7 @@
                             <totalDaysByAuthor>21</totalDaysByAuthor>
                           </item>
                           <shared>
-                            <id>0.7442976429083858</id>
+                            <id>0.2775373016736201</id>
                             <name>shared</name>
                             <path>
                               <item>src</item>
@@ -98090,7 +98090,7 @@
                             <totalDaysByAuthor>10</totalDaysByAuthor>
                           </shared>
                           <employees-blocking>
-                            <id>0.9437663409006865</id>
+                            <id>0.016266674003226567</id>
                             <name>employees-blocking</name>
                             <path>
                               <item>src</item>
@@ -98299,7 +98299,7 @@
                             <totalDaysByAuthor>14</totalDaysByAuthor>
                           </employees-blocking>
                           <employees-data>
-                            <id>0.6328595265420043</id>
+                            <id>0.38891786420562124</id>
                             <name>employees-data</name>
                             <path>
                               <item>src</item>
@@ -98701,7 +98701,7 @@
                         <totalDaysByAuthor>77</totalDaysByAuthor>
                       </components>
                       <store>
-                        <id>0.45112666522653</id>
+                        <id>0.4709367307382173</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -98993,7 +98993,7 @@
                         <totalDaysByAuthor>16</totalDaysByAuthor>
                       </store>
                       <pages>
-                        <id>0.08863586537679446</id>
+                        <id>0.7999222383043435</id>
                         <name>pages</name>
                         <path>
                           <item>src</item>
@@ -99403,7 +99403,7 @@
                         <totalDaysByAuthor>25</totalDaysByAuthor>
                       </pages>
                       <helpers>
-                        <id>0.8855948558994411</id>
+                        <id>0.18721446218891014</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -99799,7 +99799,7 @@
                         <totalDaysByAuthor>31</totalDaysByAuthor>
                       </helpers>
                       <interfaces>
-                        <id>0.23256145787478655</id>
+                        <id>0.0620105555127215</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -99986,7 +99986,7 @@
                         <totalDaysByAuthor>7</totalDaysByAuthor>
                       </interfaces>
                       <style>
-                        <id>0.7954051536754001</id>
+                        <id>0.9715062545259079</id>
                         <name>style</name>
                         <path>
                           <item>src</item>
@@ -100522,7 +100522,7 @@
                     <totalDaysByAuthor>99</totalDaysByAuthor>
                   </Vendors>
                   <AuthSchema>
-                    <id>0.3535986353145526</id>
+                    <id>0.6144251230696722</id>
                     <name>AuthSchema</name>
                     <path>
                       <item>src</item>
@@ -100675,7 +100675,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <store>
-                        <id>0.22766834407898484</id>
+                        <id>0.9300273856127546</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -100910,7 +100910,7 @@
                         <totalDaysByAuthor>5</totalDaysByAuthor>
                       </store>
                       <components>
-                        <id>0.2701996967053819</id>
+                        <id>0.7536332520458363</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -101395,7 +101395,7 @@
                         <totalDaysByAuthor>18</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.025866143618114235</id>
+                        <id>0.5538955754790229</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -101640,7 +101640,7 @@
                             </changedLinesByAuthor>
                           </convertZAIFromBackend.ts>
                           <converter>
-                            <id>0.9578313036555606</id>
+                            <id>0.23109234496299802</id>
                             <name>converter</name>
                             <path>
                               <item>src</item>
@@ -101894,7 +101894,7 @@
                                 </changedLinesByAuthor>
                               </KIIDependency.ts>
                               <KII>
-                                <id>0.15488440487753463</id>
+                                <id>0.8477981996727607</id>
                                 <name>KII</name>
                                 <path>
                                   <item>src</item>
@@ -101981,7 +101981,7 @@
                                     </changedLinesByAuthor>
                                   </index.ts>
                                   <save>
-                                    <id>0.6165861888324762</id>
+                                    <id>0.7857190758306027</id>
                                     <name>save</name>
                                     <path>
                                       <item>src</item>
@@ -102269,7 +102269,7 @@
                                     <totalDaysByAuthor>14</totalDaysByAuthor>
                                   </save>
                                   <create>
-                                    <id>0.11099758332532983</id>
+                                    <id>0.24946086902895626</id>
                                     <name>create</name>
                                     <path>
                                       <item>src</item>
@@ -102816,7 +102816,7 @@
                                         </changedLinesByAuthor>
                                       </index.tsx>
                                       <hacks>
-                                        <id>0.05680388768111966</id>
+                                        <id>0.24360076912020934</id>
                                         <name>hacks</name>
                                         <path>
                                           <item>src</item>
@@ -103021,7 +103021,7 @@
                                         </changedLinesByAuthor>
                                       </getLoaderForList.tsx>
                                       <dependency>
-                                        <id>0.9340853098846558</id>
+                                        <id>0.5132723385203098</id>
                                         <name>dependency</name>
                                         <path>
                                           <item>src</item>
@@ -103412,7 +103412,7 @@
                                 <totalDaysByAuthor>42</totalDaysByAuthor>
                               </KII>
                               <ZAI>
-                                <id>0.972031960979675</id>
+                                <id>0.5894167451712046</id>
                                 <name>ZAI</name>
                                 <path>
                                   <item>src</item>
@@ -103425,7 +103425,7 @@
                                 <pathString>src/ts/pages/AuthSchema/helpers/converter/ZAI</pathString>
                                 <content>
                                   <ACCESS>
-                                    <id>0.47413051515129934</id>
+                                    <id>0.27463305757516454</id>
                                     <name>ACCESS</name>
                                     <path>
                                       <item>src</item>
@@ -103552,7 +103552,7 @@
                                     <totalDaysByAuthor>2</totalDaysByAuthor>
                                   </ACCESS>
                                   <CREATE>
-                                    <id>0.8558006708663604</id>
+                                    <id>0.9636821924247424</id>
                                     <name>CREATE</name>
                                     <path>
                                       <item>src</item>
@@ -104175,7 +104175,7 @@
                             <totalDaysByAuthor>50</totalDaysByAuthor>
                           </converter>
                           <updateState>
-                            <id>0.028399953245567655</id>
+                            <id>0.4371400053016766</id>
                             <name>updateState</name>
                             <path>
                               <item>src</item>
@@ -104187,7 +104187,7 @@
                             <pathString>src/ts/pages/AuthSchema/helpers/updateState</pathString>
                             <content>
                               <KII>
-                                <id>0.16501589344310097</id>
+                                <id>0.3245662150290245</id>
                                 <name>KII</name>
                                 <path>
                                   <item>src</item>
@@ -104511,7 +104511,7 @@
                                 <totalDaysByAuthor>12</totalDaysByAuthor>
                               </KII>
                               <ZAI>
-                                <id>0.7324560837814353</id>
+                                <id>0.3525924067045224</id>
                                 <name>ZAI</name>
                                 <path>
                                   <item>src</item>
@@ -104964,7 +104964,7 @@
                             <totalDaysByAuthor>17</totalDaysByAuthor>
                           </updateState>
                           <loader>
-                            <id>0.20415913043906309</id>
+                            <id>0.6726903029843849</id>
                             <name>loader</name>
                             <path>
                               <item>src</item>
@@ -104976,7 +104976,7 @@
                             <pathString>src/ts/pages/AuthSchema/helpers/loader</pathString>
                             <content>
                               <KII>
-                                <id>0.04290725422197195</id>
+                                <id>0.30079327473006856</id>
                                 <name>KII</name>
                                 <path>
                                   <item>src</item>
@@ -105515,7 +105515,7 @@
                                 </changedLinesByAuthor>
                               </byCopyId.ts>
                               <ZAI>
-                                <id>0.74109591534484</id>
+                                <id>0.1432425474457163</id>
                                 <name>ZAI</name>
                                 <path>
                                   <item>src</item>
@@ -105528,7 +105528,7 @@
                                 <pathString>src/ts/pages/AuthSchema/helpers/loader/ZAI</pathString>
                                 <content>
                                   <ACCESS>
-                                    <id>0.48471487813324465</id>
+                                    <id>0.966752308139051</id>
                                     <name>ACCESS</name>
                                     <path>
                                       <item>src</item>
@@ -105756,7 +105756,7 @@
                                     <totalDaysByAuthor>5</totalDaysByAuthor>
                                   </ACCESS>
                                   <CREATE>
-                                    <id>0.7013408477164527</id>
+                                    <id>0.7629207449939527</id>
                                     <name>CREATE</name>
                                     <path>
                                       <item>src</item>
@@ -106131,7 +106131,7 @@
                                     </changedLinesByAuthor>
                                   </byCatalogueId.ts>
                                   <CHANGE>
-                                    <id>0.6910190124948288</id>
+                                    <id>0.029013640053438317</id>
                                     <name>CHANGE</name>
                                     <path>
                                       <item>src</item>
@@ -106402,7 +106402,7 @@
                                     <totalDaysByAuthor>3</totalDaysByAuthor>
                                   </CHANGE>
                                   <DELETE>
-                                    <id>0.1929982682815583</id>
+                                    <id>0.565149123130627</id>
                                     <name>DELETE</name>
                                     <path>
                                       <item>src</item>
@@ -106883,7 +106883,7 @@
                             </changedLinesByAuthor>
                           </addUpdateStateAndFieldsEvents.ts>
                           <getInitState>
-                            <id>0.67974939517688</id>
+                            <id>0.05058009413241282</id>
                             <name>getInitState</name>
                             <path>
                               <item>src</item>
@@ -106895,7 +106895,7 @@
                             <pathString>src/ts/pages/AuthSchema/helpers/getInitState</pathString>
                             <content>
                               <KII>
-                                <id>0.058532863327634965</id>
+                                <id>0.23005647112402994</id>
                                 <name>KII</name>
                                 <path>
                                   <item>src</item>
@@ -107355,7 +107355,7 @@
                             </changedLinesByAuthor>
                           </loadMetaFieldsState.ts>
                           <onClick>
-                            <id>0.7981416876355776</id>
+                            <id>0.38343193237201045</id>
                             <name>onClick</name>
                             <path>
                               <item>src</item>
@@ -107367,7 +107367,7 @@
                             <pathString>src/ts/pages/AuthSchema/helpers/onClick</pathString>
                             <content>
                               <KII>
-                                <id>0.11882134453385373</id>
+                                <id>0.12580218454894276</id>
                                 <name>KII</name>
                                 <path>
                                   <item>src</item>
@@ -108201,7 +108201,7 @@
                             <totalDaysByAuthor>16</totalDaysByAuthor>
                           </onClick>
                           <getDisableSubmitReason>
-                            <id>0.6612910636313694</id>
+                            <id>0.9853785841200586</id>
                             <name>getDisableSubmitReason</name>
                             <path>
                               <item>src</item>
@@ -108213,7 +108213,7 @@
                             <pathString>src/ts/pages/AuthSchema/helpers/getDisableSubmitReason</pathString>
                             <content>
                               <ZAI>
-                                <id>0.7480921555312876</id>
+                                <id>0.8882226986066005</id>
                                 <name>ZAI</name>
                                 <path>
                                   <item>src</item>
@@ -108594,7 +108594,7 @@
                         <totalDaysByAuthor>67</totalDaysByAuthor>
                       </helpers>
                       <styles>
-                        <id>0.7242403662897097</id>
+                        <id>0.3674550899157233</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -108784,7 +108784,7 @@
                         <totalDaysByAuthor>4</totalDaysByAuthor>
                       </styles>
                       <interfaces>
-                        <id>0.0265029468293716</id>
+                        <id>0.000899345684698738</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -108988,7 +108988,7 @@
                         <totalDaysByAuthor>3</totalDaysByAuthor>
                       </interfaces>
                       <pages>
-                        <id>0.6522136347814782</id>
+                        <id>0.8162665824446134</id>
                         <name>pages</name>
                         <path>
                           <item>src</item>
@@ -109450,7 +109450,7 @@
                     <totalDaysByAuthor>79</totalDaysByAuthor>
                   </AuthSchema>
                   <Print>
-                    <id>0.7805728663380593</id>
+                    <id>0.583300396227371</id>
                     <name>Print</name>
                     <path>
                       <item>src</item>
@@ -109460,7 +109460,7 @@
                     <pathString>src/ts/pages/Print</pathString>
                     <content>
                       <components>
-                        <id>0.26272344421254545</id>
+                        <id>0.41397408717982365</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -109471,7 +109471,7 @@
                         <pathString>src/ts/pages/Print/components</pathString>
                         <content>
                           <entry name="900">
-                            <id>0.8414713535323739</id>
+                            <id>0.3661847864699376</id>
                             <name>900</name>
                             <path>
                               <item>src</item>
@@ -109638,7 +109638,7 @@
                         <totalDaysByAuthor>1</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.784274979786947</id>
+                        <id>0.9148794247307209</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -109855,7 +109855,7 @@
                     <totalDaysByAuthor>5</totalDaysByAuthor>
                   </Print>
                   <AdditionalServices2>
-                    <id>0.21483210362490213</id>
+                    <id>0.10906989954704949</id>
                     <name>AdditionalServices2</name>
                     <path>
                       <item>src</item>
@@ -109865,7 +109865,7 @@
                     <pathString>src/ts/pages/AdditionalServices2</pathString>
                     <content>
                       <components>
-                        <id>0.8539761769733214</id>
+                        <id>0.5136714782550761</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -110139,7 +110139,7 @@
                         <totalDaysByAuthor>4</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.6157061647700199</id>
+                        <id>0.8811557916972845</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -111003,7 +111003,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <interfaces>
-                        <id>0.7094186924648809</id>
+                        <id>0.17460450749274248</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -111215,7 +111215,7 @@
                     <totalDaysByAuthor>14</totalDaysByAuthor>
                   </AdditionalServices2>
                   <Request2>
-                    <id>0.14810575873291687</id>
+                    <id>0.06502401952291914</id>
                     <name>Request2</name>
                     <path>
                       <item>src</item>
@@ -111225,7 +111225,7 @@
                     <pathString>src/ts/pages/Request2</pathString>
                     <content>
                       <components>
-                        <id>0.954292227952791</id>
+                        <id>0.40916022738214086</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -111359,7 +111359,7 @@
                         <totalDaysByAuthor>3</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.3551306273213217</id>
+                        <id>0.5831973423404421</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -111628,7 +111628,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.8787466937978103</id>
+                        <id>0.6990492634678493</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -112046,7 +112046,7 @@
                     <totalDaysByAuthor>9</totalDaysByAuthor>
                   </Request2>
                   <Dictionaries>
-                    <id>0.23609959403557612</id>
+                    <id>0.8603160713186528</id>
                     <name>Dictionaries</name>
                     <path>
                       <item>src</item>
@@ -112056,7 +112056,7 @@
                     <pathString>src/ts/pages/Dictionaries</pathString>
                     <content>
                       <components>
-                        <id>0.2659654307682968</id>
+                        <id>0.4871544999870968</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -112191,7 +112191,7 @@
                             </changedLinesByAuthor>
                           </Template.tsx>
                           <dictionary>
-                            <id>0.5938646047409051</id>
+                            <id>0.04010052293772193</id>
                             <name>dictionary</name>
                             <path>
                               <item>src</item>
@@ -112281,7 +112281,7 @@
                                 </changedLinesByAuthor>
                               </Form.tsx>
                               <Rows>
-                                <id>0.31482106128981346</id>
+                                <id>0.5490314609314738</id>
                                 <name>Rows</name>
                                 <path>
                                   <item>src</item>
@@ -112747,7 +112747,7 @@
                         <totalDaysByAuthor>6</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.7525841496234584</id>
+                        <id>0.7748264552809353</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -113060,7 +113060,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <pages>
-                        <id>0.12320639324916716</id>
+                        <id>0.2386646268342908</id>
                         <name>pages</name>
                         <path>
                           <item>src</item>
@@ -113248,7 +113248,7 @@
                         <totalDaysByAuthor>3</totalDaysByAuthor>
                       </pages>
                       <store>
-                        <id>0.5293251750918633</id>
+                        <id>0.049303199047860846</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -116205,7 +116205,7 @@
                 <totalDaysByAuthor>1561</totalDaysByAuthor>
               </pages>
               <helpers>
-                <id>0.05773794058274784</id>
+                <id>0.07549680008113324</id>
                 <name>helpers</name>
                 <path>
                   <item>src</item>
@@ -116214,7 +116214,7 @@
                 <pathString>src/ts/helpers</pathString>
                 <content>
                   <validation>
-                    <id>0.2518446063717237</id>
+                    <id>0.6591357581304658</id>
                     <name>validation</name>
                     <path>
                       <item>src</item>
@@ -117533,7 +117533,7 @@
                     </changedLinesByAuthor>
                   </converter.ts>
                   <http>
-                    <id>0.4249449018711635</id>
+                    <id>0.3257464756000632</id>
                     <name>http</name>
                     <path>
                       <item>src</item>
@@ -117918,7 +117918,7 @@
                     </changedLinesByAuthor>
                   </parser.ts>
                   <prompt>
-                    <id>0.018504769331948445</id>
+                    <id>0.7064604879818872</id>
                     <name>prompt</name>
                     <path>
                       <item>src</item>
@@ -118457,7 +118457,7 @@
                 <totalDaysByAuthor>151</totalDaysByAuthor>
               </helpers>
               <components>
-                <id>0.7234422387465316</id>
+                <id>0.9308147188117506</id>
                 <name>components</name>
                 <path>
                   <item>src</item>
@@ -118466,7 +118466,7 @@
                 <pathString>src/ts/components</pathString>
                 <content>
                   <select>
-                    <id>0.853575890297894</id>
+                    <id>0.849333545707074</id>
                     <name>select</name>
                     <path>
                       <item>src</item>
@@ -118929,7 +118929,7 @@
                     <totalDaysByAuthor>58</totalDaysByAuthor>
                   </select>
                   <title>
-                    <id>0.368129761819733</id>
+                    <id>0.08347551008606025</id>
                     <name>title</name>
                     <path>
                       <item>src</item>
@@ -119189,7 +119189,7 @@
                     <totalDaysByAuthor>19</totalDaysByAuthor>
                   </title>
                   <more>
-                    <id>0.6701108160419582</id>
+                    <id>0.13456038397102066</id>
                     <name>more</name>
                     <path>
                       <item>src</item>
@@ -119428,7 +119428,7 @@
                     <totalDaysByAuthor>17</totalDaysByAuthor>
                   </more>
                   <form>
-                    <id>0.4801752459403361</id>
+                    <id>0.7898837809082284</id>
                     <name>form</name>
                     <path>
                       <item>src</item>
@@ -119755,7 +119755,7 @@
                     <totalDaysByAuthor>20</totalDaysByAuthor>
                   </form>
                   <DataLoader>
-                    <id>0.8867622833047362</id>
+                    <id>0.4594118593957992</id>
                     <name>DataLoader</name>
                     <path>
                       <item>src</item>
@@ -120229,7 +120229,7 @@
                         </changedLinesByAuthor>
                       </store.ts>
                       <paginators>
-                        <id>0.8818583073084452</id>
+                        <id>0.7589126988829212</id>
                         <name>paginators</name>
                         <path>
                           <item>src</item>
@@ -120867,7 +120867,7 @@
                         <totalDaysByAuthor>41</totalDaysByAuthor>
                       </paginators>
                       <store>
-                        <id>0.26591906092493933</id>
+                        <id>0.825766740446498</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -121150,7 +121150,7 @@
                         <totalDaysByAuthor>25</totalDaysByAuthor>
                       </store>
                       <helpers>
-                        <id>0.0983847024355291</id>
+                        <id>0.4338423672463293</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -121869,7 +121869,7 @@
                     </changedLinesByAuthor>
                   </index.scss>
                   <JsonSchema>
-                    <id>0.4697111977567767</id>
+                    <id>0.9205342131479561</id>
                     <name>JsonSchema</name>
                     <path>
                       <item>src</item>
@@ -121879,7 +121879,7 @@
                     <pathString>src/ts/components/JsonSchema</pathString>
                     <content>
                       <helpers>
-                        <id>0.8941963662827721</id>
+                        <id>0.8048433104975146</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -123085,7 +123085,7 @@
                         <totalDaysByAuthor>107</totalDaysByAuthor>
                       </helpers>
                       <widgets>
-                        <id>0.5067050593858209</id>
+                        <id>0.36900824114371256</id>
                         <name>widgets</name>
                         <path>
                           <item>src</item>
@@ -123442,7 +123442,7 @@
                         <totalDaysByAuthor>4</totalDaysByAuthor>
                       </widgets>
                       <components>
-                        <id>0.8454225944311584</id>
+                        <id>0.4662703159853052</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -123593,7 +123593,7 @@
                             </changedLinesByAuthor>
                           </Wrapper.tsx>
                           <widgets>
-                            <id>0.96265169217539</id>
+                            <id>0.13089740679474193</id>
                             <name>widgets</name>
                             <path>
                               <item>src</item>
@@ -126379,7 +126379,7 @@
                             <totalDaysByAuthor>227</totalDaysByAuthor>
                           </widgets>
                           <modal>
-                            <id>0.9673542486633333</id>
+                            <id>0.15673926446312347</id>
                             <name>modal</name>
                             <path>
                               <item>src</item>
@@ -127567,7 +127567,7 @@
                         <totalDaysByAuthor>256</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.010738878202139812</id>
+                        <id>0.814499665512544</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -128878,7 +128878,7 @@
                         <totalDaysByAuthor>110</totalDaysByAuthor>
                       </styles>
                       <interfaces>
-                        <id>0.2462807931264961</id>
+                        <id>0.4834196008040018</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -129222,7 +129222,7 @@
                         <totalDaysByAuthor>24</totalDaysByAuthor>
                       </interfaces>
                       <store>
-                        <id>0.7379490451669961</id>
+                        <id>0.014210668678567462</id>
                         <name>store</name>
                         <path>
                           <item>src</item>
@@ -130124,7 +130124,7 @@
                     <totalDaysByAuthor>358</totalDaysByAuthor>
                   </JsonSchema>
                   <Banners>
-                    <id>0.8782348105472846</id>
+                    <id>0.04967029604473716</id>
                     <name>Banners</name>
                     <path>
                       <item>src</item>
@@ -130337,7 +130337,7 @@
                     <totalDaysByAuthor>11</totalDaysByAuthor>
                   </Banners>
                   <Table>
-                    <id>0.03839655136149722</id>
+                    <id>0.888718989471503</id>
                     <name>Table</name>
                     <path>
                       <item>src</item>
@@ -130347,7 +130347,7 @@
                     <pathString>src/ts/components/Table</pathString>
                     <content>
                       <components>
-                        <id>0.24361859220614557</id>
+                        <id>0.8357620144884943</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -130883,7 +130883,7 @@
                             </changedLinesByAuthor>
                           </TableHead.tsx>
                           <templates>
-                            <id>0.4817001904206015</id>
+                            <id>0.09826174871240667</id>
                             <name>templates</name>
                             <path>
                               <item>src</item>
@@ -131976,7 +131976,7 @@
                             </changedLinesByAuthor>
                           </ExpandedRow.tsx>
                           <cells>
-                            <id>0.05598806673529655</id>
+                            <id>0.4845705879790889</id>
                             <name>cells</name>
                             <path>
                               <item>src</item>
@@ -132841,7 +132841,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <helpers>
-                        <id>0.6592685070798767</id>
+                        <id>0.27639215183880317</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -133167,7 +133167,7 @@
                         <totalDaysByAuthor>21</totalDaysByAuthor>
                       </helpers>
                       <styles>
-                        <id>0.7065942985050886</id>
+                        <id>0.4299306024427775</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -133757,7 +133757,7 @@
                         <totalDaysByAuthor>53</totalDaysByAuthor>
                       </styles>
                       <interfaces>
-                        <id>0.592321745473205</id>
+                        <id>0.44715612853356446</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -134248,7 +134248,7 @@
                     <totalDaysByAuthor>126</totalDaysByAuthor>
                   </Table>
                   <Select>
-                    <id>0.8249573225069691</id>
+                    <id>0.6497064246232995</id>
                     <name>Select</name>
                     <path>
                       <item>src</item>
@@ -134258,7 +134258,7 @@
                     <pathString>src/ts/components/Select</pathString>
                     <content>
                       <components>
-                        <id>0.6074723246925475</id>
+                        <id>0.7197344336679808</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -134423,7 +134423,7 @@
                             </changedLinesByAuthor>
                           </Item.tsx>
                           <list>
-                            <id>0.28671847886488755</id>
+                            <id>0.38059863922770953</id>
                             <name>list</name>
                             <path>
                               <item>src</item>
@@ -135088,7 +135088,7 @@
                             <totalDaysByAuthor>46</totalDaysByAuthor>
                           </list>
                           <value>
-                            <id>0.9679332482509653</id>
+                            <id>0.4782751831002263</id>
                             <name>value</name>
                             <path>
                               <item>src</item>
@@ -135749,7 +135749,7 @@
                             <totalDaysByAuthor>22</totalDaysByAuthor>
                           </value>
                           <value-list>
-                            <id>0.15291438951339087</id>
+                            <id>0.11861261208160057</id>
                             <name>value-list</name>
                             <path>
                               <item>src</item>
@@ -136116,7 +136116,7 @@
                             <totalDaysByAuthor>23</totalDaysByAuthor>
                           </value-list>
                           <labels>
-                            <id>0.18292094704400985</id>
+                            <id>0.10300429014176793</id>
                             <name>labels</name>
                             <path>
                               <item>src</item>
@@ -136767,7 +136767,7 @@
                         <totalDaysByAuthor>92</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.15755268646338427</id>
+                        <id>0.11690305079078012</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -137577,7 +137577,7 @@
                         <totalDaysByAuthor>59</totalDaysByAuthor>
                       </styles>
                       <helpers>
-                        <id>0.6341285840499582</id>
+                        <id>0.4662040976254276</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -138120,7 +138120,7 @@
                     <totalDaysByAuthor>126</totalDaysByAuthor>
                   </Select>
                   <Tag>
-                    <id>0.6381212596077435</id>
+                    <id>0.03120319078597189</id>
                     <name>Tag</name>
                     <path>
                       <item>src</item>
@@ -138376,7 +138376,7 @@
                     <totalDaysByAuthor>7</totalDaysByAuthor>
                   </Tag>
                   <Hint>
-                    <id>0.1439898905768049</id>
+                    <id>0.5296950172763605</id>
                     <name>Hint</name>
                     <path>
                       <item>src</item>
@@ -138599,7 +138599,7 @@
                     <totalDaysByAuthor>14</totalDaysByAuthor>
                   </Hint>
                   <Tree>
-                    <id>0.2577817309124837</id>
+                    <id>0.014333801428135118</id>
                     <name>Tree</name>
                     <path>
                       <item>src</item>
@@ -138609,7 +138609,7 @@
                     <pathString>src/ts/components/Tree</pathString>
                     <content>
                       <components>
-                        <id>0.6951791547442727</id>
+                        <id>0.32073993090841835</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -139129,7 +139129,7 @@
                     <totalDaysByAuthor>27</totalDaysByAuthor>
                   </Tree>
                   <AccessControl>
-                    <id>0.05095451793168215</id>
+                    <id>0.8314390043337511</id>
                     <name>AccessControl</name>
                     <path>
                       <item>src</item>
@@ -139484,7 +139484,7 @@
                     <totalDaysByAuthor>36</totalDaysByAuthor>
                   </AccessControl>
                   <Toast>
-                    <id>0.6277350588431534</id>
+                    <id>0.21603778142383478</id>
                     <name>Toast</name>
                     <path>
                       <item>src</item>
@@ -139646,7 +139646,7 @@
                     <totalDaysByAuthor>6</totalDaysByAuthor>
                   </Toast>
                   <GroupByAlphabet>
-                    <id>0.6644241126569803</id>
+                    <id>0.6043342805953074</id>
                     <name>GroupByAlphabet</name>
                     <path>
                       <item>src</item>
@@ -139656,7 +139656,7 @@
                     <pathString>src/ts/components/GroupByAlphabet</pathString>
                     <content>
                       <helpers>
-                        <id>0.31040220337801117</id>
+                        <id>0.9758864363314137</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -139904,7 +139904,7 @@
                     <totalDaysByAuthor>8</totalDaysByAuthor>
                   </GroupByAlphabet>
                   <Capped>
-                    <id>0.3602605533385621</id>
+                    <id>0.5754757300876359</id>
                     <name>Capped</name>
                     <path>
                       <item>src</item>
@@ -140033,7 +140033,7 @@
                     <totalDaysByAuthor>4</totalDaysByAuthor>
                   </Capped>
                   <JsonSchemaForm>
-                    <id>0.12260309763754029</id>
+                    <id>0.310072718602612</id>
                     <name>JsonSchemaForm</name>
                     <path>
                       <item>src</item>
@@ -140043,7 +140043,7 @@
                     <pathString>src/ts/components/JsonSchemaForm</pathString>
                     <content>
                       <helpers>
-                        <id>0.13948071346180102</id>
+                        <id>0.6768740331622004</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -140780,7 +140780,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <interfaces>
-                        <id>0.7608375105912715</id>
+                        <id>0.1690374577363415</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -141275,7 +141275,7 @@
                         <totalDaysByAuthor>27</totalDaysByAuthor>
                       </interfaces>
                       <components>
-                        <id>0.17339729481119215</id>
+                        <id>0.37529273496009674</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -141286,7 +141286,7 @@
                         <pathString>src/ts/components/JsonSchemaForm/components</pathString>
                         <content>
                           <widgets>
-                            <id>0.9563478188996333</id>
+                            <id>0.5362043537705047</id>
                             <name>widgets</name>
                             <path>
                               <item>src</item>
@@ -141908,7 +141908,7 @@
                         <totalDaysByAuthor>24</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.7697652389587117</id>
+                        <id>0.34756229929954086</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -142213,7 +142213,7 @@
                     <totalDaysByAuthor>54</totalDaysByAuthor>
                   </JsonSchemaForm>
                   <ModalWindow>
-                    <id>0.7744609508982052</id>
+                    <id>0.9942657515697884</id>
                     <name>ModalWindow</name>
                     <path>
                       <item>src</item>
@@ -142223,7 +142223,7 @@
                     <pathString>src/ts/components/ModalWindow</pathString>
                     <content>
                       <components>
-                        <id>0.8016724220938245</id>
+                        <id>0.9661001005488518</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -142638,7 +142638,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.13301896828426085</id>
+                        <id>0.5578530642178258</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -142953,7 +142953,7 @@
                     <totalDaysByAuthor>19</totalDaysByAuthor>
                   </ModalWindow>
                   <Card>
-                    <id>0.4949251425446477</id>
+                    <id>0.5758744907313064</id>
                     <name>Card</name>
                     <path>
                       <item>src</item>
@@ -142963,7 +142963,7 @@
                     <pathString>src/ts/components/Card</pathString>
                     <content>
                       <components>
-                        <id>0.8387978162764753</id>
+                        <id>0.0851501065184529</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -143384,7 +143384,7 @@
                         <totalDaysByAuthor>14</totalDaysByAuthor>
                       </components>
                       <interfaces>
-                        <id>0.09903867935942978</id>
+                        <id>0.8452518948189713</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -143533,7 +143533,7 @@
                         <totalDaysByAuthor>5</totalDaysByAuthor>
                       </interfaces>
                       <styles>
-                        <id>0.9765225693373174</id>
+                        <id>0.6421418689570467</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -144012,7 +144012,7 @@
                     <totalDaysByAuthor>24</totalDaysByAuthor>
                   </Card>
                   <ModalSideBar>
-                    <id>0.18593261355781499</id>
+                    <id>0.5201468435869612</id>
                     <name>ModalSideBar</name>
                     <path>
                       <item>src</item>
@@ -144022,7 +144022,7 @@
                     <pathString>src/ts/components/ModalSideBar</pathString>
                     <content>
                       <components>
-                        <id>0.876000310363003</id>
+                        <id>0.6972834560038202</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -144278,7 +144278,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.3536829045651264</id>
+                        <id>0.4560471633244706</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -144650,7 +144650,7 @@
                     <totalDaysByAuthor>16</totalDaysByAuthor>
                   </ModalSideBar>
                   <TreeView>
-                    <id>0.3283106314580724</id>
+                    <id>0.25964140542343694</id>
                     <name>TreeView</name>
                     <path>
                       <item>src</item>
@@ -144660,7 +144660,7 @@
                     <pathString>src/ts/components/TreeView</pathString>
                     <content>
                       <helpers>
-                        <id>0.9411996895157577</id>
+                        <id>0.16449583171060678</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -144783,7 +144783,7 @@
                         <totalDaysByAuthor>2</totalDaysByAuthor>
                       </helpers>
                       <components>
-                        <id>0.3036171092095936</id>
+                        <id>0.11446922512245716</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -145046,7 +145046,7 @@
                     <totalDaysByAuthor>6</totalDaysByAuthor>
                   </TreeView>
                   <DropModal>
-                    <id>0.7971534134151641</id>
+                    <id>0.055269529634195846</id>
                     <name>DropModal</name>
                     <path>
                       <item>src</item>
@@ -145257,7 +145257,7 @@
                     <totalDaysByAuthor>3</totalDaysByAuthor>
                   </DropModal>
                   <ConfirmOrAlert>
-                    <id>0.8787629825159187</id>
+                    <id>0.44426957030451875</id>
                     <name>ConfirmOrAlert</name>
                     <path>
                       <item>src</item>
@@ -145378,7 +145378,7 @@
                     <totalDaysByAuthor>2</totalDaysByAuthor>
                   </ConfirmOrAlert>
                   <ProgressBar>
-                    <id>0.6047685227290442</id>
+                    <id>0.1334708333405713</id>
                     <name>ProgressBar</name>
                     <path>
                       <item>src</item>
@@ -146853,7 +146853,7 @@
                 <totalDaysByAuthor>745</totalDaysByAuthor>
               </components>
               <interfaces>
-                <id>0.8474935247987987</id>
+                <id>0.04867464466673521</id>
                 <name>interfaces</name>
                 <path>
                   <item>src</item>
@@ -147176,7 +147176,7 @@
                     </changedLinesByAuthor>
                   </Role.ts>
                   <request>
-                    <id>0.1258160435613962</id>
+                    <id>0.8263326543013206</id>
                     <name>request</name>
                     <path>
                       <item>src</item>
@@ -148852,7 +148852,7 @@
                 <totalDaysByAuthor>137</totalDaysByAuthor>
               </interfaces>
               <snippets>
-                <id>0.3665667206267105</id>
+                <id>0.851678004074381</id>
                 <name>snippets</name>
                 <path>
                   <item>src</item>
@@ -148861,7 +148861,7 @@
                 <pathString>src/ts/snippets</pathString>
                 <content>
                   <Header>
-                    <id>0.7035853652049462</id>
+                    <id>0.38335079212349443</id>
                     <name>Header</name>
                     <path>
                       <item>src</item>
@@ -148871,7 +148871,7 @@
                     <pathString>src/ts/snippets/Header</pathString>
                     <content>
                       <components>
-                        <id>0.44311673600366897</id>
+                        <id>0.805000956257574</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -149310,7 +149310,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.15037761771502267</id>
+                        <id>0.08661743724056747</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -149871,7 +149871,7 @@
                     </changedLinesByAuthor>
                   </index.scss>
                   <Buttons>
-                    <id>0.7939462197520601</id>
+                    <id>0.574024950523644</id>
                     <name>Buttons</name>
                     <path>
                       <item>src</item>
@@ -150244,7 +150244,7 @@
                     <totalDaysByAuthor>12</totalDaysByAuthor>
                   </Buttons>
                   <HeaderLight>
-                    <id>0.021950332655147564</id>
+                    <id>0.752058024468096</id>
                     <name>HeaderLight</name>
                     <path>
                       <item>src</item>
@@ -150484,7 +150484,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <comopnents>
-                        <id>0.446420961774298</id>
+                        <id>0.12448088516536138</id>
                         <name>comopnents</name>
                         <path>
                           <item>src</item>
@@ -150755,7 +150755,7 @@
                         <totalDaysByAuthor>8</totalDaysByAuthor>
                       </comopnents>
                       <styles>
-                        <id>0.7189853494161318</id>
+                        <id>0.5442832655566471</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -151052,7 +151052,7 @@
                     <totalDaysByAuthor>27</totalDaysByAuthor>
                   </HeaderLight>
                   <RequestStatus>
-                    <id>0.7193255428058751</id>
+                    <id>0.2805334806731682</id>
                     <name>RequestStatus</name>
                     <path>
                       <item>src</item>
@@ -151062,7 +151062,7 @@
                     <pathString>src/ts/snippets/RequestStatus</pathString>
                     <content>
                       <helpers>
-                        <id>0.16469169514561632</id>
+                        <id>0.7592594409187509</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -151217,7 +151217,7 @@
                             </changedLinesByAuthor>
                           </getEmailText.ts>
                           <constants>
-                            <id>0.6491273258667452</id>
+                            <id>0.9489733391519904</id>
                             <name>constants</name>
                             <path>
                               <item>src</item>
@@ -152085,7 +152085,7 @@
                         <totalDaysByAuthor>56</totalDaysByAuthor>
                       </helpers>
                       <view>
-                        <id>0.5766268403640342</id>
+                        <id>0.10058678793940912</id>
                         <name>view</name>
                         <path>
                           <item>src</item>
@@ -152237,7 +152237,7 @@
                         <totalDaysByAuthor>4</totalDaysByAuthor>
                       </view>
                       <components>
-                        <id>0.6016474216692707</id>
+                        <id>0.46163487262371716</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -152394,7 +152394,7 @@
                             </changedLinesByAuthor>
                           </Item.tsx>
                           <cards>
-                            <id>0.5746608117168919</id>
+                            <id>0.5117273265326959</id>
                             <name>cards</name>
                             <path>
                               <item>src</item>
@@ -152862,7 +152862,7 @@
                         <totalDaysByAuthor>32</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.2119650427292381</id>
+                        <id>0.7117775326371825</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -153414,7 +153414,7 @@
                     <totalDaysByAuthor>87</totalDaysByAuthor>
                   </RequestStatus>
                   <FilterPanel>
-                    <id>0.8828078917892788</id>
+                    <id>0.5347111337953069</id>
                     <name>FilterPanel</name>
                     <path>
                       <item>src</item>
@@ -153424,7 +153424,7 @@
                     <pathString>src/ts/snippets/FilterPanel</pathString>
                     <content>
                       <components>
-                        <id>0.18904526819441192</id>
+                        <id>0.36142403814499924</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -154460,7 +154460,7 @@
                     <totalDaysByAuthor>44</totalDaysByAuthor>
                   </FilterPanel>
                   <RequestStatus2>
-                    <id>0.32746227026929775</id>
+                    <id>0.007203914775896325</id>
                     <name>RequestStatus2</name>
                     <path>
                       <item>src</item>
@@ -154470,7 +154470,7 @@
                     <pathString>src/ts/snippets/RequestStatus2</pathString>
                     <content>
                       <components>
-                        <id>0.38480662404293065</id>
+                        <id>0.9801352033037171</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -154567,7 +154567,7 @@
                             </changedLinesByAuthor>
                           </Item.tsx>
                           <cards>
-                            <id>0.9399598032443448</id>
+                            <id>0.01217386651907848</id>
                             <name>cards</name>
                             <path>
                               <item>src</item>
@@ -155209,7 +155209,7 @@
                         <totalDaysByAuthor>11</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.36620121263538485</id>
+                        <id>0.1939179897428348</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -155555,7 +155555,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.8629087740440013</id>
+                        <id>0.12627316402022526</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -155870,7 +155870,7 @@
                         <totalDaysByAuthor>12</totalDaysByAuthor>
                       </styles>
                       <interfaces>
-                        <id>0.042348943892031254</id>
+                        <id>0.9271815246683489</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -156099,7 +156099,7 @@
                     <totalDaysByAuthor>16</totalDaysByAuthor>
                   </RequestStatus2>
                   <AccessGroups>
-                    <id>0.7605308353732658</id>
+                    <id>0.7938303126780221</id>
                     <name>AccessGroups</name>
                     <path>
                       <item>src</item>
@@ -156109,7 +156109,7 @@
                     <pathString>src/ts/snippets/AccessGroups</pathString>
                     <content>
                       <components>
-                        <id>0.10624763885993027</id>
+                        <id>0.9024608771286261</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -157013,7 +157013,7 @@
                         <totalDaysByAuthor>56</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.7858371812287814</id>
+                        <id>0.46076933750594473</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -157543,7 +157543,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.24831842517239489</id>
+                        <id>0.5679155604774788</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -158168,7 +158168,7 @@
                     <totalDaysByAuthor>111</totalDaysByAuthor>
                   </AccessGroups>
                   <FullCard>
-                    <id>0.9901116389717393</id>
+                    <id>0.1964624347212549</id>
                     <name>FullCard</name>
                     <path>
                       <item>src</item>
@@ -158178,7 +158178,7 @@
                     <pathString>src/ts/snippets/FullCard</pathString>
                     <content>
                       <components>
-                        <id>0.45913825965610666</id>
+                        <id>0.10300531064861462</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -158843,7 +158843,7 @@
                         <totalDaysByAuthor>47</totalDaysByAuthor>
                       </components>
                       <styles>
-                        <id>0.7308814333797735</id>
+                        <id>0.48706543660592416</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -159111,7 +159111,7 @@
                         <totalDaysByAuthor>21</totalDaysByAuthor>
                       </styles>
                       <view>
-                        <id>0.9731842080836766</id>
+                        <id>0.8452617722581756</id>
                         <name>view</name>
                         <path>
                           <item>src</item>
@@ -159559,7 +159559,7 @@
                     <totalDaysByAuthor>69</totalDaysByAuthor>
                   </FullCard>
                   <RequestForm>
-                    <id>0.280544419031695</id>
+                    <id>0.7018318655999979</id>
                     <name>RequestForm</name>
                     <path>
                       <item>src</item>
@@ -159569,7 +159569,7 @@
                     <pathString>src/ts/snippets/RequestForm</pathString>
                     <content>
                       <components>
-                        <id>0.2639925046654894</id>
+                        <id>0.025327527699322117</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -160265,7 +160265,7 @@
                         <totalDaysByAuthor>42</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.459234171468081</id>
+                        <id>0.49662432584229654</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -161173,7 +161173,7 @@
                     <totalDaysByAuthor>109</totalDaysByAuthor>
                   </RequestForm>
                   <ControlPanel>
-                    <id>0.6651921777153944</id>
+                    <id>0.23327205889339286</id>
                     <name>ControlPanel</name>
                     <path>
                       <item>src</item>
@@ -161183,7 +161183,7 @@
                     <pathString>src/ts/snippets/ControlPanel</pathString>
                     <content>
                       <components>
-                        <id>0.5614692235793743</id>
+                        <id>0.03447824730621052</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -161674,7 +161674,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.9882017525061035</id>
+                        <id>0.8374869731332445</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -162350,7 +162350,7 @@
                     <totalDaysByAuthor>56</totalDaysByAuthor>
                   </ControlPanel>
                   <ShortCard>
-                    <id>0.29519809555313903</id>
+                    <id>0.43794456450237906</id>
                     <name>ShortCard</name>
                     <path>
                       <item>src</item>
@@ -162573,7 +162573,7 @@
                     <totalDaysByAuthor>10</totalDaysByAuthor>
                   </ShortCard>
                   <LinkHeader>
-                    <id>0.740124952430105</id>
+                    <id>0.7303464777602511</id>
                     <name>LinkHeader</name>
                     <path>
                       <item>src</item>
@@ -162733,7 +162733,7 @@
                     <totalDaysByAuthor>5</totalDaysByAuthor>
                   </LinkHeader>
                   <CommentsList>
-                    <id>0.17969953841833775</id>
+                    <id>0.8289747298508355</id>
                     <name>CommentsList</name>
                     <path>
                       <item>src</item>
@@ -162743,7 +162743,7 @@
                     <pathString>src/ts/snippets/CommentsList</pathString>
                     <content>
                       <components>
-                        <id>0.8811182485736682</id>
+                        <id>0.2812548510758087</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -163074,7 +163074,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <interfaces>
-                        <id>0.7162692776414725</id>
+                        <id>0.4446743119366603</id>
                         <name>interfaces</name>
                         <path>
                           <item>src</item>
@@ -163267,7 +163267,7 @@
                         <totalDaysByAuthor>9</totalDaysByAuthor>
                       </interfaces>
                       <styles>
-                        <id>0.41290657519390384</id>
+                        <id>0.5246810142875413</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -163673,7 +163673,7 @@
                     <totalDaysByAuthor>27</totalDaysByAuthor>
                   </CommentsList>
                   <FilterChips>
-                    <id>0.7550709717116659</id>
+                    <id>0.18672535333252094</id>
                     <name>FilterChips</name>
                     <path>
                       <item>src</item>
@@ -163857,7 +163857,7 @@
                     <totalDaysByAuthor>6</totalDaysByAuthor>
                   </FilterChips>
                   <RequestStatusTRACKER>
-                    <id>0.4309416349539117</id>
+                    <id>0.1512070156787173</id>
                     <name>RequestStatusTRACKER</name>
                     <path>
                       <item>src</item>
@@ -163867,7 +163867,7 @@
                     <pathString>src/ts/snippets/RequestStatusTRACKER</pathString>
                     <content>
                       <components>
-                        <id>0.45052509687423026</id>
+                        <id>0.7200282876906119</id>
                         <name>components</name>
                         <path>
                           <item>src</item>
@@ -163968,7 +163968,7 @@
                             </changedLinesByAuthor>
                           </Item.tsx>
                           <cards>
-                            <id>0.2683101117879265</id>
+                            <id>0.11223477235286694</id>
                             <name>cards</name>
                             <path>
                               <item>src</item>
@@ -164446,7 +164446,7 @@
                         <totalDaysByAuthor>8</totalDaysByAuthor>
                       </components>
                       <helpers>
-                        <id>0.35685808023852483</id>
+                        <id>0.5470594624139297</id>
                         <name>helpers</name>
                         <path>
                           <item>src</item>
@@ -164457,7 +164457,7 @@
                         <pathString>src/ts/snippets/RequestStatusTRACKER/helpers</pathString>
                         <content>
                           <constants>
-                            <id>0.26926552143379023</id>
+                            <id>0.09570172690855672</id>
                             <name>constants</name>
                             <path>
                               <item>src</item>
@@ -164947,7 +164947,7 @@
                         </changedLinesByAuthor>
                       </index.tsx>
                       <styles>
-                        <id>0.8292710057086521</id>
+                        <id>0.19969675129288844</id>
                         <name>styles</name>
                         <path>
                           <item>src</item>
@@ -165345,7 +165345,7 @@
                     <totalDaysByAuthor>20</totalDaysByAuthor>
                   </RequestStatusTRACKER>
                   <Switcher>
-                    <id>0.725352034036741</id>
+                    <id>0.6706372613376202</id>
                     <name>Switcher</name>
                     <path>
                       <item>src</item>
@@ -166343,7 +166343,7 @@
                 <totalDaysByAuthor>471</totalDaysByAuthor>
               </snippets>
               <store>
-                <id>0.7745390191029267</id>
+                <id>0.03053895682055119</id>
                 <name>store</name>
                 <path>
                   <item>src</item>
@@ -166647,7 +166647,7 @@
                 <totalDaysByAuthor>27</totalDaysByAuthor>
               </store>
               <api>
-                <id>0.7576871538085199</id>
+                <id>0.8327019806362171</id>
                 <name>api</name>
                 <path>
                   <item>src</item>
@@ -173855,7 +173855,7 @@
             </changedLinesByAuthor>
           </setupProxy.js>
           <assets>
-            <id>0.0526993977514727</id>
+            <id>0.33815603698741825</id>
             <name>assets</name>
             <path>
               <item>src</item>
@@ -173863,7 +173863,7 @@
             <pathString>src/assets</pathString>
             <content>
               <custom-ui-kit>
-                <id>0.558277982248699</id>
+                <id>0.9873252604323035</id>
                 <name>custom-ui-kit</name>
                 <path>
                   <item>src</item>
@@ -174070,7 +174070,7 @@
             <totalDaysByAuthor>4</totalDaysByAuthor>
           </assets>
           <App>
-            <id>0.6459655144715508</id>
+            <id>0.17920738265009306</id>
             <name>App</name>
             <path>
               <item>src</item>
@@ -178665,7 +178665,7 @@
         </changedLinesByAuthor>
       </Dockerfile.ci>
       <webpack-override>
-        <id>0.5276450839516371</id>
+        <id>0.1371701971704422</id>
         <name>webpack-override</name>
         <path/>
         <pathString>/webpack-override</pathString>

@@ -1,6 +1,5 @@
 const modifyFirstLastCommit = require('./components/firstLastCommit');
 const modifyAuthor = require('./components/author');
-const modifyCountry = require('./components/country');
 const modifyTeam = require('./components/team');
 const modifyTimestamp = require('./components/timestamp');
 const modifyMonth = require('./components/month');
@@ -14,14 +13,14 @@ const COMMIT_COMPONENT_MODIFIERS = {
   firstLastCommit: modifyFirstLastCommit,
   author: modifyAuthor,
   company: keepOnlyTotalInfo,
-  country: modifyCountry,
+  country: () => null,
   team: modifyTeam,
   scope: keepOnlyTotalInfo,
   type: keepOnlyTotalInfo,
   timestamp: modifyTimestamp,
   month: modifyMonth,
   week: keepOnlyTotalInfo,
-  beautifulTaskNumbers: keepOnlyTotalInfo,
+  beautifulTaskNumbers: () => null,
   pr: keepOnlyTotalInfo,
   tasks: keepOnlyTotalInfo,
   release: keepOnlyTotalInfo,
@@ -45,19 +44,20 @@ const FILE_COMPONENT_MODIFIERS = {
 };
 
 function modifyJson(statisticsByCommits, statisticsByFiles) {
-  const commitsJson = { ...(statisticsByCommits || {}) };
-  const filesJson = { ...(statisticsByFiles || {}) };
-
-  Object.keys(COMMIT_COMPONENT_MODIFIERS).forEach((componentName) => {
-    commitsJson[componentName] = COMMIT_COMPONENT_MODIFIERS[componentName](
-      commitsJson[componentName],
-    );
+  const commitsJson = statisticsByCommits || {};
+  const filesJson = statisticsByFiles || {};
+  Object.keys(commitsJson).forEach((componentName) => {
+    const formatter = COMMIT_COMPONENT_MODIFIERS[componentName];
+    commitsJson[componentName] = formatter
+      ? formatter(commitsJson[componentName])
+      : commitsJson[componentName];
   });
 
-  Object.keys(FILE_COMPONENT_MODIFIERS).forEach((componentName) => {
-    filesJson[componentName] = FILE_COMPONENT_MODIFIERS[componentName](
-      filesJson[componentName],
-    );
+  Object.keys(filesJson).forEach((componentName) => {
+    const formatter = FILE_COMPONENT_MODIFIERS[componentName];
+    filesJson[componentName] = formatter
+      ? formatter(filesJson[componentName])
+      : filesJson[componentName];
   });
 
   return [commitsJson, filesJson];

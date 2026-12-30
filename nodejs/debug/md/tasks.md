@@ -1,6 +1,6 @@
 ## statisticsByCommits
 
-### Type of tasks
+### type
 
 3839 commits contain the type "fix" (by authors: Albert Einstein (2377), Leo Landau (618), Max Ludwig Planck (94), Louis de Broglie (31), Niels Bohr (492), Maria Curie (226), Eric Arthur Blair (1)). It was mentioned in 1849 tasks and 770 days.
 2324 commits contain the type "feat" (by authors: Albert Einstein (1319), Leo Landau (236), Ernest Rutherford (2), Louis de Broglie (17), Max Ludwig Planck (219), Niels Bohr (379), Erwin Schrödinger (1), Franz Kafka (2), Maria Curie (148), Eric Arthur Blair (1)). It was mentioned in 862 tasks and 696 days.
@@ -15,7 +15,7 @@
 1 commits contain the type "feet" (by authors: Leo Landau (true)). It was mentioned in 1 tasks and 1 days.
 1 commits contain the type "chore" (by authors: Leo Landau (true)). It was mentioned in 1 tasks and 1 days.
 
-### List of tasks
+### tasks
 
 JIRA-1227 [feat, refactor, fix] [profile] - add SLA date in Builder, merge with release, change validation. Has commits by: Albert Einstein (from 2024-05-02 to 2024-05-24). Pull requests ids: unknown. Release ids: unknown. Days: in backlog (6), in worked (5). Commits: 2024-05-02 Albert Einstein;, 2024-05-02 Albert Einstein;, 2024-05-13 Albert Einstein;, 2024-05-13 Albert Einstein;, 2024-05-13 Albert Einstein;, 2024-05-13 Albert Einstein;, 2024-05-14 Albert Einstein;, 2024-05-15 Albert Einstein;, 2024-05-24 Albert Einstein;.
 TASK-6994 [feat] - add test for validate helpers. Has commits by: Niels Bohr (from 2024-05-23 to 2024-05-23). Pull requests ids: unknown. Release ids: unknown. Days: in backlog (826), in worked (1). Commits: 2024-05-23 Niels Bohr;.

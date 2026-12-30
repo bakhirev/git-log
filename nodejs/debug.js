@@ -2,9 +2,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const { createJsonReport } = require('./createJsonReport');
-const { writeXmlReport } = require('./createXmlReport');
-const { writeYamlReport } = require('./createYamlReport');
-const { writeToonReport } = require('./createToonReport');
+// const { writeXmlReport } = require('./createXmlReport');
+// const { writeYamlReport } = require('./createYamlReport');
+// const { writeToonReport } = require('./createToonReport');
 const { writeMarkdownReport } = require('./createMarkdownReport');
 
 function unwrapLog(text) {
@@ -35,9 +35,9 @@ function runDebug() {
 
   fs.mkdirSync(outputDir, { recursive: true });
   const reportData = createJsonReport(content, outputDir);
-  writeXmlReport(reportData, outputDir);
-  writeYamlReport(reportData, outputDir);
-  writeToonReport(reportData, outputDir);
+  // writeXmlReport(reportData, outputDir);
+  // writeYamlReport(reportData, outputDir);
+  // writeToonReport(reportData, outputDir);
   writeMarkdownReport(reportData, outputDir);
 
   console.log(`Assayo: debug json, xml, yaml, toon and md folders were saved to ${outputDir}`);

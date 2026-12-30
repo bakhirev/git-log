@@ -1,7 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const { collectReportData } = require('./createJsonReport');
 const toXml = require('./toXml');
 
 function writeXmlFile(filePath, value, rootName) {
@@ -26,13 +25,6 @@ function writeXmlReport(reportData, outputDir) {
   writeXmlSection(reportData.modifiedFilesJson, xmlDir, 'files-');
 }
 
-function createXmlReport(logText, outputDir) {
-  const reportData = collectReportData(logText);
-  writeXmlReport(reportData, outputDir);
-  return reportData;
-}
-
 module.exports = {
-  createXmlReport,
   writeXmlReport,
 };
