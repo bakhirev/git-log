@@ -52,7 +52,7 @@ const OUTPUT_FILES = {
     absence: 'absence.md',
     server: '',
     service: '',
-    email: 'index.md',
+    email: 'email.md',
   },
   statisticsByFiles: {
     files: 'files.md',

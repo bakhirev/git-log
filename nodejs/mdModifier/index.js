@@ -15,6 +15,7 @@ const modifyTaskNumbersDate = require('./components/taskNumbersDate');
 const modifyAbsence = require('./components/absence');
 const modifyServer = require('./components/server');
 const modifyService = require('./components/service');
+const modifyEmail = require('./components/email');
 const { toMarkdown } = require('./toMarkdown');
 const {
   renderTableOfContents,
@@ -40,6 +41,7 @@ const COMMIT_COMPONENT_MODIFIERS = {
   absence: modifyAbsence,
   server: modifyServer,
   service: modifyService,
+  email: modifyEmail,
 };
 
 function getOutputFileName(section, componentName, outputFiles = OUTPUT_FILES) {
