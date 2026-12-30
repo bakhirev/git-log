@@ -61,16 +61,6 @@ function getItems(value) {
   return [];
 }
 
-function collapseInlineSpaces(text) {
-  return String(text)
-    .split('\n')
-    .map((line) => {
-      const indent = (line.match(/^[ \t]*/) || [''])[0];
-      return indent + line.slice(indent.length).replaceAll(/[ \t]+/g, ' ');
-    })
-    .join('\n');
-}
-
 class Template {
   constructor(values) {
     this.values = values;
@@ -116,7 +106,9 @@ class Template {
       const value = this.getValueByFormatter(data[key], formatter);
       text = text.replaceAll(`{${key}}`, `${value}`);
     }
-    return collapseInlineSpaces(`${this._prefix}${text}`.replaceAll('[unknown]', '')).replaceAll(`{br}`, '\n');
+    return `${this._prefix}${text}`
+      .replaceAll(`{br}`, '\n')
+      .replaceAll('[unknown]', '');
   }
   getValueByFormatter(value, formatter) {
     if (Array.isArray(value)) {
