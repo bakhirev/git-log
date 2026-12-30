@@ -32,6 +32,7 @@ const COMMIT_COMPONENT_MODIFIERS = {
   server: keepOnlyTotalInfo,
   service: keepOnlyTotalInfo,
   email: keepOnlyTotalInfo,
+  quality: keepOnlyTotalInfo,
 };
 
 const FILE_COMPONENT_MODIFIERS = {

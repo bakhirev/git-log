@@ -15,6 +15,23 @@ function getList(list, template, gap = 4) {
   return `\n${text}`;
 }
 
+function get2Number(time) {
+  return time < 10 ? `0${time}` : time;
+}
+
+function getDateForExcel(timestamp) {
+  if (!timestamp && timestamp !== 0) return '';
+  const date = new Date(timestamp);
+  if (Number.isNaN(date.getTime())) return '';
+  return `${get2Number(date.getDate())}.${get2Number(date.getMonth() + 1)}.${date.getFullYear()}`;
+}
+
+function getStringWithCapitalLetter(text) {
+  const formattedText = text || '';
+  const firstSymbol = formattedText?.[0]?.toUpperCase() || '';
+  return `${firstSymbol}${formattedText?.slice(1) || ''}`;
+}
+
 function formatDate(timestamp) {
   return getFormattedDate(timestamp, false);
 }
@@ -120,6 +137,8 @@ module.exports = {
   formatDate,
   formatDateTime,
   formatMonth,
+  getDateForExcel,
+  getStringWithCapitalLetter,
   getItems,
   getSpace,
   template,

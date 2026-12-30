@@ -19,6 +19,7 @@ const StatisticsByAbsence = require("./components/absence");
 const StatisticsByServer = require("./components/server");
 const StatisticsByService = require("./components/service");
 const StatisticsByEmail = require("./components/email");
+const StatisticsByQuality = require("./components/quality");
 class StatisticsByCommits {
     constructor() {
         this.firstLastCommit = new MinMaxCounter();
@@ -42,6 +43,7 @@ class StatisticsByCommits {
         this.server = new StatisticsByServer();
         this.service = new StatisticsByService();
         this.email = new StatisticsByEmail();
+        this.quality = new StatisticsByQuality();
     }
     clear() {
         this.firstLastCommit.clear();
@@ -65,9 +67,11 @@ class StatisticsByCommits {
         this.server.clear();
         this.service.clear();
         this.email.clear();
+        this.quality.clear();
     }
     addCommit(commit, totalCommits) {
         this.server.addCommit(commit);
+        this.quality.addCommit(commit);
         if (commit.author === 'GitHub')
             return;
         this.pr.addCommit(commit);
@@ -97,6 +101,7 @@ class StatisticsByCommits {
         this.team.updateTotalInfo(this.author);
         this.scope.updateTotalInfo();
         this.type.updateTotalInfo();
+        this.quality.updateTotalInfo();
         this.timestamp.updateTotalInfo(this.author);
         this.month.updateTotalInfo(this.author);
         this.week.updateTotalInfo(this.author);
@@ -117,6 +122,10 @@ class StatisticsByCommits {
     preloadCommit(method, commit, totalCommits) {
         if (method === 'server') {
             this.server.addCommit(commit);
+            return;
+        }
+        if (method === 'quality') {
+            this.quality.addCommit(commit);
             return;
         }
         if (commit.author === 'GitHub')

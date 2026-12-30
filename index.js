@@ -135,15 +135,16 @@ function getSaveLogCommand(fileName) {
     .replace(/\$/gim, 'S');
   fs.writeFileSync(fileName, `R(f\`${content}\`);`);
 
-  // 4. If --json, --xml, --yaml, --toon, --markdown or --console is set, parse git log and save statistics
+  // 4. If --json, --xml, --yaml, --toon, --markdown, --changelog or --console is set, parse git log and save statistics
   const wantCompact = argv.includes('--compact');
   const wantJson = argv.includes('--json') || wantCompact;
   const wantXml = argv.includes('--xml');
   const wantYaml = argv.includes('--yaml');
   const wantToon = argv.includes('--toon');
   const wantMarkdown = argv.includes('--markdown');
+  const wantChangelog = argv.includes('--changelog');
   const wantConsole = argv.includes('--console');
-  if (wantJson || wantXml || wantYaml || wantToon || wantMarkdown || wantConsole) {
+  if (wantJson || wantXml || wantYaml || wantToon || wantMarkdown || wantChangelog || wantConsole) {
     const { collectReportData, writeJsonReport } = require('./nodejs/createJsonReport');
     const jsonDir = path.resolve('./', DIST_DIR);
     const reportData = collectReportData(content);
@@ -180,6 +181,13 @@ function getSaveLogCommand(fileName) {
       const { writeMarkdownReport } = require('./nodejs/createMarkdownReport');
       writeMarkdownReport(reportData, jsonDir);
       showMessage('markdown files were saved');
+    }
+
+    if (wantChangelog && !wantMarkdown) {
+      showMessage('changelog was be started');
+      const { writeChangelogReport } = require('./nodejs/createMarkdownReport');
+      writeChangelogReport(reportData, jsonDir);
+      showMessage('changelog was saved');
     }
 
     if (wantConsole) {

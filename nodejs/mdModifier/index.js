@@ -61,6 +61,12 @@ function appendModule(files, fileName, section, title, markdown) {
   }
 
   const file = files[fileName];
+  if (fileName === 'CHANGELOG.md') {
+    file.parts.push(markdown);
+    file.raw = true;
+    return;
+  }
+
   if (file.lastSection !== section) {
     file.parts.push('', `## ${section}`);
     file.lastSection = section;
@@ -111,6 +117,10 @@ function collectFileModules(statisticsByFiles, files, outputFiles) {
 
 function joinFileParts(fileName, file, tocFileName) {
   const parts = [];
+
+  if (file.raw) {
+    return `${file.parts.join('\n').trim()}\n`;
+  }
 
   if (fileName === tocFileName) {
     parts.push('# Assayo report', '', renderTableOfContents(), '');

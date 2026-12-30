@@ -21,6 +21,19 @@ function writeMarkdownReport(reportData, outputDir) {
   });
 }
 
+function writeChangelogReport(reportData, outputDir) {
+  const mdDir = path.join(outputDir, 'md');
+  fs.mkdirSync(mdDir, { recursive: true });
+
+  const files = modifyMd(
+    reportData.modifiedCommitsJson,
+    reportData.modifiedFilesJson,
+  );
+
+  const changelog = files['CHANGELOG.md'] || '# Change Log\n';
+  fs.writeFileSync(path.join(mdDir, 'CHANGELOG.md'), changelog);
+}
+
 function createMarkdownReport(logText, outputDir) {
   const reportData = collectReportData(logText);
   writeMarkdownReport(reportData, outputDir);
@@ -30,4 +43,5 @@ function createMarkdownReport(logText, outputDir) {
 module.exports = {
   createMarkdownReport,
   writeMarkdownReport,
+  writeChangelogReport,
 };

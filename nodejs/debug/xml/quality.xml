@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quality>
+  <byAuthor>
+    <item>
+      <author>Albert Einstein</author>
+      <regularCommits>4167</regularCommits>
+      <withType>6007</withType>
+      <withTask>6342</withTask>
+      <withScope>0.431</withScope>
+      <systemCommits>3086</systemCommits>
+      <typeShare>1.442</typeShare>
+      <taskShare>1.522</taskShare>
+    </item>
+    <item>
+      <author>Git Hub</author>
+      <systemCommits>1</systemCommits>
+      <withType>1</withType>
+      <withTask>1</withTask>
+      <withScope>0</withScope>
+      <typeShare>0</typeShare>
+      <taskShare>0</taskShare>
+    </item>
+    <item>
+      <author>Erwin Schrödinger</author>
+      <regularCommits>1</regularCommits>
+      <withType>1</withType>
+      <withTask>1</withTask>
+      <withScope>0</withScope>
+      <typeShare>1</typeShare>
+      <taskShare>1</taskShare>
+    </item>
+    <item>
+      <author>Werner Heisenberg</author>
+      <regularCommits>1</regularCommits>
+      <withType>1</withType>
+      <withTask>0</withTask>
+      <withScope>0</withScope>
+      <typeShare>1</typeShare>
+      <taskShare>0</taskShare>
+    </item>
+    <item>
+      <author>Joseph John Thomson</author>
+      <systemCommits>25</systemCommits>
+      <withType>11</withType>
+      <withTask>11</withTask>
+      <withScope>5</withScope>
+      <regularCommits>1</regularCommits>
+      <typeShare>11</typeShare>
+      <taskShare>11</taskShare>
+    </item>
+    <item>
+      <author>Franz Kafka</author>
+      <regularCommits>2</regularCommits>
+      <withType>2</withType>
+      <withTask>1</withTask>
+      <withScope>0</withScope>
+      <typeShare>1</typeShare>
+      <taskShare>0.5</taskShare>
+    </item>
+    <item>
+      <author>Wilhelm Röntgen [bot]</author>
+      <regularCommits>3</regularCommits>
+      <withType>1</withType>
+      <withTask>0</withTask>
+      <withScope>0</withScope>
+      <typeShare>0.333</typeShare>
+      <taskShare>0</taskShare>
+    </item>
+    <item>
+      <author>Ernest Rutherford</author>
+      <regularCommits>3</regularCommits>
+      <withType>2</withType>
+      <withTask>0</withTask>
+      <withScope>0</withScope>
+      <typeShare>0.667</typeShare>
+      <taskShare>0</taskShare>
+    </item>
+    <item>
+      <author>Gustav Ludwig Hertz</author>
+      <regularCommits>3</regularCommits>
+      <withType>0</withType>
+      <withTask>0</withTask>
+      <withScope>0</withScope>
+      <typeShare>0</typeShare>
+      <taskShare>0</taskShare>
+    </item>
+    <item>
+      <author>Eric Arthur Blair</author>
+      <regularCommits>21</regularCommits>
+      <withType>32</withType>
+      <withTask>26</withTask>
+      <withScope>0.286</withScope>
+      <systemCommits>74</systemCommits>
+      <typeShare>1.524</typeShare>
+      <taskShare>1.238</taskShare>
+    </item>
+    <item>
+      <author>Louis de Broglie</author>
+      <regularCommits>52</regularCommits>
+      <withType>75</withType>
+      <withTask>82</withTask>
+      <withScope>0.365</withScope>
+      <systemCommits>34</systemCommits>
+      <typeShare>1.442</typeShare>
+      <taskShare>1.577</taskShare>
+    </item>
+    <item>
+      <author>Leo Landau</author>
+      <regularCommits>886</regularCommits>
+      <withType>1389</withType>
+      <withTask>1518</withTask>
+      <withScope>0.665</withScope>
+      <systemCommits>822</systemCommits>
+      <typeShare>1.568</typeShare>
+      <taskShare>1.713</taskShare>
+    </item>
+    <item>
+      <author>Hendrik Lorentz</author>
+      <systemCommits>4</systemCommits>
+      <withType>2</withType>
+      <withTask>2</withTask>
+      <withScope>0</withScope>
+      <typeShare>0</typeShare>
+      <taskShare>0</taskShare>
+    </item>
+    <item>
+      <author>Max Ludwig Planck</author>
+      <regularCommits>318</regularCommits>
+      <withType>409</withType>
+      <withTask>417</withTask>
+      <withScope>0.23</withScope>
+      <systemCommits>147</systemCommits>
+      <typeShare>1.286</typeShare>
+      <taskShare>1.311</taskShare>
+    </item>
+    <item>
+      <author>Maria Curie</author>
+      <regularCommits>378</regularCommits>
+      <withType>378</withType>
+      <withTask>378</withTask>
+      <withScope>0.188</withScope>
+      <systemCommits>24</systemCommits>
+      <typeShare>1</typeShare>
+      <taskShare>1</taskShare>
+    </item>
+    <item>
+      <author>Niels Bohr</author>
+      <regularCommits>884</regularCommits>
+      <withType>994</withType>
+      <withTask>1001</withTask>
+      <withScope>0.399</withScope>
+      <systemCommits>160</systemCommits>
+      <typeShare>1.124</typeShare>
+      <taskShare>1.132</taskShare>
+    </item>
+  </byAuthor>
+  <systemCommits>4383</systemCommits>
+  <regularCommits>6722</regularCommits>
+  <withType>9305</withType>
+  <withTask>9780</withTask>
+  <withScope>0.434</withScope>
+  <typeShare>1.384</typeShare>
+  <taskShare>1.455</taskShare>
+</quality>

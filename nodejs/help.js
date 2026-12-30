@@ -12,6 +12,7 @@ Options:
   --yaml       Save YAML statistics to ./assayo
   --toon       Save TOON statistics to ./assayo
   --markdown   Save Markdown reports to ./assayo/md
+  --changelog  Save CHANGELOG.md to ./assayo/md
   --no-html    Do not copy the HTML report; still create ./assayo for data files
   --since DATE Keep commits at or after DATE (git log --since)
   --until DATE Keep commits at or before DATE (git log --until)

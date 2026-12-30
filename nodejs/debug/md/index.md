@@ -9,7 +9,8 @@
 3) Companies where the users worked (index.md)
 4) Type of tasks (tasks.md)
 5) List of tasks (tasks.md)
-6) Departments where the users worked (departments.md)
+6) Change log (CHANGELOG.md)
+7) Departments where the users worked (departments.md)
 
 
 ## statisticsByCommits
