@@ -7,7 +7,7 @@ const TEXT = `
           Current status company "{status}".
           Details by employees: {br}{authors} Details by departments: {taskCodes}`;
 
-function modifyCompany(data) {
+function modify(data) {
   return getItems(data).map((item, index) => {
     const authors = template(item.authors || [])
       .formatter({
@@ -33,4 +33,4 @@ function modifyCompany(data) {
   }).join('\n');
 }
 
-module.exports = modifyCompany;
+module.exports = modify;

@@ -3,7 +3,7 @@ const { template, formatDate, getItems } = require('../formatter');
 const TEXT = `
           Service {type} produced {commits} commits (from {from} to {to}).`;
 
-function modifyService(data) {
+function modify(data) {
   return getItems(data).map((item) => template({
     ...item,
     from: formatDate(item.from),
@@ -11,4 +11,4 @@ function modifyService(data) {
   }).string(TEXT)).join('\n');
 }
 
-module.exports = modifyService;
+module.exports = modify;

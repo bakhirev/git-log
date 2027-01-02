@@ -17,11 +17,7 @@ const modifyService = require('./components/service');
 const modifyEmail = require('./components/email');
 const modifyQuality = require('./components/quality');
 const { toMarkdown } = require('./toMarkdown');
-const {
-  renderTableOfContents,
-  TABLE_OF_CONTENTS,
-  OUTPUT_FILES,
-} = require('./contents');
+const { OUTPUT_FILES } = require('./contents');
 
 const COMMIT_COMPONENT_MODIFIERS = {
   author: modifyAuthor,
@@ -70,11 +66,16 @@ function appendModule(files, fileName, section, title, markdown) {
 }
 
 function collectCommitModules(commitsJson, files, outputFiles) {
-  Object.entries(commitsJson).forEach(([componentName, data]) => {
+  const commitModules = outputFiles?.statisticsByCommits || {};
+
+  Object.keys(commitModules).forEach((componentName) => {
     const fileName = getOutputFileName('statisticsByCommits', componentName, outputFiles);
     if (!fileName || !COMMIT_COMPONENT_MODIFIERS[componentName]) return;
 
-    const markdown = COMMIT_COMPONENT_MODIFIERS[componentName](data, commitsJson);
+    const markdown = COMMIT_COMPONENT_MODIFIERS[componentName](
+      commitsJson[componentName],
+      commitsJson,
+    );
     if (!markdown) return;
 
     appendModule(
@@ -89,8 +90,9 @@ function collectCommitModules(commitsJson, files, outputFiles) {
 
 function collectFileModules(statisticsByFiles, files, outputFiles) {
   const filesJson = statisticsByFiles || {};
+  const fileModules = outputFiles?.statisticsByFiles || {};
 
-  Object.entries(TABLE_OF_CONTENTS.statisticsByFiles).forEach(([componentName, title]) => {
+  Object.keys(fileModules).forEach((componentName) => {
     const fileName = getOutputFileName('statisticsByFiles', componentName, outputFiles);
     if (!fileName) return;
 
@@ -101,21 +103,20 @@ function collectFileModules(statisticsByFiles, files, outputFiles) {
       files,
       fileName,
       'statisticsByFiles',
-      title || componentName,
+      componentName,
       markdown,
     );
   });
 }
 
-function joinFileParts(fileName, file, tocFileName) {
-  const parts = [];
-
+function joinFileParts(fileName, file) {
   if (file.raw) {
     return `${file.parts.join('\n').trim()}\n`;
   }
 
-  if (fileName === tocFileName) {
-    parts.push('# Assayo report', '', renderTableOfContents(), '');
+  const parts = [];
+  if (fileName === 'index.md') {
+    parts.push('# Assayo report');
   }
 
   parts.push(...file.parts);
@@ -125,15 +126,19 @@ function joinFileParts(fileName, file, tocFileName) {
 function modifyMd(statisticsByCommits, statisticsByFiles, outputFiles = OUTPUT_FILES) {
   const files = {};
 
-  collectCommitModules(statisticsByCommits || {}, files, outputFiles);
-  collectFileModules(statisticsByFiles, files, outputFiles);
+  Object.keys(outputFiles || {}).forEach((section) => {
+    if (section === 'statisticsByCommits') {
+      collectCommitModules(statisticsByCommits || {}, files, outputFiles);
+      return;
+    }
+    if (section === 'statisticsByFiles') {
+      collectFileModules(statisticsByFiles, files, outputFiles);
+    }
+  });
 
-  const fileNames = Object.keys(files);
-  const tocFileName = files['index.md'] ? 'index.md' : fileNames[0];
   const result = {};
-
-  fileNames.forEach((fileName) => {
-    result[fileName] = joinFileParts(fileName, files[fileName], tocFileName);
+  Object.keys(files).forEach((fileName) => {
+    result[fileName] = joinFileParts(fileName, files[fileName]);
   });
 
   return result;

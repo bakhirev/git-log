@@ -1,6 +1,6 @@
 const { template, formatDate, getListWithCount, getItems } = require('../formatter');
 
-const COMMON = `Scope of work (by feature).\n\n`
+const SUMMARY = `Scope of work (by feature).\n\n`
 
 const TEXT = `
           {scope} collected {commits} commits (from {firstCommit} to {lastCommit},
@@ -11,7 +11,7 @@ const TEXT = `
 
 function modify(data) {
   if (!data.length) return '';
-  return COMMON + getItems(data).map((item) => template(item)
+  return SUMMARY + getItems(data).map((item) => template(item)
     .formatter({
       scope: (scope) => scope ? `Scope "${scope}"` : 'Without a scope',
       firstCommit: formatDate,

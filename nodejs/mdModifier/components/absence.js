@@ -1,8 +1,8 @@
-const { template, formatDate, getItems } = require('../formatter');
+const { template, getItems } = require('../formatter');
 
-const COMMON = `Periods with a prolonged absence of commits. If less than 30 days, it may be a vacation. If more, it may be a transfer to another department.\n\n`;
+const SUMMARY = `Periods with a prolonged absence of commits. If less than 30 days, it may be a vacation. If more, it may be a transfer to another department.\n\n`;
 
-function modifyAbsence(data) {
+function modify(data) {
   const list = getItems(data).map((item) => (
     template({
       ...item,
@@ -12,7 +12,7 @@ function modifyAbsence(data) {
       .string('- {author} was absent for {duration} days (from {from} to {to});')
   )).join('\n');
 
-  return COMMON + list;
+  return SUMMARY + list;
 }
 
-module.exports = modifyAbsence;
+module.exports = modify;

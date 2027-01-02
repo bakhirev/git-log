@@ -12,7 +12,7 @@ const TEXT = `
           payment for weekend work (\${totalMoneyInWeekend}), and the cost of paid days without commits
           (\${totalMoneyLosses}).`;
 
-function modifyTeam(statistic, allStatistic) {
+function modify(statistic, allStatistic) {
   const getShortNumber = (value) => Number(value || 0).toFixed(1);
 
   return template({
@@ -30,4 +30,4 @@ function modifyTeam(statistic, allStatistic) {
     .string(TEXT);
 }
 
-module.exports = modifyTeam;
+module.exports = modify;

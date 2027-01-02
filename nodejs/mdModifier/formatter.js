@@ -1,22 +1,9 @@
-function getSpace(gap = 2) {
-  if (gap === 2) return '  ';
-  if (gap === 4) return '    ';
-  return (new Array(gap)).fill(' ').join('');
-}
-
 function getListWithCount(data) {
-  return Object.entries(data).map(([key, value]) => `${key} (${value})`).join(', ');
-}
-
-function getList(list, template, gap = 4) {
-  const space = getSpace(gap);
-  const text = (list || []).map((item) => `${space}— ${template(item)};`).join('\n');
-  if (!text) return 'unknown';
-  return `\n${text}`;
+  return Object.entries(data || {}).map(([key, value]) => `${key} (${value})`).join(', ');
 }
 
 function get2Number(time) {
-  return time < 10 ? `0${time}` : time;
+  return String(time).padStart(2, '0');
 }
 
 function getDateForExcel(timestamp) {
@@ -26,31 +13,28 @@ function getDateForExcel(timestamp) {
   return `${get2Number(date.getDate())}.${get2Number(date.getMonth() + 1)}.${date.getFullYear()}`;
 }
 
-function getStringWithCapitalLetter(text) {
-  const formattedText = text || '';
-  const firstSymbol = formattedText?.[0]?.toUpperCase() || '';
-  return `${firstSymbol}${formattedText?.slice(1) || ''}`;
+function getStringWithCapitalLetter(text = '') {
+  return text ? text[0].toUpperCase() + text.slice(1) : '';
 }
 
 function formatDate(timestamp) {
   return getFormattedDate(timestamp, false);
 }
+
 function formatDateTime(timestamp) {
   return getFormattedDate(timestamp, true);
 }
 
 function getFormattedDate(timestamp, withTime) {
   if (!timestamp) return '';
-  const time = new Date(timestamp)
-  if (isNaN(time)) return '';
-  if (withTime) {
-    return time.toISOString().slice(0, 10).replace('T', ' ');
-  }
-  return time.toISOString().slice(0, 10);
+  const time = new Date(timestamp);
+  if (Number.isNaN(time.getTime())) return '';
+  const iso = time.toISOString();
+  return withTime ? iso.slice(0, 19).replace('T', ' ') : iso.slice(0, 10);
 }
 
 function formatMonth(month) {
-  if (!month && month !== 0) return '';
+  if (month == null || month === '') return '';
   return String(Number(month) + 1).padStart(2, '0');
 }
 
@@ -101,21 +85,21 @@ class Template {
   }
   getStringForObject(templateString, data) {
     let text = templateString;
-    for (const key in data) {
+    Object.keys(data || {}).forEach((key) => {
       const formatter = this.formatterCallbackByKey[key] || this.formatterCallback;
       const value = this.getValueByFormatter(data[key], formatter);
       text = text.replaceAll(`{${key}}`, `${value}`);
-    }
+    });
     return `${this._prefix}${text}`
-      .replaceAll(`{br}`, '\n')
+      .replaceAll('{br}', '\n')
       .replaceAll('[]', '')
       .replaceAll(';, ', ';');
   }
   getValueByFormatter(value, formatter) {
     if (Array.isArray(value)) {
-      return value.filter(v => v).map(formatter).join(', ');
+      return value.filter((item) => item).map(formatter).join(', ');
     }
-    return formatter(value) || '';
+    return formatter(value) ?? '';
   }
 }
 
@@ -125,13 +109,11 @@ function template(values) {
 
 module.exports = {
   getListWithCount,
-  getList,
   formatDate,
   formatDateTime,
   formatMonth,
   getDateForExcel,
   getStringWithCapitalLetter,
   getItems,
-  getSpace,
   template,
 };

@@ -1,4 +1,4 @@
-const { template, formatMonth, getListWithCount } = require('../formatter');
+const { template } = require('../formatter');
 
 const SUMMARY = `
        For the heuristic to work well, commits must be signed in the “Conventional Commits” format.
@@ -20,9 +20,7 @@ function modify(data) {
     byAuthor: template(data.byAuthor)
       .suffix()
       .string(`| {author} | {taskShare} | {typeShare} | {scopeShare} |`),
-  })
-    .suffix('\n\n')
-    .string(SUMMARY);
+  }).string(SUMMARY);
 }
 
 module.exports = modify;

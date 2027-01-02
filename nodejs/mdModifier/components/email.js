@@ -10,16 +10,11 @@ const EMAIL_TYPES = {
   7: 'unknown',
 };
 
-const COMMON = `A list of all email addresses and the periods during which they were used.\n`;
+const SUMMARY = `A list of all email addresses and the periods during which they were used.\n`;
 const TEXT = `- {author} used email "{email}" ({type}{company}) between {from} and {to};`;
 
-function modifyEmail(data) {
-  const items = getItems(data).map((item) => ({
-    ...item,
-    company: item.company || ' ',
-  }));
-
-  return COMMON + template(items)
+function modify(data) {
+  return SUMMARY + template(getItems(data))
     .formatter({
       type: (type) => EMAIL_TYPES[type] || type,
       company: (company) => {
@@ -33,4 +28,4 @@ function modifyEmail(data) {
     .string(TEXT);
 }
 
-module.exports = modifyEmail;
+module.exports = modify;

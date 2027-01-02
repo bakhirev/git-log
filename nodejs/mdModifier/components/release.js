@@ -3,21 +3,16 @@ const {
   getStringWithCapitalLetter,
 } = require('../formatter');
 
-function groupByType(prs) {
-  return (prs || []).reduce((acc, item) => {
+function groupByType(prs = []) {
+  return prs.reduce((acc, item) => {
     const type = item.type || '';
-    if (!acc[type]) {
-      acc[type] = [];
-    }
-    acc[type].push(item);
+    (acc[type] ||= []).push(item);
     return acc;
   }, {});
 }
 
 function getTaskDescription(pr, taskById) {
-  const taskId = pr.task?.[0] === '#'
-    ? pr.task.replace('#', '')
-    : pr.task;
+  const taskId = pr.task?.replace(/^#/, '');
   const task = taskById.get(taskId);
 
   const formattedMessage = pr.message || '';
@@ -26,7 +21,7 @@ function getTaskDescription(pr, taskById) {
     .trim() || task?.description || '';
 
   const formattedTask = task?.task || taskId;
-  message = message.indexOf('pull request') !== -1
+  message = message.includes('pull request')
     ? (task?.comments || '')
     : message;
   if (!formattedTask && !message) return '';
@@ -36,12 +31,12 @@ function getTaskDescription(pr, taskById) {
 
 function getReleaseDescription(prs, taskById) {
   const types = groupByType(prs);
-  return  Object.keys(types)
+  return Object.keys(types)
     .sort()
     .map((type) => {
       const tasks = types[type]
         .map((pr) => getTaskDescription(pr, taskById))
-        .filter((v) => v);
+        .filter(Boolean);
       const formattedTasks = Array.from(new Set(tasks)).join('\n');
       if (!type) return `\n${formattedTasks}`;
       return `\n### ${type}\n${formattedTasks}`;
@@ -53,7 +48,7 @@ function getChangeLogString(rows, prById, taskById) {
     const date = getDateForExcel(release.dateMerge);
     const prs = release.prIds
       .map((prId) => prById.get(prId))
-      .filter((v) => v);
+      .filter(Boolean);
     const description = getReleaseDescription(prs, taskById);
     return `
 ## [${release.title}] - ${date}
@@ -64,17 +59,11 @@ ${description}`;
 ${list}`;
 }
 
-function modifyRelease(data, commitsJson) {
+function modify(data, commitsJson) {
   if (!data?.length) return '';
-  const prById = commitsJson.pr.reduce((acc, item) => {
-    acc.set(item.prId, item);
-    return acc;
-  }, new Map());
-  const taskById = commitsJson.tasks.reduce((acc, item) => {
-    acc.set(item.task, item);
-    return acc;
-  }, new Map());
+  const prById = new Map(commitsJson.pr.map((item) => [item.prId, item]));
+  const taskById = new Map(commitsJson.tasks.map((item) => [item.task, item]));
   return getChangeLogString(data, prById, taskById);
 }
 
-module.exports = modifyRelease;
+module.exports = modify;

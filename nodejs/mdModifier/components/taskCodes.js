@@ -1,10 +1,6 @@
 const { template, formatDate, formatMonth, getItems } = require('../formatter');
 
-const COMMON = `
-          The commits are signed with task numbers. The task number prefix usually indicates
-          the department (work group) that is responsible for this area of work.
-          Thus, we can group the data by the task number prefix and obtain the following information
-          about the departments.{br}{br}`;
+const SUMMARY = `The commits are signed with task numbers. The task number prefix usually indicates the department (work group) that is responsible for this area of work. Thus, we can group the data by the task number prefix and obtain the following information about the departments.\n\n`;
 
 const DEPARTMENT = `
           Task code "{taskCode}" collected {tasks} tasks from {from} to {to} ({totalDays} days,
@@ -17,9 +13,8 @@ const MONTH_INFO = `
     - {year}-{month} tasks {newTaskInMonth} new, {tasksFixedThisGroup} fixed, {tasksInBacklog} in backlog.
     The possible number of people in department {allUsersInDepartment}.`;
 
-function modifyTaskCodes(data) {
-  const common = template({}).string(COMMON);
-  return common + getItems(data).map((item) => {
+function modify(data) {
+  return SUMMARY + getItems(data).map((item) => {
     const authors = template(item.authors || [])
       .formatter({
         firstCommit: formatDate,
@@ -45,4 +40,4 @@ function modifyTaskCodes(data) {
   }).join('');
 }
 
-module.exports = modifyTaskCodes;
+module.exports = modify;

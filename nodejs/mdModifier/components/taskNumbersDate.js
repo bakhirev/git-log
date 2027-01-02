@@ -16,7 +16,7 @@ function getTaskNumbersText(item) {
   }).string(TEXT);
 }
 
-function modifyTaskNumbersDate(data) {
+function modify(data) {
   const items = getItems(data);
   if (items.length) {
     return items.map(getTaskNumbersText).join('\n');
@@ -32,4 +32,4 @@ function modifyTaskNumbersDate(data) {
     .join('\n');
 }
 
-module.exports = modifyTaskNumbersDate;
+module.exports = modify;

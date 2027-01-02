@@ -6,7 +6,7 @@ const TEXT = `
           without commits). Changes: {totalChanges} (added {added}, changed {changes}, removed
           {removed}). Types: {types}. Authors: {authors}.`;
 
-function modifyWeek(data) {
+function modify(data) {
   return getItems(data).map((item) => {
     const authors = template(
       Object.entries(item.authors || {}).map(([author, info]) => ({
@@ -26,4 +26,4 @@ function modifyWeek(data) {
   }).join('\n');
 }
 
-module.exports = modifyWeek;
+module.exports = modify;

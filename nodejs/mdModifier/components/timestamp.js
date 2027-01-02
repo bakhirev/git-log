@@ -4,21 +4,25 @@ const TEXT = `
           Weekend payment was {weekendPayment}$. The busiest day had {maxCommits} commits,
           {maxChanges} changes and {maxTasks} tasks. Work by day: {workByDay}.`;
 
-function modifyTimestamp(data) {
+function modify(data) {
   if (!data || typeof data !== 'object' || !Object.keys(data).length) {
     return '';
   }
 
-  const commitsCounter = data.commitsByTimestampCounter || {};
-  const changesCounter = data.changesByTimestampCounter || {};
-  const tasksCounter = data.tasksByTimestampCounter || {};
+  const {
+    weekendPayment,
+    workByDay,
+    commitsByTimestampCounter: { max: maxCommits } = {},
+    changesByTimestampCounter: { max: maxChanges } = {},
+    tasksByTimestampCounter: { max: maxTasks } = {},
+  } = data;
 
   return template({
-    weekendPayment: data.weekendPayment,
-    maxCommits: commitsCounter.max,
-    maxChanges: changesCounter.max,
-    maxTasks: tasksCounter.max,
-    workByDay: data.workByDay,
+    weekendPayment,
+    maxCommits,
+    maxChanges,
+    maxTasks,
+    workByDay,
   })
     .formatter({
       weekendPayment: Math.ceil,
@@ -26,4 +30,4 @@ function modifyTimestamp(data) {
     .string(TEXT);
 }
 
-module.exports = modifyTimestamp;
+module.exports = modify;

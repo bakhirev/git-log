@@ -7,7 +7,7 @@ const TEXT = `
           Days: in backlog ({totalDaysInBacklog}), in worked ({totalDaysWorked}).
           Commits: {commits}.`;
 
-function modifyTasks(data) {
+function modify(data) {
   return getItems(data)
     .map((item) => {
       const commits = template(item.commits || [])
@@ -21,19 +21,14 @@ function modifyTasks(data) {
         ...item,
         commits,
         authors: Array.from(item.authors),
-        types: item.types?.length ? item.types : undefined,
-        scope: item.scope?.length ? item.scope : undefined,
-        prIds: item.prIds?.length ? item.prIds : undefined,
-        releaseIds: item.releaseIds?.length ? item.releaseIds : undefined,
       })
         .formatter({
           firstCommit: formatDate,
           lastCommit: formatDate,
-          milliseconds: formatDate,
         })
-        .string(TEXT)
+        .string(TEXT);
     })
     .join('\n');
 }
 
-module.exports = modifyTasks;
+module.exports = modify;
