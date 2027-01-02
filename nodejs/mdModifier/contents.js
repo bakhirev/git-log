@@ -2,7 +2,7 @@
 const OUTPUT_FILES = {
   statisticsByCommits: {
     quality: 'index.md',
-    server: 'index.md',
+    service: 'index.md',
     team: 'index.md',
     author: 'index.md',
     company: 'index.md',
@@ -17,8 +17,8 @@ const OUTPUT_FILES = {
     scoring: '',
     taskCodes: 'departments.md',
     taskNumbersDate: '',
+    server: '',
     absence: 'absence.md',
-    service: '',
     email: 'email.md',
   },
   statisticsByFiles: {

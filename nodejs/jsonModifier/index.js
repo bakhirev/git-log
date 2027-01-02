@@ -26,7 +26,6 @@ const COMMIT_COMPONENT_MODIFIERS = {
   taskCodes: keepOnlyTotalInfo,
   taskNumbersDate: keepOnlyTotalInfo,
   absence: keepOnlyTotalInfo,
-  server: keepOnlyTotalInfo,
   service: keepOnlyTotalInfo,
   email: keepOnlyTotalInfo,
   quality: keepOnlyTotalInfo,
