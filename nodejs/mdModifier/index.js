@@ -16,6 +16,10 @@ const modifyServer = require('./components/server');
 const modifyService = require('./components/service');
 const modifyEmail = require('./components/email');
 const modifyQuality = require('./components/quality');
+const modifyFiles = require('./files/files');
+const modifyFileExtension = require('./files/extension');
+const modifyFileType = require('./files/type');
+const modifyRefactor = require('./files/refactor');
 const { toMarkdown } = require('./toMarkdown');
 const { OUTPUT_FILES } = require('./contents');
 const { addTableOfContents } = require('./tableOfContents');
@@ -39,6 +43,13 @@ const COMMIT_COMPONENT_MODIFIERS = {
   server: modifyServer,
   service: modifyService,
   email: modifyEmail,
+};
+
+const FILE_COMPONENT_MODIFIERS = {
+  files: modifyFiles,
+  extension: modifyFileExtension,
+  type: modifyFileType,
+  refactor: modifyRefactor,
 };
 
 function getOutputFileName(section, componentName, outputFiles = OUTPUT_FILES) {
@@ -90,7 +101,10 @@ function collectFileModules(statisticsByFiles, files, outputFiles) {
     const fileName = getOutputFileName('statisticsByFiles', componentName, outputFiles);
     if (!fileName) return;
 
-    const markdown = toMarkdown(filesJson[componentName], 4);
+    const modifier = FILE_COMPONENT_MODIFIERS[componentName];
+    const markdown = modifier
+      ? modifier(filesJson[componentName], filesJson)
+      : toMarkdown(filesJson[componentName], 4);
     if (!markdown) return;
 
     appendModule(

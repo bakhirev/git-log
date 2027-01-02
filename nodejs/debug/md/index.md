@@ -32,7 +32,8 @@ For the heuristic to work well, commits must be signed in the “Conventional Co
 
 ## Repository location
 
-Most likely, the project hasn’t changed the repository location.
+It is likely that the project changed the repository location:- GitHub: 180 commits, from 2021-02-16 to 2021-06-11;
+- Bitbucket: 2956 commits, from 2021-06-15 to 2024-05-22;
 
 ## Common information about project 
  
