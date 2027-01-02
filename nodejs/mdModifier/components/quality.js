@@ -1,7 +1,9 @@
 const { template } = require('../formatter');
 
 const SUMMARY = `
-       For the heuristic to work well, commits must be signed in the “Conventional Commits” format.
+       # Quality
+       {br}
+       {br}For the heuristic to work well, commits must be signed in the “Conventional Commits” format.
        The adherence coefficient is commits with the field divided by regular commits:
           with task {withTask} commits ({taskShare}),
           with type {withType} commits ({typeShare}),

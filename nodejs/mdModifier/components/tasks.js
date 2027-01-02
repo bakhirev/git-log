@@ -1,5 +1,7 @@
 const { template, getItems, formatDate, formatDateTime } = require('../formatter');
 
+const SUMMARY = `# Tasks{br}{br}`;
+
 const TEXT = `
           {task} [{types}] [{scope}] - {description}.
           Has commits by: {authors} (from {firstCommit} to {lastCommit}).
@@ -8,7 +10,7 @@ const TEXT = `
           Commits: {commits}.`;
 
 function modify(data) {
-  return template(getItems(data))
+  return template().string(SUMMARY) + template(getItems(data))
     .formatter({
       firstCommit: formatDate,
       lastCommit: formatDate,

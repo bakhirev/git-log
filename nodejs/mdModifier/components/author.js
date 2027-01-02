@@ -1,9 +1,9 @@
 const { getListWithCount, template, formatDate, getItems } = require('../formatter');
 
 const SUMMARY = `
-          Information about employees
-          {br}{br}
-          For some metrics, the number in parentheses after the value is this employee's rank
+          # Information about employees
+          {br}
+          {br}For some metrics, the number in parentheses after the value is this employee's rank
           among employees who made commits to this repository.
           Two employees can share the same rank if the values match.
           Therefore, the total number of ranks may be less than the number of employees.

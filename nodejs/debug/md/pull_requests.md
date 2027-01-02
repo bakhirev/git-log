@@ -1,14 +1,9 @@
 # Assayo report
 
 ## Contents
-- statisticsByCommits
-  - pr
+- Pull requests
 
-### statisticsByCommits
-
-#### pr
-
-Pull requests
+## Pull requests
 
 #3776 [JIRA-6656]: for 2.193.1 (was created 2024-05-22, in review 1 days, merged 2024-05-22, waited for release unknown)
 #3555 [TASK-628]: save abac attributes (was created 2024-01-26, in review 116.5 days, merged 2024-05-22, waited for release unknown)
