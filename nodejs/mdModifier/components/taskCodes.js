@@ -1,6 +1,11 @@
 const { template, formatDate, formatMonth, getItems } = require('../formatter');
 
-const SUMMARY = `The commits are signed with task numbers. The task number prefix usually indicates the department (work group) that is responsible for this area of work. Thus, we can group the data by the task number prefix and obtain the following information about the departments.\n\n`;
+const SUMMARY = `
+          # Departments{br}
+          {br}The commits are signed with task numbers. The task number prefix usually indicates
+          the department (work group) that is responsible for this area of work.
+          Thus, we can group the data by the task number prefix and obtain the following information
+          about the departments.{br}{br}`;
 
 const DEPARTMENT = `
           Task code "{taskCode}" collected {tasks} tasks from {from} to {to} ({totalDays} days,
@@ -14,7 +19,7 @@ const MONTH_INFO = `
     The possible number of people in department {allUsersInDepartment}.`;
 
 function modify(data) {
-  return SUMMARY + template(getItems(data))
+  return template().string(SUMMARY) + template(getItems(data))
     .formatter({
       from: formatDate,
       to: formatDate,

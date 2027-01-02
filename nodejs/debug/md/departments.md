@@ -1,7 +1,5 @@
-## statisticsByCommits
-
-### taskCodes
-
+# Departments
+ 
 The commits are signed with task numbers. The task number prefix usually indicates the department (work group) that is responsible for this area of work. Thus, we can group the data by the task number prefix and obtain the following information about the departments.
 
 Task code "TASK" collected 2326 tasks from 2021-02-11 to 2024-05-23 (1198 days, 862 days with commits) with 10 authors. The average task size was 92 lines. Status: still active. Authors: Albert Einstein: 1409 tasks, 727 days (from 2021-02-11 to 2024-05-17), Niels Bohr: 473 tasks, 428 days (from 2022-01-20 to 2024-05-23), Leo Landau: 315 tasks, 309 days (from 2021-03-26 to 2022-09-21), Maria Curie: 234 tasks, 150 days (from 2022-11-29 to 2024-02-27), Max Ludwig Planck: 151 tasks, 162 days (from 2022-01-20 to 2023-03-23), Louis de Broglie: 14 tasks, 19 days (from 2022-01-21 to 2022-02-22), Eric Arthur Blair: 1 tasks, 1 days (from 2022-12-30 to 2022-12-30), Franz Kafka: 1 tasks, 1 days (from 2022-07-05 to 2022-07-05), Joseph John Thomson: 1 tasks, 1 days (from 2023-01-14 to 2023-01-14), Erwin Schrödinger: 1 tasks, 1 days (from 2022-05-04 to 2022-05-04). Details by months: - 2024-04 tasks 257 new, 33 fixed, 55 in backlog. The possible number of people in department 11.

@@ -1,9 +1,6 @@
-## statisticsByCommits
+# Email addresses
 
-### email
-
-A list of all email addresses and the periods during which they were used.
-- Albert Einstein used email "instein@emap.de" (company EMAP) between 2021-02-09 and 2024-05-24;
+ A list of all email addresses and the periods during which they were used.- Albert Einstein used email "instein@emap.de" (company EMAP) between 2021-02-09 and 2024-05-24;
 - Albert Einstein used email "instein@emap.tt" (company EMAP) between 2022-09-27 and 2022-09-27;
 - Albert Einstein used email "instein@luxoft.de" (company LUXOFT) between 2022-11-19 and 2022-11-21;
 - Albert Einstein used email "114356101+bakhirev@users.noreply.github.com" (github) between 2022-05-24 and 2022-05-24;

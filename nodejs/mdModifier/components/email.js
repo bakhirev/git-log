@@ -10,11 +10,13 @@ const EMAIL_TYPES = {
   7: 'unknown',
 };
 
-const SUMMARY = `A list of all email addresses and the periods during which they were used.\n`;
+const SUMMARY = `
+       # Email addresses
+       {br}{br}A list of all email addresses and the periods during which they were used.\n`;
 const TEXT = `- {author} used email "{email}" ({type}{company}) between {from} and {to};`;
 
 function modify(data) {
-  return SUMMARY + template(getItems(data))
+  return template().string(SUMMARY) + template(getItems(data))
     .formatter({
       type: (type) => EMAIL_TYPES[type] || type,
       company: (company) => {

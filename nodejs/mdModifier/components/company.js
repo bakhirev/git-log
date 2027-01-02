@@ -1,5 +1,7 @@
 const { template, formatDate, getItems } = require('../formatter');
 
+const SUMMARY = `# Information about companies{br}{br}`;
+
 const TEXT = `
           {index}) {company} provided {totalAuthors} employees from {from} to {to}
           ({totalDays} days on this project, {totalDaysWorked} days with commits).
@@ -13,7 +15,7 @@ function modify(data) {
     index: index + 1,
   }));
 
-  return template(items)
+  return template().string(SUMMARY) + template(items)
     .formatter({
       from: formatDate,
       to: formatDate,

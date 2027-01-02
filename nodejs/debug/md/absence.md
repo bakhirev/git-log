@@ -1,8 +1,6 @@
-## statisticsByCommits
-
-### absence
-
-Periods with a prolonged absence of commits. If less than 30 days, it may be a vacation. If more, it may be a transfer to another department.
+# Periods with a prolonged absence of commits. 
+ 
+If less than 30 days, it may be a vacation. If more, it may be a transfer to another department. 
 
 - Albert Einstein was absent for 14 days (from 2024-04-09 to 2024-04-25);
 - Maria Curie was absent for 8 days (from 2023-12-15 to 2023-12-25);

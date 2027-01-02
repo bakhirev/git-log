@@ -1,7 +1,9 @@
 const { template } = require('../formatter');
 
 const TEXT = `
-          This repository contains {commits} commits. They were made between {from} and {to}
+          # Common information about project
+          {br}
+          {br}This repository contains {commits} commits. They were made between {from} and {to}
           ({totalDaysWithCommits} days with commits, including {totalWeekendsDaysWithCommits} weekends).
           On average, {totalTaskInDay} tasks are worked on per day.
           Number of commits by day (from Monday to Sunday): {commitsByDay}.

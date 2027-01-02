@@ -58,11 +58,10 @@ function appendModule(files, fileName, section, title, markdown) {
   }
 
   if (file.lastSection !== section) {
-    file.parts.push('', `## ${section}`);
     file.lastSection = section;
   }
 
-  file.parts.push('', `### ${title}`, '', markdown);
+  file.parts.push('', markdown);
 }
 
 function collectCommitModules(commitsJson, files, outputFiles) {

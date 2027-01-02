@@ -1,9 +1,9 @@
 const { getListWithCount, template, formatDate, getItems } = require('../formatter');
 
 const SUMMARY = `
-          Information about employees
-          {br}{br}
-          For some metrics in parentheses after the value write the position of this employee relative
+          # Information about employees
+          {br}
+          {br}For some metrics in parentheses after the value write the position of this employee relative
           to other employees who made commits to this repository is indicated in parentheses.
           Two employees can take the same position if the values matches.
           Therefore, the total number of positions may be less than the number of employees.
