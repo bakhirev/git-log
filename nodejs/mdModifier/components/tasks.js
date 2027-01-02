@@ -3,8 +3,8 @@ const { template, getItems, formatDate, formatDateTime } = require('../formatter
 const TEXT = `
           {task} [{types}] [{scope}] - {description}.
           Has commits by: {authors} (from {firstCommit} to {lastCommit}).
-          Pull requests ids: {prIds}. Release ids: {releaseIds}.
-          Days: in backlog ({totalDaysInBacklog}), in worked ({totalDaysWorked}).
+          Pull request IDs: {prIds}. Release IDs: {releaseIds}.
+          Days: in backlog ({totalDaysInBacklog}), with commits ({totalDaysWorked}).
           Commits: {commits}.`;
 
 function modify(data) {

@@ -3,7 +3,7 @@ const { template, formatDate, getListWithCount, getItems } = require('../formatt
 const SUMMARY = `Scope of work (by feature).\n\n`;
 
 const TEXT = `
-          {scope} collected {commits} commits (from {firstCommit} to {lastCommit},
+          {scope} has {commits} commits (from {firstCommit} to {lastCommit},
           {totalDays} days, {totalDaysWorked} days with commits, {totalDaysWorkedByAuthor}
           author-days) across {totalTasks} tasks and {totalAuthors} authors. The estimated cost
           was \${cost}. Commit types: {types}. Companies: {companies}. Commits by author: {commitsByAuthor}.

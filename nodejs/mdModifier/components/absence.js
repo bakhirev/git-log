@@ -9,7 +9,7 @@ function modify(data) {
       to: (to) => to.timestamp,
     })
     .suffix()
-    .string('- {author} was absent for {duration} days (from {from} to {to});');
+    .string('- {author} had no commits for {duration} days (from {from} to {to});');
 }
 
 module.exports = modify;

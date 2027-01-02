@@ -3,8 +3,8 @@ const { template, formatDate, getItems } = require('../formatter');
 const TEXT = `
           {index}) {company} provided {totalAuthors} employees from {from} to {to}
           ({totalDays} days on this project, {totalDaysWorked} days with commits).
-          They closed {totalTasks} tasks. The average task size was {linesInTask} lines.
-          Current status company "{status}".
+          They worked on {totalTasks} tasks. The average task size was {linesInTask} lines.
+          Current status: "{status}".
           Details by employees: {br}{authors} Details by departments: {taskCodes}`;
 
 function modify(data) {

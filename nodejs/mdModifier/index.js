@@ -18,6 +18,7 @@ const modifyEmail = require('./components/email');
 const modifyQuality = require('./components/quality');
 const { toMarkdown } = require('./toMarkdown');
 const { OUTPUT_FILES } = require('./contents');
+const { addTableOfContents } = require('./tableOfContents');
 
 const COMMIT_COMPONENT_MODIFIERS = {
   author: modifyAuthor,
@@ -109,18 +110,8 @@ function collectFileModules(statisticsByFiles, files, outputFiles) {
   });
 }
 
-function joinFileParts(fileName, file) {
-  if (file.raw) {
-    return `${file.parts.join('\n').trim()}\n`;
-  }
-
-  const parts = [];
-  if (fileName === 'index.md') {
-    parts.push('# Assayo report');
-  }
-
-  parts.push(...file.parts);
-  return `${parts.join('\n').trim()}\n`;
+function joinFileParts(file) {
+  return `${file.parts.join('\n').trim()}\n`;
 }
 
 function modifyMd(statisticsByCommits, statisticsByFiles, outputFiles = OUTPUT_FILES) {
@@ -138,7 +129,7 @@ function modifyMd(statisticsByCommits, statisticsByFiles, outputFiles = OUTPUT_F
 
   const result = {};
   Object.keys(files).forEach((fileName) => {
-    result[fileName] = joinFileParts(fileName, files[fileName]);
+    result[fileName] = addTableOfContents(joinFileParts(files[fileName]));
   });
 
   return result;

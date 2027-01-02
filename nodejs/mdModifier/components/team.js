@@ -5,7 +5,7 @@ const TEXT = `
           ({totalDaysWithCommits} days with commits, including {totalWeekendsDaysWithCommits} weekends).
           On average, {totalTaskInDay} tasks are worked on per day.
           Number of commits by day (from Monday to Sunday): {commitsByDay}.
-          If a person consistently made commits to this repository, then we assume that he
+          If a person consistently made commits to this repository, then we assume that they
           worked on a permanent basis and received a fixed salary (and the payment on weekends was x2).
           If we take the average salary in this industry to be $3000, then taking into account the number
           of people and their schedule, we can estimate: the cost of the entire project (\${totalMoney}),

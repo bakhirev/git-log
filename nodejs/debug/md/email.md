@@ -1,6 +1,12 @@
-## statisticsByCommits
+# Assayo report
 
-### email
+## Contents
+- statisticsByCommits
+  - email
+
+### statisticsByCommits
+
+#### email
 
 A list of all email addresses and the periods during which they were used.
 - Albert Einstein used email "instein@emap.de" (company EMAP) between 2021-02-09 and 2024-05-24;

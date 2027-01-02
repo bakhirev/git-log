@@ -3,15 +3,15 @@ const { template, formatDate, formatMonth, getItems } = require('../formatter');
 const SUMMARY = `The commits are signed with task numbers. The task number prefix usually indicates the department (work group) that is responsible for this area of work. Thus, we can group the data by the task number prefix and obtain the following information about the departments.\n\n`;
 
 const DEPARTMENT = `
-          Task code "{taskCode}" collected {tasks} tasks from {from} to {to} ({totalDays} days,
+          Task code "{taskCode}" has {tasks} tasks from {from} to {to} ({totalDays} days,
           {totalDaysWorked} days with commits) with {totalAuthors} authors. The average task
           size was {linesInTask} lines. Status: {status}. Authors: {authors}. Details by months: {months}
           {br}{br}`;
 
 const AUTHOR_INFO = `{author}: {totalTasks} tasks, {totalDays} days (from {firstCommit} to {lastCommit})`;
 const MONTH_INFO = `
-    - {year}-{month} tasks {newTaskInMonth} new, {tasksFixedThisGroup} fixed, {tasksInBacklog} in backlog.
-    The possible number of people in department {allUsersInDepartment}.`;
+    - {year}-{month}: {newTaskInMonth} new tasks, {tasksFixedThisGroup} fixed, {tasksInBacklog} in backlog.
+    Estimated department size: {allUsersInDepartment} people.`;
 
 function modify(data) {
   return SUMMARY + template(getItems(data))

@@ -2,15 +2,15 @@ const { template } = require('../formatter');
 
 const SUMMARY = `
        For the heuristic to work well, commits must be signed in the “Conventional Commits” format.
-       The adherence coefficient for this practice for commits in this repository:
+       The adherence coefficient is commits with the field divided by regular commits:
           with task {withTask} commits ({taskShare}),
           with type {withType} commits ({typeShare}),
           with scope {withScope} commits ({scopeShare}).
        Reference values:
-          less than 0.5 is very poor (users do not fill in the data, the heuristic misses),
-          greater than 1 is very good (the heuristic works very accurately).
+          less than 0.5 is very poor (commit messages often omit the field, so the heuristic has little data),
+          greater than 1 is very good (the heuristic works very accurately). The value can exceed 1 because system commits are also counted in the numerator.
        Regular commits {regularCommits}. System commits {systemCommits}. By author:
-       {br}|| author || task || type || scope ||
+       {br}| author | task | type | scope |
        {br}| --- | --- | --- | --- |
        {br}{byAuthor}`;
 

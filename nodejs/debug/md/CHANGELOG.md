@@ -1,6 +1,195 @@
-# Change Log
+# Assayo report
 
-## [2.193.1] - 07.05.2024
+## Contents
+- Change Log
+  - [2.193.1] - 07.05.2024
+  - [2.192.3] - 22.04.2024
+  - [2.192.2] - 17.04.2024
+  - [2.193.0] - 24.04.2024
+  - [2.192.0] - 17.04.2024
+  - [2.191.1] - 08.04.2024
+  - [2.191.0] - 01.04.2024
+  - [2.190.2] - 21.03.2024
+  - [2.190.1] - 15.03.2024
+  - [2.190.0] - 14.03.2024
+  - [2.188.2] - 06.03.2024
+  - [2.189.0] - 07.03.2024
+  - [2.188.1] - 02.03.2024
+  - [2.188.0] - 29.02.2024
+  - [2.187.2] - 21.02.2024
+  - [2.185.0] - 30.01.2024
+  - [2.183.1] - 23.01.2024
+  - [2.184.0] - 26.01.2024
+  - [2.183.0] - 18.01.2024
+  - [2.182.1] - 15.01.2024
+  - [2.182.0] - 11.01.2024
+  - [2.181.0] - 13.12.2023
+  - [2.180.0] - 11.12.2023
+  - [2.179.1] - 11.12.2023
+  - [2.179.0] - 06.12.2023
+  - [2.177.0] - 27.11.2023
+  - [2.175.0] - 22.11.2023
+  - [2.172.1] - 10.11.2023
+  - [2.170.0] - 30.10.2023
+  - [2.162.0] - 11.10.2023
+  - [2.161.1] - 09.10.2023
+  - [2.135.1] - 31.07.2023
+  - [2.134.0] - 27.07.2023
+  - [2.129.1] - 19.07.2023
+  - [2.109.0] - 20.06.2023
+  - [2.95.0] - 19.05.2023
+  - [2.93] - 17.05.2023
+  - [2.92.1] - 17.05.2023
+  - [2.92.0] - 16.05.2023
+  - [2.91.0] - 15.05.2023
+  - [2.90.0] - 12.05.2023
+  - [2.89.0] - 12.05.2023
+  - [2.87.1] - 05.05.2023
+  - [2.88.0] - 10.05.2023
+  - [2.87.0] - 03.05.2023
+  - [2.86.0] - 02.05.2023
+  - [2.85.0] - 28.04.2023
+  - [2.83.0] - 25.04.2023
+  - [2.81.1] - 21.04.2023
+  - [2.78.0] - 13.04.2023
+  - [2.77.0] - 12.04.2023
+  - [2.76.0] - 11.04.2023
+  - [2.75.0] - 11.04.2023
+  - [2.75.0-candidate] - 10.04.2023
+  - [2.73.4] - 07.04.2023
+  - [2.74.0] - 04.04.2023
+  - [2.73.0] - 01.04.2023
+  - [2.72.0] - 31.03.2023
+  - [2.70.0] - 29.03.2023
+  - [2.69.0] - 28.03.2023
+  - [2.68.0] - 27.03.2023
+  - [2.67.0] - 24.03.2023
+  - [2.66.0] - 23.03.2023
+  - [2.65.0] - 22.03.2023
+  - [2.64.0] - 21.03.2023
+  - [2.62.1] - 21.03.2023
+  - [2.63.0] - 21.03.2023
+  - [2.62.0] - 20.03.2023
+  - [2.61.0] - 17.03.2023
+  - [2.60.0] - 13.03.2023
+  - [2.59.0] - 10.03.2023
+  - [2.58.0] - 09.03.2023
+  - [2.57.0] - 07.03.2023
+  - [2.56.0] - 06.03.2023
+  - [2.54.0] - 03.03.2023
+  - [2.53.0] - 02.03.2023
+  - [2.52.0] - 01.03.2023
+  - [2.51.0] - 28.02.2023
+  - [2.50.0] - 27.02.2023
+  - [2.48.1] - 22.02.2023
+  - [2.48.0] - 21.02.2023
+  - [2.47.0] - 20.02.2023
+  - [2.46.0] - 17.02.2023
+  - [2.45.0] - 16.02.2023
+  - [2.44.0] - 14.02.2023
+  - [2.43.0] - 13.02.2023
+  - [2.42.0] - 12.02.2023
+  - [2.41.0] - 11.02.2023
+  - [2.40.0] - 10.02.2023
+  - [2.39.0] - 09.02.2023
+  - [2.38.0] - 08.02.2023
+  - [2.36.0] - 06.02.2023
+  - [2.35.0] - 05.02.2023
+  - [2.34.0] - 03.02.2023
+  - [2.33.0] - 02.02.2023
+  - [2.32.0] - 01.02.2023
+  - [2.31.0] - 31.01.2023
+  - [2.30.0] - 30.01.2023
+  - [2.29.0] - 30.01.2023
+  - [2.28.0] - 30.01.2023
+  - [2.27.0] - 26.01.2023
+  - [2.26.0] - 26.01.2023
+  - [2.25.0] - 24.01.2023
+  - [2.23.1] - 23.01.2023
+  - [2.22.1] - 20.01.2023
+  - [2.22.0] - 20.01.2023
+  - [2.20.1] - 20.01.2023
+  - [2.21.0] - 19.01.2023
+  - [2.20.0] - 18.01.2023
+  - [2.19.15] - 17.01.2023
+  - [2.19.14] - 16.01.2023
+  - [2.19.12-without-8057] - 14.01.2023
+  - [2.19.12] - 16.01.2023
+  - [2.19.12-candidate] - 14.01.2023
+  - [2.19.11] - 13.01.2023
+  - [2.19.10] - 12.01.2023
+  - [2.19.9] - 12.01.2023
+  - [2.19.8] - 10.01.2023
+  - [2.19.5] - 06.01.2023
+  - [2.19.4-candidate] - 30.12.2022
+  - [2.19.4] - 30.12.2022
+  - [2.19.3] - 29.12.2022
+  - [2.19.2] - 28.12.2022
+  - [2.19.1] - 28.12.2022
+  - [2.19.0] - 28.12.2022
+  - [2.18.6] - 27.12.2022
+  - [2.18.5] - 26.12.2022
+  - [2.18.2] - 26.12.2022
+  - [2.18.1] - 23.12.2022
+  - [2.17.7] - 21.12.2022
+  - [2.18.0] - 22.12.2022
+  - [2.17.5] - 19.12.2022
+  - [2.17.4] - 19.12.2022
+  - [2.17.3] - 16.12.2022
+  - [2.17.2] - 15.12.2022
+  - [2.17.1] - 14.12.2022
+  - [2.16.6] - 08.12.2022
+  - [2.17.0] - 13.12.2022
+  - [2.16.5] - 07.12.2022
+  - [2.16.4] - 06.12.2022
+  - [2.16.3] - 05.12.2022
+  - [2.16.2] - 03.12.2022
+  - [2.16.1] - 01.12.2022
+  - [2.16.0] - 01.12.2022
+  - [2.15.7] - 28.11.2022
+  - [2.15.5] - 25.11.2022
+  - [2.15.4] - 22.11.2022
+  - [2.15.3] - 18.11.2022
+  - [2.15.2] - 18.11.2022
+  - [2.15.1] - 17.11.2022
+  - [2.15.0] - 15.11.2022
+  - [2.14.3] - 10.11.2022
+  - [2.14.1.02] - 03.11.2022
+  - [2.14.2] - 08.11.2022
+  - [2.14.0] - 29.10.2022
+  - [2.14.1] - 02.11.2022
+  - [2.13.3] - 27.10.2022
+  - [2.13.2] - 25.10.2022
+  - [2.13.1] - 21.10.2022
+  - [2.12.6] - 13.10.2022
+  - [2.12.4] - 07.10.2022
+  - [2.12.3] - 07.10.2022
+  - [2.12.2] - 03.10.2022
+  - [2.13.0] - 21.10.2022
+  - [2.12.1] - 29.09.2022
+  - [2.11.3] - 15.09.2022
+  - [2.11.1] - 13.09.2022
+  - [2.12.0] - 23.09.2022
+  - [2.11.0] - 09.09.2022
+  - [2.10.1] - 30.08.2022
+  - [2.9.1] - 25.08.2022
+  - [2.9.0] - 25.08.2022
+  - [2.8.0] - 02.08.2022
+  - [2.7.0] - 21.07.2022
+  - [2.6.0] - 03.06.2022
+  - [2.5.0] - 13.05.2022
+  - [2.4.0] - 29.03.2022
+  - [2.3.2] - 14.01.2022
+  - [2.3.1] - 16.12.2021
+  - [2.3.0] - 10.12.2021
+  - [2.2.0] - 11.11.2021
+  - [2.1.0] - 19.10.2021
+  - [2.0.0] - 21.09.2021
+  - [2] - 16.09.2021
+
+## Change Log
+
+### [2.193.1] - 07.05.2024
 
 - [TASK-6848] Change request Uuid in RoadMap, add set interval for stages and 6849 reload conflicts
 - [TASK-6826] Add condition for history push link
@@ -8,7 +197,7 @@
 - [JIRA-681] 
 - [TASK-6915] Remove height from hint container
 
-## [2.192.3] - 22.04.2024
+### [2.192.3] - 22.04.2024
 
 - [JIRA-811] Add LIST type in TV 01 table
 - [TASK-1022] 
@@ -17,18 +206,18 @@
 - [TASK-6860] Link for acknowledgement
 - [TASK-6854] Add multiple false for files, add condition for source Ip, dependency for TV478
 
-## [2.192.2] - 17.04.2024
+### [2.192.2] - 17.04.2024
 
 - [TASK-6645] Add fack for hide field description and disabled request
 - [TASK-6836] Dependency for card 478, correct display gso, replace comma for value card
 
-## [2.193.0] - 24.04.2024
+### [2.193.0] - 24.04.2024
 
 - [TASK-6836] Dependency for card 478, correct display gso, replace comma for value card
 - [JIRA-1014] Show UZ in ZAI from Search, add orgUnit logic for TV 01, add disable for LIST
 - [JIRA-1022] Add auto load for Reports, add auto load for report
 
-## [2.192.0] - 17.04.2024
+### [2.192.0] - 17.04.2024
 
 - [TASK-6734] Add condition secretChecbox and commercialChecbox, add condition only pfr
 - [TASK-980] Add empty orgUnit in ZAI roles, merge with release
@@ -42,7 +231,7 @@
 - [TASK-6499] Add condition for check conflicts TypeNip, add condition for check conflicts TypeNip new
 - [JIRA-980] Empty orgUnits for change ZAI Dapp
 
-## [2.191.1] - 08.04.2024
+### [2.191.1] - 08.04.2024
 
 - [TASK-6270] Replace service URL
 - [TASK-6400] Add request for button TypeNip and add link for TypeNip meta info, shite display
@@ -64,7 +253,7 @@
 - [TASK-6657] 
 - [TASK-6642] Remove style scrollbar
 
-## [2.191.0] - 01.04.2024
+### [2.191.0] - 01.04.2024
 
 - [JIRA-1033] Show easup panel for support
 - [TASK-6401] Add block number for modal
@@ -77,14 +266,14 @@
 - [TASK-6275] Add text aria and add help for sideBar, connect with backend, add empty array, disabled button, update login instruction
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 
-## [2.190.2] - 21.03.2024
+### [2.190.2] - 21.03.2024
 
 - [TASK-6536] Add condition for help
 - [TASK-6561] Condition for buttons and options
 - [JIRA-1023] Change role view in TypeNip
 - [JIRA-894] Add master checkbox for roles
 
-## [2.190.1] - 15.03.2024
+### [2.190.1] - 15.03.2024
 
 - [JIRA-272] 
 - [JIRA-933] 
@@ -94,19 +283,19 @@
 - [TASK-709] Add dictionary page
 - [TASK-6545] Return only one step
 
-## [2.190.0] - 14.03.2024
+### [2.190.0] - 14.03.2024
 
 - [TASK-6398] Add condition for notes prop
 - [JIRA-411] 
 - [JIRA-933] 
 - [JIRA-806] 
 
-## [2.188.2] - 06.03.2024
+### [2.188.2] - 06.03.2024
 
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [TASK-928] Set default content type
 
-## [2.189.0] - 07.03.2024
+### [2.189.0] - 07.03.2024
 
 - [TASK-6341] Dependent select values, pull branch
 - [TASK-831] Replace request method for personal
@@ -114,12 +303,12 @@
 - [JIRA-844] 
 - [TASK-906] Hide tech UZ
 
-## [2.188.1] - 02.03.2024
+### [2.188.1] - 02.03.2024
 
 - [JIRA-900] 
 - [TASK-6437] Remove validation ZAI, validation UZ for ZAI TRACKER and File
 
-## [2.188.0] - 29.02.2024
+### [2.188.0] - 29.02.2024
 
 - [TASK-6313] Add new modal in 78 request, add formatted state for old role and add fakeloader for old role, add condition for loader for old value, merge with 0000 KII for test, formatted options for old roles, add condition for map value, add catch for save KII, disabled button
 - [TASK-702] Check UZ for copy access ZAI
@@ -134,7 +323,7 @@
 - [TASK-905] Change date
 - [TASK-680] Add multiple value for TypeNip
 
-## [2.187.2] - 21.02.2024
+### [2.187.2] - 21.02.2024
 
 - [TASK-6062] RoleGroups widget reset values for same group fields if not multiple, JsonSchemaForm connected FieldDependencies, AuthSchema hide new roles for KII if access is deleting, JsonSchemaForm RoleGroups reset values also for dependVisible toggles, JsonSchemaForm renderWidget.tsx another way to handle "disabled", Form fix propertyNames warning, AccessGroups fix Hint open padding
 - [JIRA-631] 
@@ -182,7 +371,7 @@
 - [TASK-795] Remove auto ser for KII
 - [TASK-835] Remove incorrect symbols for 701 TV
 
-## [2.185.0] - 30.01.2024
+### [2.185.0] - 30.01.2024
 
 - [TASK-6037] Validation in DZO TV not work
 - [JIRA-580] 
@@ -201,11 +390,11 @@
 - [TASK-626] Add block for TV01
 - [JIRA-631] 
 
-## [2.183.1] - 23.01.2024
+### [2.183.1] - 23.01.2024
 
 - [TASK-612] Load file in 1196
 
-## [2.184.0] - 26.01.2024
+### [2.184.0] - 26.01.2024
 
 - [TASK-6011] Remove user info drom ZAI, main/template/roadmap, merge with release, style TRACKER, change color, change background, style for unit value
 - [TASK-5685] Resolve conflict in master merge with release 2.180
@@ -217,7 +406,7 @@
 - [TASK-562] Approve process, add page component, errors in group by type, dependency, add cant create copy text, add cant create copy, add AB test, merge with release, add A/B test, merge with new KII, add ab test for KII
 - [TASK-222] Rename parent in and update favorite api, add auto approve for roles, add transale for ban secret, merge with release
 
-## [2.183.0] - 18.01.2024
+### [2.183.0] - 18.01.2024
 
 - [TASK-5937] Change request for tree, add condition for forData security tv, formData security tv head office, form data
 - [JIRA-547] 
@@ -230,7 +419,7 @@
 - [TASK-4935] Add fake request for can edit template, resolve conflict, update request edit reason
 - [JIRA-504] 
 
-## [2.182.1] - 15.01.2024
+### [2.182.1] - 15.01.2024
 
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [JIRA-362] 
@@ -254,7 +443,7 @@
 - [TASK-5932] Add RoleGroups widget for new json schema
 - [TASK-5937] Change request for tree, add condition for forData security tv, formData security tv head office, form data
 
-## [2.182.0] - 11.01.2024
+### [2.182.0] - 11.01.2024
 
 - [TASK-401] Update URL when page was reload
 - [TASK-416] Dont show diff for first version because already 404
@@ -276,7 +465,7 @@
 - [TASK-445] Add custom select items, select all for dictionary in KII work only first page, add support KII
 - [TASK-5602] Catalogue categories redesign
 
-## [2.181.0] - 13.12.2023
+### [2.181.0] - 13.12.2023
 
 - [TASK-317] Replace text in modal for deleted roles and many templates, replace role list in modal
 - [TASK-5006] Add new design info users
@@ -284,12 +473,12 @@
 - [TASK-5604] Add new design TRACKER for treatments
 - [TASK-4713] Add style as TRACKER for widgets
 
-## [2.180.0] - 11.12.2023
+### [2.180.0] - 11.12.2023
 
 - [TASK-5722] Cant create KII request for remove roles
 - [TASK-5685] Resolve conflict in master merge with release 2.180
 
-## [2.179.1] - 11.12.2023
+### [2.179.1] - 11.12.2023
 
 - [TASK-5569] Check for "blockedComment" for a recipient field while copying 478 request
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
@@ -304,7 +493,7 @@
 - [TASK-223] Remove RUN and COPY for accelerating building project, rename content in and id number in mock, speed up docker file, remove ids, auth error, add disabled for 701 and 7012, merge with release, add disabled for tv user
 - [TASK-5682] ModalWindow "dimension" prop handling, builder OrgUnitAdd.tsx remove "xl" size for the modal
 
-## [2.179.0] - 06.12.2023
+### [2.179.0] - 06.12.2023
 
 - [TASK-5445] Hide additional approvers, add validate additional approvers
 - [TASK-5412] Can edit template
@@ -327,7 +516,7 @@
 - [TASK-297] Get packages from Nexus, merge with new reports, add new report for AO, add new reporst by sppa, add new report AO, new requests
 - [JIRA-45] 
 
-## [2.177.0] - 27.11.2023
+### [2.177.0] - 27.11.2023
 
 - [TASK-5382] Change logic for table column width, ASUOR hasnt tree dictionary
 - [TASK-201] Refactor Form and add windgets in JSONSchema, add external API for JSONSchema, add store in JSONSchema, add roles and small bugs in AccessRequest, cant create 7012 TV
@@ -346,7 +535,7 @@
 - [TASK-43] Add copy button for ZAI, add copy for ZAI, add copy ZAI, merge with release
 - [TASK-4967] Double templates in profile, merge with release
 
-## [2.175.0] - 22.11.2023
+### [2.175.0] - 22.11.2023
 
 - [TASK-5241] FormatedDynamicFields process array and object for ruleValue, formatedDynamicFields, Card process array and object for ruleValue, card delete rudiment
 - [TASK-4614] Rename project
@@ -370,7 +559,7 @@
 - [TASK-181] Remove validation for status Adjustment
 - [TASK-5382] Change logic for table column width, ASUOR hasnt tree dictionary
 
-## [2.172.1] - 10.11.2023
+### [2.172.1] - 10.11.2023
 
 - [TASK-3218] Add two columns for mse modal, add button swap and filter right field, style, add two columns modal mse new, add two columns modal in mse, merge with 2.119, add two colums modal mse, add two colums modal mse new, width selects, card display field, style for mse card field, display field of card, dependency card 478, resolve conflict, help text, merge with release
 - [TASK-4872] Show info about unit 4280, 7086
@@ -386,7 +575,7 @@
 - [TASK-4988] Rename TSR service, rename services
 - [TASK-5241] FormatedDynamicFields process array and object for ruleValue, formatedDynamicFields, Card process array and object for ruleValue, card delete rudiment
 
-## [2.170.0] - 30.10.2023
+### [2.170.0] - 30.10.2023
 
 - [TASK-4560] Show meta info
 - [TASK-3915] Add roudmap in template, add text route in template, add link in template, fix empowerments and add subHeader for template, delete state empowermentid, change table view in 900, merge with 2.157
@@ -432,11 +621,11 @@
 - [TASK-4367] Add new filter for users, add new filters for user in 1207, add new filter for user in 1207
 - [TASK-4402] Move endpoints, move endpoint, merge with release
 
-## [2.162.0] - 11.10.2023
+### [2.162.0] - 11.10.2023
 
 - [TASK-3232] Ed maximum height of the rules with the long name, disabled button request approval
 
-## [2.161.1] - 09.10.2023
+### [2.161.1] - 09.10.2023
 
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [TASK-3874] Add rolw view for disabled
@@ -515,7 +704,7 @@
 - [TASK-4222] Add new TV for request KII, merge with TV for Builder, add new TV for builder, merge with release
 - [TASK-4554] Change search for template
 
-## [2.135.1] - 31.07.2023
+### [2.135.1] - 31.07.2023
 
 - [TASK-3864] Change view code column, add default value for istvSecrecy
 - [TASK-3362] Change filter in search
@@ -526,7 +715,7 @@
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [TASK-3865] Add editor
 
-## [2.134.0] - 27.07.2023
+### [2.134.0] - 27.07.2023
 
 - [TASK-3790] Show secrecy tv icon for TypeNip
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
@@ -539,7 +728,7 @@
 - [TASK-3856] Show link on NDA
 - [TASK-3854] Donw show null for Bunk secret
 
-## [2.129.1] - 19.07.2023
+### [2.129.1] - 19.07.2023
 
 - [TASK-3413] Can select blocked users, add prop for request reports display name commit, add prop for user filter
 - [TASK-3299] Corrected text with link in the Help component, return stream in org unit, return stream in orgUnit, remove formattedTypes, same commit add formattedTypes, resolve conflict, remove formatted types, remove hacks
@@ -579,7 +768,7 @@
 - [TASK-3212] Add new additional request 300, add 300 additional
 - [TASK-3547] Add multiple values for orgUnit filter, add is tv secrecy, add is tv secrency, add boolean is tv secrecy
 
-## [2.109.0] - 20.06.2023
+### [2.109.0] - 20.06.2023
 
 - [TASK-2172] Remove link from text, return link for IE, return link on IE
 - [TASK-2889] Cant add new employes, window size in 900, change rules for create employees, add correct uuid in company
@@ -638,36 +827,36 @@
 - [TASK-3428] Add new columns, add prop for request reports display name
 - [TASK-3299] Corrected text with link in the Help component, return stream in org unit, return stream in orgUnit, remove formattedTypes, same commit add formattedTypes, resolve conflict, remove formatted types, remove hacks
 
-## [2.95.0] - 19.05.2023
+### [2.95.0] - 19.05.2023
 
 - [TASK-2974] Block only reable inputs in ZAI
 
-## [2.93] - 17.05.2023
+### [2.93] - 17.05.2023
 
 - [TRACKER-2211] Remove hack for manager IT in road map
 
-## [2.92.1] - 17.05.2023
+### [2.92.1] - 17.05.2023
 
 - [TASK-3027] Show add button and create form in builder
 
-## [2.92.0] - 16.05.2023
+### [2.92.0] - 16.05.2023
 
 - [TASK-2991] Add limit for selected roles
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [TASK-2746] Add interface to Main TypeNip page, add interface to Profile page, add new roles, show page for analyst, merge reposts with roles, hidden button for role analyst vendors page, show for DVA auditor, show item in sidebar menu, hiden actions button from TypeNip build, disabled button disabled checkbox and move buttons, change role, filter required
 - [TASK-1579] Show button add role
 
-## [2.91.0] - 15.05.2023
+### [2.91.0] - 15.05.2023
 
 - [TASK-2815] Add value for dDARPArtmentOwner ZAI change
 - [TRACKER-2730] Add blocked by upn, can edit
 
-## [2.90.0] - 12.05.2023
+### [2.90.0] - 12.05.2023
 
 - [TASK-2812] Add master checkbox for select, master checkbox, isselect all items
 - [TASK-2741] Add table, add some property, merge with master, conflict, add page table, resolve conflict, add table template constructor and add button for select, bug, clean code, name, ing icon table and view page, resolve tvTaskId, ing, merge master, return old code in page != Builder, slow role select, show role select
 
-## [2.89.0] - 12.05.2023
+### [2.89.0] - 12.05.2023
 
 - [TASK-2907] Add org unit type in change ZAI
 - [TASK-2938] Hide button for company
@@ -677,18 +866,18 @@
 - [TASK-2884] Validate for adjustment
 - [TASK-2443] Add istvEmpl checking
 
-## [2.87.1] - 05.05.2023
+### [2.87.1] - 05.05.2023
 
 - [TRACKER-2795] Add orgUnitType in Roles, add orgUnit type in Roles
 - [TASK-2916] Height modal window
 - [TASK-2898] Replace text
 
-## [2.88.0] - 10.05.2023
+### [2.88.0] - 10.05.2023
 
 - [TASK-2897] Add block for NPONY
 - [TASK-6593] Remove pagination hack, remove count request
 
-## [2.87.0] - 03.05.2023
+### [2.87.0] - 03.05.2023
 
 - [TASK-2869] Change validation, add scroll for modal, add MOBX update for modal
 - [TASK-2668] Add validation for 478, remove validation for 478, rename property in message for 478
@@ -696,7 +885,7 @@
 - [TRACKER-2857] Show 478 mse name if waiting stage
 - [TASK-6693] Return count cache, hide targetIp and outputIp, add condition for rule, hide Ip
 
-## [2.86.0] - 02.05.2023
+### [2.86.0] - 02.05.2023
 
 - [TRACKER-2837] Hide 478 IP
 - [TASK-2849] Show user account
@@ -707,7 +896,7 @@
 - [TASK-2668] Add validation for 478, remove validation for 478, rename property in message for 478
 - [TASK-2045] Text havent BR
 
-## [2.85.0] - 28.04.2023
+### [2.85.0] - 28.04.2023
 
 - [TRACKER-2257] 
 - [TRACKER-2080] Show correct user info
@@ -717,7 +906,7 @@
 - [TASK-10048] Incorrect ID for workers, cant show phone error, remove marginTop for SideBar, add status for vendor, update URL for displayed, call action not work for employer, update ids for vendors, remove marginTop for sidebar, return Edit button
 - [TASK-2831] White screen
 
-## [2.83.0] - 25.04.2023
+### [2.83.0] - 25.04.2023
 
 - [TRACKER-2214] Add ModalSideBar
 - [TASK-10069] Add user info
@@ -725,7 +914,7 @@
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [TASK-9987] Add hack for 900, correct display field update new, correct display copy 2, AdditionalServices page force rerender for 1207, force rerender for 1207 get property name dynamically
 
-## [2.81.1] - 21.04.2023
+### [2.81.1] - 21.04.2023
 
 - [TASK-10045] Builder roles show button condition, return is edit for 433
 - [TASK-10054] Add recipient info, request 900 put user info from recipient, add in 900 recipient info
@@ -756,7 +945,7 @@
 - [TASK-10186] Add hastvApprover
 - [TRACKER-2762] Cant send template
 
-## [2.78.0] - 13.04.2023
+### [2.78.0] - 13.04.2023
 
 - [TASK-10149] Cant add Role
 - [TASK-9984] Name template warning
@@ -769,7 +958,7 @@
 - [TASK-10054] Add recipient info, request 900 put user info from recipient, add in 900 recipient info
 - [TASK-10045] Builder roles show button condition, return is edit for 433
 
-## [2.77.0] - 12.04.2023
+### [2.77.0] - 12.04.2023
 
 - [TASK-9891] Add block user in additional, disable blocked users within selects
 - [TASK-10014] Add recipient user for copied request, add recipient user for copied request update
@@ -789,11 +978,11 @@
 - [TASK-10011] Add getAsuorUnits for getbyid, add asuor units for request
 - [TASK-10149] Cant add Role
 
-## [2.76.0] - 11.04.2023
+### [2.76.0] - 11.04.2023
 
 - [TASK-9798] Add select for reposts page
 
-## [2.75.0] - 11.04.2023
+### [2.75.0] - 11.04.2023
 
 - [TASK-9920] All Requests 900 filter improvement, reconciliations 900 employee in request filter
 - [TASK-9789] Add buttons for Draft
@@ -814,12 +1003,12 @@
 - [TASK-9998] Change request type for ZAI
 - [TASK-9726] Add new report, add new reports, add new template view
 
-## [2.75.0-candidate] - 10.04.2023
+### [2.75.0-candidate] - 10.04.2023
 
 - [TASK-9703] Add new message for validation, change link text, add message for validation
 - [TASK-9898] Change bug report api, change selected roles
 
-## [2.73.4] - 07.04.2023
+### [2.73.4] - 07.04.2023
 
 - [TASK-9789] Add buttons for Draft
 - [TASK-8313] Add JsonSchemaForm builder, add JsonSchemaForm page /newjsonschema, merge with release, rename property in rules, JsonSchemaForm merge with release, change URL for Additional
@@ -849,12 +1038,12 @@
 - [TASK-10058] Add time zone offset
 - [TASK-9961] Dependency pre for 1205, dependency pre field, add hack for dependency pre dynamic fields, resolve conflict, show pre in 1205
 
-## [2.74.0] - 04.04.2023
+### [2.74.0] - 04.04.2023
 
 - [TASK-9909] Change padding for scroll
 - [TASK-9357] Change format for abac, merge with release, add risNumber
 
-## [2.73.0] - 01.04.2023
+### [2.73.0] - 01.04.2023
 
 - [TASK-9898] Change bug report api, change selected roles
 - [TASK-9957] Change filter for reconciliations
@@ -865,7 +1054,7 @@
 - [TASK-6556] ZAI create request DAPP check for selected dDARPArtmentOwner, hacksForDAPP always cast the path to string, TemplateZAI Roles reset selected roles if there is wrong dDARPArtmentOwner
 - [TASK-7545] ZAI create/edit check roles for pairs
 
-## [2.72.0] - 31.03.2023
+### [2.72.0] - 31.03.2023
 
 - [TASK-9926] Add condition for form
 - [TASK-9866] Change link on road map
@@ -879,7 +1068,7 @@
 - [TASK-9798] Add select for reposts page
 - [TASK-9898] Change bug report api, change selected roles
 
-## [2.70.0] - 29.03.2023
+### [2.70.0] - 29.03.2023
 
 - [TASK-9782] Pages/Template add hack for 164273, hack for 164273 set null to jsonScheme, pages/Template set null to jsonScheme for role groups, merge with release, remove files
 - [TASK-9791] Add request validation
@@ -889,7 +1078,7 @@
 - [TASK-9870] Show full name within employee breadcrumbs, add empty fields
 - [TASK-9868] Api/request canSenRequest set code as undefined
 
-## [2.69.0] - 28.03.2023
+### [2.69.0] - 28.03.2023
 
 - [TASK-9830] Hide button for PONY, can approve PONY
 - [TASK-9141] Added new checkbox widget, fix style
@@ -898,7 +1087,7 @@
 - [TASK-9771] Another way to get dictionaries, delete getAllDictionaries method, use only getSystemDictionaries, builder AddAttribute set existedDictionaryId on existedDictionary change, change URL for Dictionary, change URL for dictionary
 - [TASK-9782] Pages/Template add hack for 164273, hack for 164273 set null to jsonScheme, pages/Template set null to jsonScheme for role groups, merge with release, remove files
 
-## [2.68.0] - 27.03.2023
+### [2.68.0] - 27.03.2023
 
 - [TASK-9727] Disabled radio in template
 - [TASK-9813] Buttons display on center
@@ -907,7 +1096,7 @@
 - [TASK-9830] Hide button for PONY, can approve PONY
 - [TASK-9796] Role for edit template
 
-## [2.67.0] - 24.03.2023
+### [2.67.0] - 24.03.2023
 
 - [TASK-9771] Another way to get dictionaries, delete getAllDictionaries method, use only getSystemDictionaries, builder AddAttribute set existedDictionaryId on existedDictionary change, change URL for Dictionary, change URL for dictionary
 - [TASK-9719] Add id for name role, id formatted name, add reference for name
@@ -917,7 +1106,7 @@
 - [TASK-9615] Add column in report 478
 - [TASK-5297] Add style for Table component, style, add styles for pagination and control panel, change style for table, change style 2, merge with release, hide scroll in table
 
-## [2.66.0] - 23.03.2023
+### [2.66.0] - 23.03.2023
 
 - [TASK-9697] Remove gap for value input, cant add gap for input
 - [TASK-9722] Remove blur for Scroll
@@ -928,7 +1117,7 @@
 - [TASK-9683] Add banner for PSI, release condidate
 - [TASK-9779] Last page in notifications
 
-## [2.65.0] - 22.03.2023
+### [2.65.0] - 22.03.2023
 
 - [TASK-9682] Select show description for ValueList, ZAI TFR description for Request, HelpIcon displaying
 - [TASK-5297] Add style for Table component, style, add styles for pagination and control panel, change style for table, change style 2, merge with release, hide scroll in table
@@ -939,10 +1128,10 @@
 - [TASK-9698] UseFormChange update new fields only if there are new fields to prevent the updating old fields with default values, useFormChange revert the setting new fields logic; defaultValue check for '' current value before set the default, Input another way to get current errorMessage; hackForDZO removeError on getMinCodeDZO
 - [TASK-9716] Removed the link to the "wifi access" under the template search, improve tooltip under Search
 
-## [2.64.0] - 21.03.2023
+### [2.64.0] - 21.03.2023
 
 
-## [2.62.1] - 21.03.2023
+### [2.62.1] - 21.03.2023
 
 - [TASK-9697] Remove gap for value input, cant add gap for input
 - [TASK-9341] Change message for 703, updateTargetFieldsValue set the whole content for CHECKBOXGROUP
@@ -950,7 +1139,7 @@
 - [TASK-9698] UseFormChange update new fields only if there are new fields to prevent the updating old fields with default values, useFormChange revert the setting new fields logic; defaultValue check for '' current value before set the default, Input another way to get current errorMessage; hackForDZO removeError on getMinCodeDZO
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 
-## [2.63.0] - 21.03.2023
+### [2.63.0] - 21.03.2023
 
 - [TASK-9683] Add banner for PSI, release condidate
 - [TASK-9391] Add checkbox for Vendor, add hacks for DZO
@@ -960,7 +1149,7 @@
 - [TASK-9682] Select show description for ValueList, ZAI TFR description for Request, HelpIcon displaying
 - [TASK-6953] Change logic for search
 
-## [2.62.0] - 20.03.2023
+### [2.62.0] - 20.03.2023
 
 - [TASK-6832] Add padding for Hint
 - [TASK-8884] Show correct text in roadmap
@@ -975,14 +1164,14 @@
 - [TASK-9391] Add checkbox for Vendor, add hacks for DZO
 - [TASK-9641] PageWrapper move styles to css modules, stylelintrc.json remove plugin/stylelintforceselectornameprefix
 
-## [2.61.0] - 17.03.2023
+### [2.61.0] - 17.03.2023
 
 - [TASK-9588] Button abac create
 - [TASK-9591] Remove All groups
 - [TASK-9418] Convert ZAI roles, return old URL
 - [TASK-9529] Cant reject employees
 
-## [2.60.0] - 13.03.2023
+### [2.60.0] - 13.03.2023
 
 - [TASK-9275] Add filters for ZAI within all requests page
 - [TASK-9450] Add depend rules for TFR
@@ -993,7 +1182,7 @@
 - [TASK-9481] Change rules for 433
 - [TASK-9273] Add ZAI in TypeNip, merge with release, Add ZAI in TypeNip
 
-## [2.59.0] - 10.03.2023
+### [2.59.0] - 10.03.2023
 
 - [TASK-9445] Hide required symbol
 - [TASK-9485] Show roles for AddRemove ZAI
@@ -1001,7 +1190,7 @@
 - [TASK-9500] Can edit template UVHD, fix correct upn
 - [TASK-9522] Page isLoading more time
 
-## [2.58.0] - 09.03.2023
+### [2.58.0] - 09.03.2023
 
 - [TASK-9486] Incorrect type on small card for KII and ZAI
 - [TASK-9452] Add help text in ZAI request, show help text
@@ -1013,7 +1202,7 @@
 - [TASK-9414] Show company name in Select, remove 9244
 - [TASK-9445] Hide required symbol
 
-## [2.57.0] - 07.03.2023
+### [2.57.0] - 07.03.2023
 
 - [TASK-9430] Remove validation for Reject
 - [TASK-6829] AdditionalServicesRequest show header for 701 while status is APPROVAL, add filter by ZAI all request and reconciliations
@@ -1026,7 +1215,7 @@
 - [TASK-9275] Add filters for ZAI within all requests page
 - [TASK-9442] Add text for warning request, link
 
-## [2.56.0] - 06.03.2023
+### [2.56.0] - 06.03.2023
 
 - [TASK-9395] Template show another modal message when change role
 - [TASK-9413] Add user edit template sap, fix register edit upn
@@ -1035,7 +1224,7 @@
 - [TASK-8416] Show ZAIPath within ZAI change request, remove debug, merge with release
 - [TASK-9166] Add confirm for create Version, add confirm for update template
 
-## [2.54.0] - 03.03.2023
+### [2.54.0] - 03.03.2023
 
 - [TASK-9378] Remove buttons for ZAI
 - [TASK-9392] Add uuid for abac
@@ -1045,10 +1234,10 @@
 - [TASK-5297] Add style for Table component, style, add styles for pagination and control panel, change style for table, change style 2, merge with release, hide scroll in table
 - [TASK-9429] Change link on road map for error
 
-## [2.53.0] - 02.03.2023
+### [2.53.0] - 02.03.2023
 
 
-## [2.52.0] - 01.03.2023
+### [2.52.0] - 01.03.2023
 
 - [TASK-7729] Add fake loader for search ZAI
 - [TASK-8904] Disabled button update template and add title for it
@@ -1064,15 +1253,15 @@
 - [TASK-6632] Add params for abac, cant save edit abac attribute, merge with release, add has role for admin for TypeNip
 - [TASK-9704] Show additional info about assignee user within RequestStatus
 
-## [2.51.0] - 28.02.2023
+### [2.51.0] - 28.02.2023
 
 - [TASK-9096] Hide button for 478
 
-## [2.50.0] - 27.02.2023
+### [2.50.0] - 27.02.2023
 
 - [TASK-8918] Remove auto check for roles, Role must be not checked for change ZAI
 
-## [2.48.1] - 22.02.2023
+### [2.48.1] - 22.02.2023
 
 - [TASK-5777] Add FilterChips snippet, Merge branch 'ure/TASK8311Redesignofsmallcards' into ure/addsnippetfilterchips, refactor + add reset filter title, add snippet filter chips
 - [TASK-6840] Add vendor card in notification
@@ -1080,7 +1269,7 @@
 - [TASK-9002] Add validation for phone, add validation for user name and company, add validation for name and phone
 - [TASK-9280] Add position button panel
 
-## [2.48.0] - 21.02.2023
+### [2.48.0] - 21.02.2023
 
 - [TASK-9063] Added blue background color for the expanded template catalog, return old url
 - [TASK-8950] Remove hack for employee in 557, megre with release
@@ -1092,7 +1281,7 @@
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [TASK-9231] Turn off validation for 532
 
-## [2.47.0] - 20.02.2023
+### [2.47.0] - 20.02.2023
 
 - [TASK-7533] Change filters for 1206
 - [TASK-9122] Add information about org unit
@@ -1100,7 +1289,7 @@
 - [TASK-9104] Add validation for INN
 - [TASK-9078] Master checkbox
 
-## [2.46.0] - 17.02.2023
+### [2.46.0] - 17.02.2023
 
 - [TASK-7329] Change color for primary buttons
 - [TASK-8767] Fix to back only icon and save prev url
@@ -1115,7 +1304,7 @@
 - [TASK-8923] Add new data type for validation
 - [TASK-9183] Hide notification, add dependence for useEffect empowermentsStore, return show prevent modal
 
-## [2.45.0] - 16.02.2023
+### [2.45.0] - 16.02.2023
 
 - [TASK-8976] Disabled button if state not the same initial state
 - [TASK-8964] New json schema add other widgets
@@ -1123,7 +1312,7 @@
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 - [TASK-9121] Remove requests for 557
 
-## [2.44.0] - 14.02.2023
+### [2.44.0] - 14.02.2023
 
 - [TASK-9060] Add empty placeholder
 - [TASK-9052] Add validation for UZ property
@@ -1131,18 +1320,18 @@
 - [TASK-8789] Change style for backing of modal, remove black gap for roles, change style for windows
 - [TASK-9066] Change design for FAQ
 
-## [2.43.0] - 13.02.2023
+### [2.43.0] - 13.02.2023
 
 - [TASK-9050] Add ZAI type for checking by name, remove URL for check name, add ZAI type for check by name2
 - [TASK-9052] Add validation for UZ property
 - [TASK-9049] Change request in vendors for find boss
 
-## [2.42.0] - 12.02.2023
+### [2.42.0] - 12.02.2023
 
 - [TASK-9021] Return buttons for approve
 - [TASK-9050] Add ZAI type for checking by name, remove URL for check name, add ZAI type for check by name2
 
-## [2.41.0] - 11.02.2023
+### [2.41.0] - 11.02.2023
 
 - [TASK-8987] Position button in vendors page, change style for buttons
 - [TASK-8971] Displaying 'not found' component in the template builder when there are no rules and no possibility to add them
@@ -1152,7 +1341,7 @@
 - [TASK-8789] Change style for backing of modal, remove black gap for roles, change style for windows
 - [TASK-9031] Show correct login in ZAI
 
-## [2.40.0] - 10.02.2023
+### [2.40.0] - 10.02.2023
 
 - [TASK-8916] Add edit orgUnit
 - [TASK-8397] Added undefined check in ZAI search
@@ -1163,7 +1352,7 @@
 - [TASK-8985] OrgUnit value dont set in store
 - [TASK-6073] Validatetemplateempowermentsfrom
 
-## [2.39.0] - 09.02.2023
+### [2.39.0] - 09.02.2023
 
 - [TASK-8909] Add file load for dependency in 1206
 - [TASK-8799] Add APROVEDCOMMENT button, add iconts to request's buttons, merge with release, approve modal improvements, copy wifi request selected 2 roles
@@ -1173,7 +1362,7 @@
 - [TASK-8945] Widgets Table correct rownumber after copy
 - [TASK-9008] Add link for external emploeeys
 
-## [2.38.0] - 08.02.2023
+### [2.38.0] - 08.02.2023
 
 - [TASK-8481] ZAI type for change request
 - [TASK-8881] Change text fow madal
@@ -1182,11 +1371,11 @@
 - [TASK-8857] Add converter for aditional service
 - [TASK-7533] Change filters for 1206
 
-## [2.36.0] - 06.02.2023
+### [2.36.0] - 06.02.2023
 
 - [TASK-8899] Remove filter for improved button
 
-## [2.35.0] - 05.02.2023
+### [2.35.0] - 05.02.2023
 
 - [TASK-8849] Show toast with error for next user
 - [TASK-7533] Change filters for 1206
@@ -1199,7 +1388,7 @@
 - [TASK-8308] Add TS for Vendors, return setupProxy
 - [TASK-8847] Add ZAI id for validation short name, add ZAI for short name, add ZAI id for short name
 
-## [2.34.0] - 03.02.2023
+### [2.34.0] - 03.02.2023
 
 - [TASK-8790] IsClosed for ZAI accessrequest
 - [TASK-8746] Remove hack for betta group, return isbettaGroup, remove isbettaGroup
@@ -1212,7 +1401,7 @@
 - [TASK-6086] Removed fields from the template builder that are not needed for EXTRASERVICE type, add, add save template with EXTRASERVICE type, approval of templates at Owner of IR
 - [TASK-8847] Add ZAI id for validation short name, add ZAI for short name, add ZAI id for short name
 
-## [2.33.0] - 02.02.2023
+### [2.33.0] - 02.02.2023
 
 - [TASK-8400] Double values in select ZAI
 - [TASK-8658] Not to load expertise for an additional service 'Firing an employee of an external company', merge with release, hide title on full card for request on remove employee
@@ -1220,7 +1409,7 @@
 - [TASK-8803] All user can edit dDARPArtaments
 - [TASK-8763] Add print button for 900, add print page, show print button in 900
 
-## [2.32.0] - 01.02.2023
+### [2.32.0] - 01.02.2023
 
 - [TASK-8765] Add text area for test component
 - [TASK-8721] Change load value for table in 1206
@@ -1232,7 +1421,7 @@
 - [TASK-8784] Change validation for NPONY
 - [TASK-8774] Change filter in KII
 
-## [2.31.0] - 31.01.2023
+### [2.31.0] - 31.01.2023
 
 - [TASK-8445] 
 - [TASK-8628] Vendor page prefill crossFlag field with the value
@@ -1241,12 +1430,12 @@
 - [TASK-8746] Remove hack for betta group, return isbettaGroup, remove isbettaGroup
 - [TASK-7461] Change filter view for additional services
 
-## [2.30.0] - 30.01.2023
+### [2.30.0] - 30.01.2023
 
 - [TASK-8571] DiffTemplateTable look for operand as value, DiffTemplateTable delete console.log
 - [TASK-8656] Removed button to 'copy request' for fired employees of an external company, remove copy request button
 
-## [2.29.0] - 30.01.2023
+### [2.29.0] - 30.01.2023
 
 - [TASK-8645] Save for isIncludeChildren flag
 - [TASK-8461] Change file limit for 478
@@ -1254,14 +1443,14 @@
 - [TASK-6799] Add 900 report, return real URL for request, correct properties are added to the columns, rename property in table, merge with release, change role group for report by 900, rename сolumns name, change date format
 - [TASK-8478] Add block for some user in 390 template
 
-## [2.28.0] - 30.01.2023
+### [2.28.0] - 30.01.2023
 
 - [TASK-8596] Add uuid for returned request in 1205
 - [TASK-8573] Forced disabling of some elements in a selection, return old value
 - [TASK-6799] Add 900 report, return real URL for request, correct properties are added to the columns, rename property in table, merge with release, change role group for report by 900, rename сolumns name, change date format
 - [TASK-8458] Change hacks for uuid in 900
 
-## [2.27.0] - 26.01.2023
+### [2.27.0] - 26.01.2023
 
 - [TASK-8572] Add template uuid in displayed request, send request by URL in Additional, remove hack for Save for button with url, return old format for request, add new ure for button, merge with release, add editable field list from backend, add restore for dynamic values, change load custom values, add correct load for values, remove button in NPONY, change approve logic, hide print ure
 - [TASK-8595] Return comment in 17 additional
@@ -1271,7 +1460,7 @@
 - [TASK-8596] Add uuid for returned request in 1205
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 
-## [2.26.0] - 26.01.2023
+### [2.26.0] - 26.01.2023
 
 - [TASK-8345] Add id for UI s
 - [TASK-8438] Remove NY style
@@ -1282,21 +1471,21 @@
 - [TASK-8242] Change view for expert name
 - [TASK-8595] Return comment in 17 additional
 
-## [2.25.0] - 24.01.2023
+### [2.25.0] - 24.01.2023
 
 - [TASK-8495] Remove not selected fields
 - [TASK-8043] Cant save flag in Builder
 
-## [2.23.1] - 23.01.2023
+### [2.23.1] - 23.01.2023
 
 - [TASK-0000] Return release1 from master, remove validation for 2.23.1, change year, merge with release, change style fo FAQ, call action not work, change design, remove 9414, change nginx, return old view for Builder, megre releae in master, hide request, errors in release, change t1 claud, add new, merge changes, hide errors in Builder, merge wit release, type error, hide text for betta, remove service for betta, hide filters on version page, add status for external company, change filters for open, change text for PSI by Currie, merge to master, add check for ddos checking, remove URL params, infinity requests in KII, add update catalogue, add big delay for catalogue, show full text in title, set correct link in vendors, merge conflict, update title, return AO, add value for auto test, remove extraservis validation for link, search template in 01 TV, incorrect view for role hint, cant create copy 478 TV, cant create copy ZAI, return personal title, add page URL for requests log, merge with release", currie say add this for statistic, CSS style, remove 175 release, merge release in master, Currie say add user upn, update user upns, replace text by Currie, add new text for banner by Currie, save tv secret true like False for Create modal, update user info with token refresh, remove console.log, add from release, add, add roles for, build not work, open page for http cache, ZAI without path, file URL, folder name 1, folder name 2, remove ab tests, update code style, KII for tests, add easup for Albert, merge with master, change response for backend, update JsonSchema for KII, update rule for commit, blocked for first screen, hide button approve with comment, add required AD group, add hack for backend, add auto approver in Nginx by Currie, update blocked template ID
 
-## [2.22.1] - 20.01.2023
+### [2.22.1] - 20.01.2023
 
 - [TASK-6616] Show expand in select, change props for Tree children, remove children for Tree, return button for diff
 - [TASK-8486] Change URL request for ZAI
 
-## [2.22.0] - 20.01.2023
+### [2.22.0] - 20.01.2023
 
 - [TASK-8280] ZAI request collapse action button if necessary
 - [TASK-8446] Additionalservices mapUiDataToBackend filter dynamicfields by name, not value in the state
@@ -1304,7 +1493,7 @@
 - [TASK-8392] Change user recipient in 17, hide calculate diff button
 - [TASK-8357] Change date validation in 900
 
-## [2.20.1] - 20.01.2023
+### [2.20.1] - 20.01.2023
 
 - [TASK-8408] Remove properties in 1207
 - [TASK-7819] Change error description for file in 478
@@ -1313,7 +1502,7 @@
 - [TASK-8357] Change date validation in 900
 - [TASK-8277] Change switch in template request
 
-## [2.21.0] - 19.01.2023
+### [2.21.0] - 19.01.2023
 
 - [TASK-8188] Vendor company form add crossFlag checkbox
 - [TASK-8336] ZAI change request use handleFormChange when prefill fields, merge with release
@@ -1322,7 +1511,7 @@
 - [TASK-8287] Checkbox fix for role model. The choice of divisions in Changing ZAI is available, fix for list field, Added a condition for editing roles in Change ZAI, removed validation check for disabled input fields, remove validation check for disabled input fields, fix conflict
 - [TASK-6616] Show expand in select, change props for Tree children, remove children for Tree, return button for diff
 
-## [2.20.0] - 18.01.2023
+### [2.20.0] - 18.01.2023
 
 - [TASK-8082] LoginForm show another domain for test stands
 - [TASK-7868] TemplateZAI dynamic fields show another description for ZAI tfr
@@ -1335,7 +1524,7 @@
 - [TASK-8224] Remove required for files in vendor, remove required for file in vendor
 - [TASK-8188] Vendor company form add crossFlag checkbox
 
-## [2.19.15] - 17.01.2023
+### [2.19.15] - 17.01.2023
 
 - [TASK-8226] Change link for support, change link for ZAI
 - [TASK-8076] Hide type in ZAI
@@ -1344,41 +1533,41 @@
 - [TASK-8282] Remove code
 - [TASK-8207] ZAI StaticFields fill with name for kind=USER type=TEXT field
 
-## [2.19.14] - 16.01.2023
+### [2.19.14] - 16.01.2023
 
 - [TASK-7940] Send default value as value
 - [TASK-8057] Remove empty request orm, bug/ remove empty request orm
 - [TASK-8192] HackForPONY change field names
 - [TASK-8037] AdditionalServices customLoader don't load data for fields without uuid, dont work data loader, change request buttons for ext employeers
 
-## [2.19.12-without-8057] - 14.01.2023
+### [2.19.12-without-8057] - 14.01.2023
 
 - [TASK-7702] ZAI if toggle boolean as string
 - [TASK-7940] Send default value as value
 
-## [2.19.12] - 16.01.2023
+### [2.19.12] - 16.01.2023
 
 
-## [2.19.12-candidate] - 14.01.2023
+### [2.19.12-candidate] - 14.01.2023
 
 - [TASK-8111] HacksForPONY dont prefill with multipleValues from dynamicFields, PONY reqyest another method to do not prefill ARM field, check for template uuuid not name
 - [TASK-8057] Remove empty request orm, bug/ remove empty request orm
 
-## [2.19.11] - 13.01.2023
+### [2.19.11] - 13.01.2023
 
 - [TASK-7994] Add optional chaining for multipleValues 1207
 
-## [2.19.10] - 12.01.2023
+### [2.19.10] - 12.01.2023
 
 - [TASK-8025] UseFormChange check hashMapById for undefined, JSONSchema builder pass type for input field
 
-## [2.19.9] - 12.01.2023
+### [2.19.9] - 12.01.2023
 
 - [TASK-8042] Remove default type search value
 - [TASK-8024] Add function remove item, add function remove output item, add function remove output item new, merge with release
 - [TASK-7923] WIP add ZAI change form, add change ZAI, fix find roleGroup, fix for another structure ZAI JSON, fix supId, add id for changedZAI save, Added loading fields for CHANGE ZAI to the request, fix conflict, Fixed display of role groups in ZAI created
 
-## [2.19.8] - 10.01.2023
+### [2.19.8] - 10.01.2023
 
 - [TASK-7974] Show reference within OrgStructuresFilter
 - [TASK-7973] ZAI tfr request show ZAIPath
@@ -1388,7 +1577,7 @@
 - [TASK-8037] AdditionalServices customLoader don't load data for fields without uuid, dont work data loader, change request buttons for ext employeers
 - [TASK-8046] Check ZAIType before loading ZAI
 
-## [2.19.5] - 06.01.2023
+### [2.19.5] - 06.01.2023
 
 - [TASK-7850] In My Requests, it is now possible to see other people's requests for some additional services, add hack for dateTime
 - [TASK-7791] Search ZAI doubling
@@ -1399,33 +1588,33 @@
 - [TASK-7911] Modify the Acknowledgement of Conditions stage so that the user clearly understands what he agrees to
 - [TASK-7934] Add table number employee details
 
-## [2.19.4-candidate] - 30.12.2022
+### [2.19.4-candidate] - 30.12.2022
 
 - [TASK-7905] Send user's additional info while save additional request
 - [TASK-7857] Days +7 for some date field of 900 request, Revert " days +7 for some date field of 900 request"
 
-## [2.19.4] - 30.12.2022
+### [2.19.4] - 30.12.2022
 
 
-## [2.19.3] - 29.12.2022
+### [2.19.3] - 29.12.2022
 
 - [TASK-7838] Request 17 show recipientUpn
 - [TASK-7782] Change property in 1207
 
-## [2.19.2] - 28.12.2022
+### [2.19.2] - 28.12.2022
 
 - [TASK-7704] Empty commit, default account, rename filter title
 - [TASK-7853] LoadTemplateInfo set default value of checkbox
 
-## [2.19.1] - 28.12.2022
+### [2.19.1] - 28.12.2022
 
 
 
-## [2.19.0] - 28.12.2022
+### [2.19.0] - 28.12.2022
 
 - [TASK-7811] Remove uuid in dictionary, remove uuid in dictionary 2
 
-## [2.18.6] - 27.12.2022
+### [2.18.6] - 27.12.2022
 
 - [TASK-7776] Search KII, search filter KII, change property for search, moved below condition
 - [TASK-7610] ReqyestStatus hide mmanager IT user while stageStep === 'waiting', remove tree expand
@@ -1434,7 +1623,7 @@
 - [TASK-7801] Change vandor Uuid
 - [TASK-7811] Remove uuid in dictionary, remove uuid in dictionary 2
 
-## [2.18.5] - 26.12.2022
+### [2.18.5] - 26.12.2022
 
 - [TASK-7587] Add hacks for 900, rename address in 900, find last adress, merge with release, add uuid in 900
 - [TASK-7744] Change can edit in 478, change can edit 478
@@ -1447,7 +1636,7 @@
 - [TASK-7570] UseFormChange remove errors for removed groups
 - [TASK-7704] Empty commit, default account, rename filter title
 
-## [2.18.2] - 26.12.2022
+### [2.18.2] - 26.12.2022
 
 - [TASK-7587] Add hacks for 900, rename address in 900, find last adress, merge with release, add uuid in 900
 - [TASK-7210] Add hacks for PONY, add disable for properties in PONY
@@ -1463,7 +1652,7 @@
 - [TASK-7650] Request mse, remove number for 478, add converter for 478
 - [TASK-7674] Change PONY approve, return PONY frontend, change text in RoadMap for 542, change request for backend, add hacks for change 1207, update title in hack, update title in hacks
 
-## [2.18.1] - 23.12.2022
+### [2.18.1] - 23.12.2022
 
 - [TASK-7580] Add custom loader in ZAI
 - [TASK-7590] Check for employee blocked status within employee form
@@ -1485,11 +1674,11 @@
 - [TASK-7210] Add hacks for PONY, add disable for properties in PONY
 - [TASK-6851] Add edit template by upn, added template editing condition, resolve conflict, disabled checkbox table, merge conflict, resolve conflict from ure/release2.18.0candidate, rename title table TV01
 
-## [2.17.7] - 21.12.2022
+### [2.17.7] - 21.12.2022
 
 - [TASK-7573] Hide toggle template
 
-## [2.18.0] - 22.12.2022
+### [2.18.0] - 22.12.2022
 
 - [TASK-7495] Add optional chain
 - [TASK-7462] Don't render roadmap without requestUUID within Item
@@ -1511,11 +1700,11 @@
 - [TASK-7386] Add user upn in ZAI
 - [TASK-7517] Show employee status
 
-## [2.17.5] - 19.12.2022
+### [2.17.5] - 19.12.2022
 
 - [TASK-7160] Toggle KII, toggle, show role if check toggle, toggle send request
 
-## [2.17.4] - 19.12.2022
+### [2.17.4] - 19.12.2022
 
 - [TASK-7427] Reset depend custom fields within useFormChange, check for undefined withih useFormChange, check for undefined within useFormChange
 - [TASK-7419] Select valuelist improve the way to render title
@@ -1526,12 +1715,12 @@
 - [TASK-7478] UpdateTargetFieldsValue not update state in case the field is not multiple
 - [TASK-7487] Add check store
 
-## [2.17.3] - 16.12.2022
+### [2.17.3] - 16.12.2022
 
 - [TASK-7086] Select value dynamic fields
 - [TASK-7306] Corrected the wrong type of request for expertise, A comment is not necessary for the approval of the expertise, show group button for expertise
 
-## [2.17.2] - 15.12.2022
+### [2.17.2] - 15.12.2022
 
 - [TASK-6787] Request search
 - [TASK-7160] Toggle KII, toggle, show role if check toggle, toggle send request
@@ -1544,7 +1733,7 @@
 - [TASK-7390] Block employees success link, employees form check for undefined ndaScan
 - [TASK-7411] Hide approve btn for canceled company/employee request
 
-## [2.17.1] - 14.12.2022
+### [2.17.1] - 14.12.2022
 
 - [TASK-7229] Add company and eployee in email
 - [TASK-7113] Add block vendor's employee functionality, hide block employee btn within employees list page, Revert " hide block employee btn within employees list page"
@@ -1586,13 +1775,13 @@
 - [TASK-7341] Add copy button in table, update copy button in table 478
 - [TASK-7298] Show recipient user
 
-## [2.16.6] - 08.12.2022
+### [2.16.6] - 08.12.2022
 
 - [TASK-7067] Add hacks for disabled items in 478
 - [TASK-7030] Rename vendor title
 - [TASK-7159] Toggle request value
 
-## [2.17.0] - 13.12.2022
+### [2.17.0] - 13.12.2022
 
 - [TASK-6942] Add new recipient attributes in ZAI
 - [TASK-6482] Button remove element from table
@@ -1602,11 +1791,11 @@
 - [TASK-6984] Add roles in vendor
 - [TASK-7127] Add property for request
 
-## [2.16.5] - 07.12.2022
+### [2.16.5] - 07.12.2022
 
 - [TASK-6914] Correct domain recipient upn
 
-## [2.16.4] - 06.12.2022
+### [2.16.4] - 06.12.2022
 
 - [TASK-6560] Save login auth, possibility remove login
 - [TASK-7028] Pass description to the Wrapper within Date widget
@@ -1621,12 +1810,12 @@
 - [TASK-6634] Merge with release, add dynamic fields, change rules for table in JsonSchema, add dinamic fields, add Date ALL, start debug, add dependency fields 900, add dep 900, add dependency 900, remove eventLoop, add update in table, add user description for builder first road map
 - [TASK-7098] Change url TypeNip personnel type structure
 
-## [2.16.3] - 05.12.2022
+### [2.16.3] - 05.12.2022
 
 - [TASK-7019] Add description for 532
 - [TASK-6572] Pagination on versions page, add condition for contour and ris number
 
-## [2.16.2] - 03.12.2022
+### [2.16.2] - 03.12.2022
 
 - [TASK-6912] Add name who cancel request in road map
 - [TASK-6348] Add search ZAI, adding ZAI directory search in case of ZAI type and name search
@@ -1635,7 +1824,7 @@
 - [TASK-7001] Change loader in Additional service
 - [TASK-6922] Hide 'improved' btn within reconciliations
 
-## [2.16.1] - 01.12.2022
+### [2.16.1] - 01.12.2022
 
 - [TASK-6678] Add uz in ZAI
 - [TASK-4788] Add propability edit field in additional services, connect with backend and formatted body for it, request, add role edit only by step mse, merge with release, save TV 1011 not work for USER
@@ -1646,14 +1835,14 @@
 - [TASK-6989] Add name pre in 1205, add simple pre
 - [TASK-6532] Disabled button
 
-## [2.16.0] - 01.12.2022
+### [2.16.0] - 01.12.2022
 
 - [TASK-6220] Add copy button in addtitional service
 - [TASK-6781] Change validation, add condition for trade secret and hide requisite field
 - [TASK-6894] Show all properties on form
 - [TASK-6152] Change ZAI card, change ZAI card final, merge with release, add checking for file object, add disabled for JsonSchema
 
-## [2.15.7] - 28.11.2022
+### [2.15.7] - 28.11.2022
 
 - [TASK-6521] Display table role groups
 - [TASK-6189] Change style for sidebar
@@ -1668,7 +1857,7 @@
 - [TASK-6466] Correct display role
 - [TASK-6846] Add user recipient ZAI, clean code
 
-## [2.15.5] - 25.11.2022
+### [2.15.5] - 25.11.2022
 
 - [TASK-6152] Change ZAI card, change ZAI card final, merge with release, add checking for file object, add disabled for JsonSchema
 - [TASK-6189] Change style for sidebar
@@ -1686,21 +1875,21 @@
 - [TASK-6259] Added select to choose tree type in visibility rules, Added cross/division option to the visibility rule. Clickable template card, style, merge with release, change add cross in rules
 - [TASK-6508] Change validation in 1011
 
-## [2.15.4] - 22.11.2022
+### [2.15.4] - 22.11.2022
 
 - [TASK-6544] Disabled tv item in select, clean code, active inner item in select, select tv secrety item, style for diff sidebar
 
-## [2.15.3] - 18.11.2022
+### [2.15.3] - 18.11.2022
 
 - [TASK-6459] Change style for textarea
 - [TASK-5876] Fix style, Merge branch release2.14.2 of into hierarchicaldirectoryofdDARPArtments, fix, add save Tree in request, Added display of previously saved dDARPArtments in the request, Added filtering of external companies by parameter from backend
 
-## [2.15.2] - 18.11.2022
+### [2.15.2] - 18.11.2022
 
 - [TASK-6542] Remove text in ZAI, remove text from ZAI
 - [TASK-6463] Change style for table
 
-## [2.15.1] - 17.11.2022
+### [2.15.1] - 17.11.2022
 
 - [TASK-6193] Added downloading and displaying information about a previously rejected request, correction on copying the request, return copy label. Api not implemented, added filling text fields, validate nested json forms
 - [TASK-6201] Add validation for table widget, new json schema open a correct url when copy click
@@ -1728,12 +1917,12 @@
 - [TASK-6522] Add block by DDARPArtamentOwner, replace isBack checking
 - [TASK-6542] Remove text in ZAI, remove text from ZAI
 
-## [2.15.0] - 15.11.2022
+### [2.15.0] - 15.11.2022
 
 - [TASK-6407] Show button approval version, old group for not dependent, remove old value from loader add condition for add old group, remove console.log and remove old values
 - [TASK-5785] Add hack with user recipient, add user upn in fields, hide copy button, show copy button, change table view, hide blocked roles in Request
 
-## [2.14.3] - 10.11.2022
+### [2.14.3] - 10.11.2022
 
 - [TASK-6241] Add error message for TypeNip 2, replace text
 - [TASK-6325] IsNotAviable to isNotAvilable, isNotAvailable flag, return RoleGroups grouping logic
@@ -1748,7 +1937,7 @@
 - [TASK-6200] Add text widget, add Description widget
 - [TASK-5983] Select type boss request 701
 
-## [2.14.1.02] - 03.11.2022
+### [2.14.1.02] - 03.11.2022
 
 - [TASK-6250] Corrext display text in select domains, send select upn from request save as recipient upn domain, remove accounts from request save template
 - [TASK-5994] Show user info in requests, show owner for request
@@ -1758,7 +1947,7 @@
 - [TASK-6095] Hide copy button
 - [TASK-6241] Add error message for TypeNip 2, replace text
 
-## [2.14.2] - 08.11.2022
+### [2.14.2] - 08.11.2022
 
 - [TASK-5206] Add filter for domains, add new filter for domains template
 - [TASK-5785] Add hack with user recipient, add user upn in fields, hide copy button, show copy button, change table view, hide blocked roles in Request
@@ -1780,18 +1969,18 @@
 - [TASK-6094] Change request for download file
 - [TASK-6236] Disabled input expiration date
 
-## [2.14.0] - 29.10.2022
+### [2.14.0] - 29.10.2022
 
 
 
-## [2.14.1] - 02.11.2022
+### [2.14.1] - 02.11.2022
 
 - [TASK-5312] Max length in input full name
 - [TASK-5768] Add snippet CommentsList
 - [TASK-5782] Add table widget in JsonSchema, add tablewidget in JsonSchema, merge with release
 - [TASK-5781] Add file widget in JsonSchema, merge with release
 
-## [2.13.3] - 27.10.2022
+### [2.13.3] - 27.10.2022
 
 - [TASK-5789] Copy KII request, copyFromId therough TemplateStore
 - [TASK-5750] Scale
@@ -1799,7 +1988,7 @@
 - [TASK-6015] Remove copy button if status approval, add new сondition, remove unnecessary variable
 - [TASK-5981] Text in inner header
 
-## [2.13.2] - 25.10.2022
+### [2.13.2] - 25.10.2022
 
 - [TASK-5732] Action button
 - [TASK-5874] Button restore disabled
@@ -1819,7 +2008,7 @@
 - [TASK-5460] Add placeholder for textArea
 - [TASK-5844] File download, fix conflict, fixing the reappearance of toast, fix
 
-## [2.13.1] - 21.10.2022
+### [2.13.1] - 21.10.2022
 
 - [TASK-5390] Add changes in builder, add link for diff modal table, fix
 - [TASK-5398] Add slot for subheader place, add restore version button, rename property for restore, hide restore button, show restore template
@@ -1837,7 +2026,7 @@
 - [TASK-5792] Add pagination for request add input code, new branch, add pagination for select
 - [TASK-5943] Change mapper for ABAC, hide property code, new json schema show tree widgets
 
-## [2.12.6] - 13.10.2022
+### [2.12.6] - 13.10.2022
 
 - [TASK-5398] Add slot for subheader place, add restore version button, rename property for restore, hide restore button, show restore template
 - [TASK-5293] Size sidebar, merge 2.12.3 and 2.12.4
@@ -1849,7 +2038,7 @@
 - [TASK-5727] Hide clear for select
 - [TASK-5310] Add disable for template approval version
 
-## [2.12.4] - 07.10.2022
+### [2.12.4] - 07.10.2022
 
 - [TASK-5468] Add gap between text and clear icon
 - [TASK-5290] Design footer
@@ -1858,7 +2047,7 @@
 - [TASK-5398] Add slot for subheader place, add restore version button, rename property for restore, hide restore button, show restore template
 - [TASK-5291] Catalogue
 
-## [2.12.3] - 07.10.2022
+### [2.12.3] - 07.10.2022
 
 - [TASK-5319] Change paginations in roles
 - [TASK-4676] Title tm
@@ -1868,14 +2057,14 @@
 - [TASK-5180] Add jsonSchema generator in builder, roll back JsonSchema generator, return JsonSchema
 - [TASK-5466] Change color for help in Header search
 
-## [2.12.2] - 03.10.2022
+### [2.12.2] - 03.10.2022
 
 - [TASK-5284] Style for header btn
 - [TASK-5180] Add jsonSchema generator in builder, roll back JsonSchema generator, return JsonSchema
 - [TASK-5447] Remove person number for users in select, hack for 10 additional show local template url, not actual, show correct link on template in 10 TV, show correct link in 10 TV
 - [TASK-5296] Title draft info type, remove console log
 
-## [2.13.0] - 21.10.2022
+### [2.13.0] - 21.10.2022
 
 - [TASK-5116] Style table, add style, decrease columns menu
 - [TASK-5286] Change style for drop down
@@ -1887,7 +2076,7 @@
 - [TASK-4853] Change back URL for page, change link on prev page
 - [TASK-5425] Table menu edit
 
-## [2.12.1] - 29.09.2022
+### [2.12.1] - 29.09.2022
 
 - [TASK-5119] Change show and hide rules for ControlPannel
 - [TASK-5125] Added RadioButton widget for JSONSchema, added PhoneInputField widget to JSONSchema
@@ -1903,7 +2092,7 @@
 - [TASK-5279] Remove default type for env in Builder
 - [TASK-4853] Change back URL for page, change link on prev page
 
-## [2.11.3] - 15.09.2022
+### [2.11.3] - 15.09.2022
 
 - [TASK-5040] Return blocked icon in list of roles in Builder
 - [TASK-4717] Auto fill code ris in template
@@ -1918,11 +2107,11 @@
 - [TASK-5154] Style of search template
 - [TASK-5088] Add mandatory for JsonSchema attributes
 
-## [2.11.1] - 13.09.2022
+### [2.11.1] - 13.09.2022
 
 - [TASK-4381] Add custom labels for Select, show user info in select
 
-## [2.12.0] - 23.09.2022
+### [2.12.0] - 23.09.2022
 
 - [TASK-4923] Add disable for Roles in Builder, return old URL
 - [TASK-4807] Add big search for template fix blink, add style for search in template, resolve conflict
@@ -1938,7 +2127,7 @@
 - [TASK-4980] Show notification about error with details
 - [TASK-4993] Add property label for RoleAttributes
 
-## [2.11.0] - 09.09.2022
+### [2.11.0] - 09.09.2022
 
 - [TASK-4629] Add clear cache for group reconcilations
 - [TASK-4703] Button approve for everyone
@@ -1954,7 +2143,7 @@
 - [TASK-4812] Corrected contract with backend, correct interfaces, ed useFormChange hook for JSONSchema, fetched release
 - [TASK-4709] Change link in roadmap for Template Version
 
-## [2.10.1] - 30.08.2022
+### [2.10.1] - 30.08.2022
 
 - [TASK-4609] Added some es for AdditionalServiceRequest, added form for editing Request in ADJUSTMENT status, corrected User request and Toggle label, added description and helpText for Addtitonal services template, add only tv user in TRACKER ZAI
 - [TASK-4686] Remove required for code from RZ
@@ -1962,7 +2151,7 @@
 - [TASK-4600] Add time in animation notification
 - [TASK-4699] Change type for text role
 
-## [2.9.1] - 25.08.2022
+### [2.9.1] - 25.08.2022
 
 - [TASK-4553] Change style for search input in Control Panel
 - [TASK-4561] Change type for RZ number
@@ -2003,7 +2192,7 @@
 - [TASK-4678] Show people from Security group in Reconcilations Template, show people from Security in Reconcilation Template
 - [TASK-4638] Implement quick reconcilation
 
-## [2.9.0] - 25.08.2022
+### [2.9.0] - 25.08.2022
 
 - [TASK-4215] Replace text on Request page
 - [TASK-4201] Add full list AD group in Table
@@ -2052,7 +2241,7 @@
 - [TASK-4504] Add search in Builder, add hack for backend, add fast search in Builder
 - [TASK-4538] Rename status for SDERROR, show correct user info, add upn Value for 532, add upn value for 532, merge with release
 
-## [2.8.0] - 02.08.2022
+### [2.8.0] - 02.08.2022
 
 - [TASK-3884] Add sort for roles when User changed in Template, dont clear filters
 - [TASK-3918] Added new constaint for Tree component, corrected path
@@ -2164,7 +2353,7 @@
 - [TASK-4314] Reload roadmap, add org unit in 900
 - [TASK-4323] Add pagination for Select om Builder
 
-## [2.7.0] - 21.07.2022
+### [2.7.0] - 21.07.2022
 
 - [TASK-3535] Change URL for Tre request in TypeNip add structure type, change URL for Tree requests in TypeNip add structure type, change request for save TRM, change data for save Consumers, change load in TRM Consumers and replace localhost IP in Nginx
 - [TASK-3215] Added Search for ZAI name
@@ -2234,7 +2423,7 @@
 - [TASK-3904] When click the Save button all data on the form disappears
 - [TASK-3764] Refactoring TypeNip add store for consumers and credentials, add disabled for btn, merge with develop, remove clear form, add user can edit template
 
-## [2.6.0] - 03.06.2022
+### [2.6.0] - 03.06.2022
 
 - [TASK-2878] Refactoring rename from accessRequest to request, merge with master, refactoring archive versions, corrected class name
 - [TASK-2865] Add endpoint for version map, formated error message, fix, fix conflict table, fix conflict table.Template search by name
@@ -2338,7 +2527,7 @@
 - [TASK-3535] Change URL for Tre request in TypeNip add structure type, change URL for Tree requests in TypeNip add structure type, change request for save TRM, change data for save Consumers, change load in TRM Consumers and replace localhost IP in Nginx
 - [TASK-3318] Corrected Favorites for main category with id 99999999
 
-## [2.5.0] - 13.05.2022
+### [2.5.0] - 13.05.2022
 
 - [TASK-2436] Add sort for group in Builder, add sort for groups in Builder
 - [TASK-2454] Create main page companies, changed page companies, resolve conflict, change style
@@ -2442,7 +2631,7 @@
 - [TASK-2949] Added new fields to Execution rules, ed some bugs, sovle merged conflicts, added endpoint for new fields, fetched master, corrected styles
 - [TASK-3000] Changed Builder visibility and fixed some bugs
 
-## [2.4.0] - 29.03.2022
+### [2.4.0] - 29.03.2022
 
 - [TASK-2004] Change rules in Group, added Agreement Employees list without pagination, added Pagination without parameters in URL, added Pagination without parameters in URL to the Agreement Employees table, reverted changes in the CreateAgreementGroup form, added wrapper around the table, added placeholders to Select and corrected styles, corrected logic of incompatible rules applying, change property names, create snippet AccessGroups, change rules for New select
 - [TASK-2038] Added Pagination without parameters in URL
@@ -2534,7 +2723,7 @@
 - [TASK-2428] Reorganized TemplateZAI directory and created form for request accessing, replaced relative path by absolute, created enum constant for ZAI template types, added widgets to ZAI access form, added new form with roles, added endpoints for ZAI access form, change ZAI access form, removed console log, removed templateResourcDARPAth field
 - [TASK-2482] Add loading for Template Roles
 
-## [2.3.2] - 14.01.2022
+### [2.3.2] - 14.01.2022
 
 - [TASK-1884] Added browser prompt for alerting and ed bugs, hide browser prompt after Template saving
 - [TASK-1905] Open profile and add backend API
@@ -2556,7 +2745,7 @@
 - [TASK-1976] Added checkbox and button for removing rules, added api and MasterCheckbox for removing rules
 - [TASK-1977] Ed bug with RoleGroup editing, added isInnerEmployees flag for Users request, corrected Users request with isInnerEmployees, add click which add highlight checkbox, change prev route in builder template
 
-## [2.3.1] - 16.12.2021
+### [2.3.1] - 16.12.2021
 
 - [TASK-1752] Add constructor service in Nginx, change URLs for requests
 - [TASK-1623] Remove collision from frontend because Backend is done, add filters in Report, change requests for Roles
@@ -2586,7 +2775,7 @@
 - [TASK-1952] Corrected validation logic for Access removing in Template
 - [TASK-1938] Change formatted values for boolean filter in Report
 
-## [2.3.0] - 10.12.2021
+### [2.3.0] - 10.12.2021
 
 - [TASK-1384] Add new design for roles, change design for roles, added expanded sidebar, done pt 15 from comment by Designer, corrected haventRoles property, done pt 1415 from comments by Designer, added modal window for approveler info, corrected Catalogue icons, added MenuButton component to Request card, corrected requestType for Requests, change animation for sidebar, corrected Request card label, added new filters, corrected getTreatments request, corrected catalogue getRoles endpoint, corrected getUser endpoint
 - [TASK-1514] Add checking before create Template
@@ -2634,7 +2823,7 @@
 - [TASK-1638] Change work with path in JsonSchema, add getId in select, fix work with uuid
 - [TASK-1752] Add constructor service in Nginx, change URLs for requests
 
-## [2.2.0] - 11.11.2021
+### [2.2.0] - 11.11.2021
 
 - [TASK-965] 
 - [TASK-1331] Rename AD group in RoadMap
@@ -2666,7 +2855,7 @@
 - [TASK-1502] Add redirect for Chrome from IE page, add change layout for Template for small screen, remove style chages
 - [TASK-1284] Corrected Request card, merged with master, added full page for ZAI request, added jobName and orgUnitName to RecipientMessage, corrected template link for Search results, corrected Select logic for saving labels, added changes from master, change logic for saving Select labels, solved merge conflicts, corrected saving labels logic, corrected Select logic labels step 2
 
-## [2.1.0] - 19.10.2021
+### [2.1.0] - 19.10.2021
 
 - [TASK-1134] Add example for validation data in Form
 - [TASK-1188] Added checkbox for access removing, added new logic for Access Closing
@@ -2691,7 +2880,7 @@
 - [TASK-1263] Change style for roles in table
 - [TASK-1306] Add description in Template
 
-## [2.0.0] - 21.09.2021
+### [2.0.0] - 21.09.2021
 
 - [TASK-1037] Ed bugs, page number, corrected pageNumber prop for Buttons component, code style for tree in Builder and add proxy for local backend, add new support phone number, clear cache after unmounting Reconciliations and Treatments pages, show error message from backend on Login page, change style for disable select in Template pt 3.1, merge release in master, add report service in Nginx, add in Nginx, add tabs for roles description, add tabs for roles descrition
 - [TASK-1123] Change loader for Tree, change parameters in Loader for Tree, clear filter for null value, add limit for list of values
@@ -2700,7 +2889,7 @@
 - [TASK-1165] Correct Requests loading process
 - [TASK-1216] Hide filters for search
 
-## [2] - 16.09.2021
+### [2] - 16.09.2021
 
 - [TASK-450] Add favorites news page
 - [TASK-393] Table 8 implemented the 1th version of column resizing, Table 8 implemented the 2th version of column resizing, change logic for handlers, solve merge conflicts, Table 8 implemented the 3th version of column resizing, Table 8 added calculating of column resizing, corrected styles

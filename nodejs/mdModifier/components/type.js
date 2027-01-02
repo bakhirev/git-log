@@ -3,8 +3,8 @@ const { template, getListWithCount, getItems } = require('../formatter');
 const SUMMARY = `Commit types\n\n`;
 
 const TEXT = `
-          {commits} commits contain the type "{type}" (by authors: {commitsByAuthors}).
-          It was mentioned in {tasks} tasks and {days} days.`;
+          {commits} commits have the type "{type}" (by authors: {commitsByAuthors}).
+          This type appears in {tasks} tasks across {days} days.`;
 
 function modify(data) {
   return SUMMARY + template(getItems(data))

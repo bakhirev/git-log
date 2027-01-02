@@ -1,7 +1,7 @@
 const { template, formatDate, getItems } = require('../formatter');
 
 const TEXT = `
-          Service {type} produced {commits} commits (from {from} to {to}).`;
+          Service {type} recorded {commits} commits (from {from} to {to}).`;
 
 function modify(data) {
   return template(getItems(data))
