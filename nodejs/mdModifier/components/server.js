@@ -8,16 +8,14 @@ function modify(data) {
   if (!data || data.length === 1) {
     return REPOSITORY;
   }
-  return REPOSITORIES + getItems(data).map((item) => (
-    template(item)
-      .formatter({
-        type: (value) => value === 'PR_BITBUCKET' ? 'Bitbucket' : 'Github',
-        from: formatDate,
-        to: formatDate,
-      })
-      .suffix()
-      .string(DESCRIPTION)
-  )).join('\n');
+  return REPOSITORIES + template(getItems(data))
+    .formatter({
+      type: (value) => value === 'PR_BITBUCKET' ? 'Bitbucket' : 'Github',
+      from: formatDate,
+      to: formatDate,
+    })
+    .suffix()
+    .string(DESCRIPTION);
 }
 
 module.exports = modify;

@@ -14,30 +14,26 @@ const MONTH_INFO = `
     The possible number of people in department {allUsersInDepartment}.`;
 
 function modify(data) {
-  return SUMMARY + getItems(data).map((item) => {
-    const authors = template(item.authors || [])
-      .formatter({
-        firstCommit: formatDate,
-        lastCommit: formatDate,
-      })
-      .string(AUTHOR_INFO);
-
-    const months = template(item.months || [])
-      .formatter({
-        month: formatMonth,
-      })
-      .suffix()
-      .string(MONTH_INFO);
-
-    return template({
-      ...item,
-      from: formatDate(item.from),
-      to: formatDate(item.to),
-      status: item.isActive ? 'still active' : 'no longer active',
-      authors,
-      months,
-    }).string(DEPARTMENT);
-  }).join('');
+  return SUMMARY + template(getItems(data))
+    .formatter({
+      from: formatDate,
+      to: formatDate,
+      status: (_, item) => item.isActive ? 'still active' : 'no longer active',
+      authors: (authors) => template(authors || [])
+        .formatter({
+          firstCommit: formatDate,
+          lastCommit: formatDate,
+        })
+        .string(AUTHOR_INFO),
+      months: (months) => template(months || [])
+        .formatter({
+          month: formatMonth,
+        })
+        .suffix()
+        .string(MONTH_INFO),
+    })
+    .suffix('')
+    .string(DEPARTMENT);
 }
 
 module.exports = modify;

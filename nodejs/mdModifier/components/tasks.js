@@ -8,27 +8,20 @@ const TEXT = `
           Commits: {commits}.`;
 
 function modify(data) {
-  return getItems(data)
-    .map((item) => {
-      const commits = template(item.commits || [])
+  return template(getItems(data))
+    .formatter({
+      firstCommit: formatDate,
+      lastCommit: formatDate,
+      authors: (authors) => Array.from(authors || []).join(', '),
+      commits: (commits) => template(commits || [])
         .formatter({
           milliseconds: formatDateTime,
         })
         .suffix(', ')
-        .string(`{milliseconds} {author};`);
-
-      return template({
-        ...item,
-        commits,
-        authors: Array.from(item.authors),
-      })
-        .formatter({
-          firstCommit: formatDate,
-          lastCommit: formatDate,
-        })
-        .string(TEXT);
+        .string(`{milliseconds} {author};`),
     })
-    .join('\n');
+    .suffix()
+    .string(TEXT);
 }
 
 module.exports = modify;

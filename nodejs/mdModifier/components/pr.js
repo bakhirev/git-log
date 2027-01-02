@@ -1,4 +1,4 @@
-const { template, formatDate } = require('../formatter');
+const { template, formatDate, getItems } = require('../formatter');
 
 const SUMMARY = `Pull requests\n\n`;
 
@@ -9,7 +9,7 @@ const ITEM = `
            await release {daysAwaitRelease} days)`;
 
 function modify(data) {
-  return SUMMARY + template(data)
+  return SUMMARY + template(getItems(data))
     .formatter({
       task: (task) => task ? ` [${task}]` : '',
       dateCreate: formatDate,

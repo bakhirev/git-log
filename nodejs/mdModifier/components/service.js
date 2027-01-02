@@ -4,11 +4,13 @@ const TEXT = `
           Service {type} produced {commits} commits (from {from} to {to}).`;
 
 function modify(data) {
-  return getItems(data).map((item) => template({
-    ...item,
-    from: formatDate(item.from),
-    to: formatDate(item.to),
-  }).string(TEXT)).join('\n');
+  return template(getItems(data))
+    .formatter({
+      from: formatDate,
+      to: formatDate,
+    })
+    .suffix()
+    .string(TEXT);
 }
 
 module.exports = modify;

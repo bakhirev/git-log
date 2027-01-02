@@ -7,23 +7,18 @@ const TEXT = `
           {removed}). Types: {types}. Authors: {authors}.`;
 
 function modify(data) {
-  return getItems(data).map((item) => {
-    const authors = template(
-      Object.entries(item.authors || {}).map(([author, info]) => ({
-        author,
-        ...info,
-      })),
-    ).string(`{author}: {commits} commits, {totalTasks} tasks, {totalDays} days`);
-
-    return template({
-      ...item,
-      authors,
+  return template(getItems(data))
+    .formatter({
+      types: getListWithCount,
+      authors: (authors) => template(
+        Object.entries(authors || {}).map(([author, info]) => ({
+          author,
+          ...info,
+        })),
+      ).string(`{author}: {commits} commits, {totalTasks} tasks, {totalDays} days`),
     })
-      .formatter({
-        types: getListWithCount,
-      })
-      .string(TEXT);
-  }).join('\n');
+    .suffix()
+    .string(TEXT);
 }
 
 module.exports = modify;

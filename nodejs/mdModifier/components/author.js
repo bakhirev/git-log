@@ -31,11 +31,11 @@ const ABOUT_MONEY = `
           Among them, payment for work on a day off {totalMoneyInWeekend}$, payment for days when
           there were no commits {totalMoneyLosses}$, with commits {totalMoneyWorked}$.`;
 
-function getScoring(author, allStatistic) {
-  const total = allStatistic.scoring.total;
-  const byAuthor = allStatistic.scoring.totalInfoByName[author];
-  return (key, formatter) => (value) => {
-    const newValue = formatter ? formatter(value) : value;
+function withRank(allStatistic, key, format) {
+  return (value, item) => {
+    const total = allStatistic.scoring.total;
+    const byAuthor = allStatistic.scoring.totalInfoByName[item.author];
+    const newValue = format ? format(value) : value;
     return byAuthor[key]
       ? `${newValue} (${byAuthor[key]}/${total[key]})`
       : newValue;
@@ -47,59 +47,52 @@ function getShortNumber(value) {
 }
 
 function getUserDescription(list, isAddMoney, allStatistic) {
-  return getItems(list).map((item, index) => {
-    const countries = template(item.countries || [])
-      .string(`{title} (from {fromTimestamp}, timezone {fromTimezone})`);
+  const items = getItems(list).map((item, index) => ({
+    ...item,
+    index: index + 1,
+  }));
 
-    const scoring = getScoring(item.author, allStatistic);
-    const companies = template(item.companies || [])
-      .formatter({
-        from: formatDate,
-        to: formatDate,
-      })
-      .string(`{title} (from {from} to {to})`);
-
-    return template({
-      ...item,
-      countries,
-      companies,
-      index: index + 1,
+  return template(items)
+    .formatter({
+      types: getListWithCount,
+      countries: (countries) => template(countries || [])
+        .string(`{title} (from {fromTimestamp}, timezone {fromTimezone})`),
+      companies: (companies) => template(companies || [])
+        .formatter({
+          from: formatDate,
+          to: formatDate,
+        })
+        .string(`{title} (from {from} to {to})`),
+      commits: withRank(allStatistic, 'commits'),
+      totalTasks: withRank(allStatistic, 'totalTasks'),
+      totalDays: withRank(allStatistic, 'totalDays'),
+      totalDaysWithCommits: withRank(allStatistic, 'totalDaysWithCommits'),
+      totalDaysWithoutCommits: withRank(allStatistic, 'totalDaysWithoutCommits'),
+      totalTaskInCommits: withRank(allStatistic, 'totalTaskInCommits', getShortNumber),
+      totalTaskInDay: withRank(allStatistic, 'totalTaskInDay', getShortNumber),
+      totalTaskInFiles: withRank(allStatistic, 'totalTaskInFiles', getShortNumber),
+      totalTaskInChanges: withRank(allStatistic, 'totalTaskInChanges', getShortNumber),
+      totalMoney: withRank(allStatistic, 'totalMoney', Math.ceil),
+      totalMoneyInWeekend: withRank(allStatistic, 'totalMoneyInWeekend', Math.ceil),
+      totalMoneyLosses: withRank(allStatistic, 'totalMoneyLosses', Math.ceil),
+      totalMoneyWorked: withRank(allStatistic, 'totalMoneyWorked', Math.ceil),
     })
-      .formatter({
-        types: getListWithCount,
-        commits: scoring('commits'),
-        totalTasks: scoring('totalTasks'),
-        totalDays: scoring('totalDays'),
-        totalDaysWithCommits: scoring('totalDaysWithCommits'),
-        totalDaysWithoutCommits: scoring('totalDaysWithoutCommits'),
-        totalTaskInCommits: scoring('totalTaskInCommits', getShortNumber),
-        totalTaskInDay: scoring('totalTaskInDay', getShortNumber),
-        totalTaskInFiles: scoring('totalTaskInFiles', getShortNumber),
-        totalTaskInChanges: scoring('totalTaskInChanges', getShortNumber),
-        totalMoney: scoring('totalMoney', Math.ceil),
-        totalMoneyInWeekend: scoring('totalMoneyInWeekend', Math.ceil),
-        totalMoneyLosses: scoring('totalMoneyLosses', Math.ceil),
-        totalMoneyWorked: scoring('totalMoneyWorked', Math.ceil),
-      })
-      .string(ABOUT_AUTHOR + (isAddMoney ? ABOUT_MONEY : ''));
-  }).join('\n');
+    .suffix()
+    .string(ABOUT_AUTHOR + (isAddMoney ? ABOUT_MONEY : ''));
 }
 
 function modify(data, allStatistic) {
-  const active = getUserDescription(
-    data.totalInfo.filter((user) => !user.isStaff && !user.isDismissed), true, allStatistic,
-  );
-  const dismissed = getUserDescription(
-    data.totalInfo.filter((user) => !user.isStaff && user.isDismissed), true, allStatistic,
-  );
-  const staff = getUserDescription(
-    data.totalInfo.filter((user) => user.isStaff), false, allStatistic,
-  );
-
+  const users = data.totalInfo;
   return template({
-    active,
-    dismissed,
-    staff,
+    active: getUserDescription(
+      users.filter((user) => !user.isStaff && !user.isDismissed), true, allStatistic,
+    ),
+    dismissed: getUserDescription(
+      users.filter((user) => !user.isStaff && user.isDismissed), true, allStatistic,
+    ),
+    staff: getUserDescription(
+      users.filter((user) => user.isStaff), false, allStatistic,
+    ),
   }).string(SUMMARY);
 }
 

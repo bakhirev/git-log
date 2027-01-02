@@ -1,6 +1,6 @@
 const { template, formatDate, getListWithCount, getItems } = require('../formatter');
 
-const SUMMARY = `Scope of work (by feature).\n\n`
+const SUMMARY = `Scope of work (by feature).\n\n`;
 
 const TEXT = `
           {scope} collected {commits} commits (from {firstCommit} to {lastCommit},
@@ -10,8 +10,9 @@ const TEXT = `
           Tasks by author: {tasksByAuthor}.{br}`;
 
 function modify(data) {
-  if (!data.length) return '';
-  return SUMMARY + getItems(data).map((item) => template(item)
+  const items = getItems(data);
+  if (!items.length) return '';
+  return SUMMARY + template(items)
     .formatter({
       scope: (scope) => scope ? `Scope "${scope}"` : 'Without a scope',
       firstCommit: formatDate,
@@ -22,7 +23,8 @@ function modify(data) {
       tasksByAuthor: getListWithCount,
       cost: Math.ceil,
     })
-    .string(TEXT)).join('\n');
+    .suffix()
+    .string(TEXT);
 }
 
 module.exports = modify;

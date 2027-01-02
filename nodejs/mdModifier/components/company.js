@@ -8,29 +8,35 @@ const TEXT = `
           Details by employees: {br}{authors} Details by departments: {taskCodes}`;
 
 function modify(data) {
-  return getItems(data).map((item, index) => {
-    const authors = template(item.authors || [])
-      .formatter({
-        firstCommit: formatDate,
-        lastCommit: formatDate,
-      })
-      .suffix()
-      .string(`- {author}: {totalTasks} tasks, {totalDaysWorked} days (from {firstCommit} to {lastCommit});`);
+  const items = getItems(data).map((item, index) => ({
+    ...item,
+    index: index + 1,
+  }));
 
-    const taskCodes = template(item.taskCodes || [])
-      .suffix()
-      .string(`- {taskCode}: {totalTasks} tasks, {totalAuthors} employee;`);
-
-    return template({
-      ...item,
-      from: formatDate(item.from),
-      to: formatDate(item.to),
-      status: item.isActive ? 'still active' : 'no longer active',
-      authors: authors ? `${authors}\n` : '\n',
-      taskCodes: taskCodes ? `\n${taskCodes}\n` : '\n',
-      index: index + 1,
-    }).string(TEXT);
-  }).join('\n');
+  return template(items)
+    .formatter({
+      from: formatDate,
+      to: formatDate,
+      status: (_, item) => item.isActive ? 'still active' : 'no longer active',
+      authors: (authors) => {
+        const text = template(authors || [])
+          .formatter({
+            firstCommit: formatDate,
+            lastCommit: formatDate,
+          })
+          .suffix()
+          .string(`- {author}: {totalTasks} tasks, {totalDaysWorked} days (from {firstCommit} to {lastCommit});`);
+        return text ? `${text}\n` : '\n';
+      },
+      taskCodes: (taskCodes) => {
+        const text = template(taskCodes || [])
+          .suffix()
+          .string(`- {taskCode}: {totalTasks} tasks, {totalAuthors} employee;`);
+        return text ? `\n${text}\n` : '\n';
+      },
+    })
+    .suffix()
+    .string(TEXT);
 }
 
 module.exports = modify;

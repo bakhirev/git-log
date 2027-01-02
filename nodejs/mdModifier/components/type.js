@@ -7,14 +7,12 @@ const TEXT = `
           It was mentioned in {tasks} tasks and {days} days.`;
 
 function modify(data) {
-  return SUMMARY + getItems(data).map((item) => {
-    return template(item)
-      .formatter({
-        commitsByAuthors: getListWithCount,
-      })
-      .suffix()
-      .string(TEXT);
-  }).join('\n');
+  return SUMMARY + template(getItems(data))
+    .formatter({
+      commitsByAuthors: getListWithCount,
+    })
+    .suffix()
+    .string(TEXT);
 }
 
 module.exports = modify;

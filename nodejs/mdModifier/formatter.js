@@ -85,9 +85,16 @@ class Template {
   }
   getStringForObject(templateString, data) {
     let text = templateString;
-    Object.keys(data || {}).forEach((key) => {
-      const formatter = this.formatterCallbackByKey[key] || this.formatterCallback;
-      const value = this.getValueByFormatter(data[key], formatter);
+    const keys = new Set([
+      ...Object.keys(data || {}),
+      ...Object.keys(this.formatterCallbackByKey),
+    ]);
+    keys.forEach((key) => {
+      const customFormatter = this.formatterCallbackByKey[key];
+      const raw = data?.[key];
+      const value = customFormatter
+        ? (customFormatter(raw, data) ?? '')
+        : this.getValueByFormatter(raw, this.formatterCallback, data);
       text = text.replaceAll(`{${key}}`, `${value}`);
     });
     return `${this._prefix}${text}`
@@ -95,11 +102,11 @@ class Template {
       .replaceAll('[]', '')
       .replaceAll(';, ', ';');
   }
-  getValueByFormatter(value, formatter) {
+  getValueByFormatter(value, formatter, data) {
     if (Array.isArray(value)) {
-      return value.filter((item) => item).map(formatter).join(', ');
+      return value.filter((item) => item).map((item) => formatter(item, data)).join(', ');
     }
-    return formatter(value) ?? '';
+    return formatter(value, data) ?? '';
   }
 }
 

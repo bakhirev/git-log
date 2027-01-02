@@ -1,4 +1,4 @@
-const { template, formatMonth, getListWithCount } = require('../formatter');
+const { template, formatMonth, getListWithCount, getItems } = require('../formatter');
 
 const SUMMARY = `Monthly report.\n\n`;
 
@@ -10,7 +10,7 @@ const MONTH = `
 const DAY = `{timestamp} commits by author: {commitsNumberByAuthor};`;
 
 function modify(data) {
-  return SUMMARY + template(data)
+  return SUMMARY + template(getItems(data))
     .formatter({
       month: formatMonth,
       days: (days) => '\n' + template(days)
