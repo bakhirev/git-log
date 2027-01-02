@@ -115,8 +115,7 @@ class Template {
     if (Array.isArray(value)) {
       return value.filter(v => v).map(formatter).join(', ');
     }
-    if (!value && value !== 0) return '';
-    return formatter(value);
+    return formatter(value) || '';
   }
 }
 

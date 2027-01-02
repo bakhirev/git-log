@@ -1,20 +1,21 @@
 const { template, formatDate, getListWithCount, getItems } = require('../formatter');
 
+const COMMON = `Scope of work (by feature).\n\n`
+
 const TEXT = `
-          Scope {scope} collected {commits} commits (from {firstCommit} to {lastCommit},
+          {scope} collected {commits} commits (from {firstCommit} to {lastCommit},
           {totalDays} days, {totalDaysWorked} days with commits, {totalDaysWorkedByAuthor}
           author-days) across {totalTasks} tasks and {totalAuthors} authors. The estimated cost
-          was {cost}$. Types: {types}. Companies: {companies}. Commits by author: {commitsByAuthor}.
-          Tasks by author: {tasksByAuthor}.`;
+          was \${cost}. Commit types: {types}. Companies: {companies}. Commits by author: {commitsByAuthor}.
+          Tasks by author: {tasksByAuthor}.{br}`;
 
-function modifyScope(data) {
-  return getItems(data).map((item) => template({
-    ...item,
-    scope: item.scope || 'without a scope',
-    firstCommit: formatDate(item.firstCommit),
-    lastCommit: formatDate(item.lastCommit),
-  })
+function modify(data) {
+  if (!data.length) return '';
+  return COMMON + getItems(data).map((item) => template(item)
     .formatter({
+      scope: (scope) => scope ? `Scope "${scope}"` : 'Without a scope',
+      firstCommit: formatDate,
+      lastCommit: formatDate,
       types: getListWithCount,
       companies: getListWithCount,
       commitsByAuthor: getListWithCount,
@@ -24,4 +25,4 @@ function modifyScope(data) {
     .string(TEXT)).join('\n');
 }
 
-module.exports = modifyScope;
+module.exports = modify;

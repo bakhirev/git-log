@@ -23,7 +23,6 @@ const COMMIT_COMPONENT_MODIFIERS = {
   pr: keepOnlyTotalInfo,
   tasks: keepOnlyTotalInfo,
   release: keepOnlyTotalInfo,
-  scoring: keepOnlyTotalInfo,
   taskCodes: keepOnlyTotalInfo,
   taskNumbersDate: keepOnlyTotalInfo,
   absence: keepOnlyTotalInfo,

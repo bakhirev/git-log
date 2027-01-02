@@ -1,27 +1,23 @@
 const { template, formatDate, getItems } = require('../formatter');
 
-const TEXT = `
-          Domain {domain} was used from {from} to {to}. Servers: {servers}.`;
+const REPOSITORY = `Most likely, the project hasn’t changed the repository location.`;
+const REPOSITORIES = `It is likely that the project changed the repository location:`;
+const DESCRIPTION = `- like "{type}": {} commits, from {from} to {to};`;
 
-function modifyServer(data) {
-  return getItems(data).map((item) => {
-    const servers = template((item.children || []).map((child) => ({
-      ...child,
-      url: child.url || child.hostname,
-    })))
+function modify(data) {
+  if (!data || data.length === 1) {
+    return REPOSITORY;
+  }
+  return REPOSITORIES + getItems(data).map((item) => (
+    template(item)
       .formatter({
+        type: (value) => value === 'PR_BITBUCKET' ? 'Bitbucket' : 'Github',
         from: formatDate,
         to: formatDate,
       })
-      .string(`{url}: {commits} commits (from {from} to {to})`);
-
-    return template({
-      ...item,
-      from: formatDate(item.from),
-      to: formatDate(item.to),
-      servers,
-    }).string(TEXT);
-  }).join('\n');
+      .suffix()
+      .string(DESCRIPTION)
+  )).join('\n');
 }
 
-module.exports = modifyServer;
+module.exports = modify;

@@ -2,7 +2,7 @@
 
 ### month
 
-The busiest day in the log had  commits.
+Monthly report.
 
 # 2021-02 
 

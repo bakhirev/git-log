@@ -9,7 +9,6 @@ const modifyWeek = require('./components/week');
 const modifyPr = require('./components/pr');
 const modifyTasks = require('./components/tasks');
 const modifyRelease = require('./components/release');
-const modifyScoring = require('./components/scoring');
 const modifyTaskCodes = require('./components/taskCodes');
 const modifyTaskNumbersDate = require('./components/taskNumbersDate');
 const modifyAbsence = require('./components/absence');
@@ -37,7 +36,6 @@ const COMMIT_COMPONENT_MODIFIERS = {
   pr: modifyPr,
   tasks: modifyTasks,
   release: modifyRelease,
-  scoring: modifyScoring,
   taskCodes: modifyTaskCodes,
   taskNumbersDate: modifyTaskNumbersDate,
   absence: modifyAbsence,

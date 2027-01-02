@@ -5,7 +5,7 @@ const TEXT = `
           ({totalDays} days on this project, {totalDaysWorked} days with commits).
           They closed {totalTasks} tasks. The average task size was {linesInTask} lines.
           Current status company "{status}".
-          Details by employees: {br}{authors} Details by departments: {br}{taskCodes}{br}`;
+          Details by employees: {br}{authors} Details by departments: {taskCodes}`;
 
 function modifyCompany(data) {
   return getItems(data).map((item, index) => {

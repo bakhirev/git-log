@@ -4,11 +4,14 @@ const COMMON = `
           The commits are signed with task numbers. The task number prefix usually indicates
           the department (work group) that is responsible for this area of work.
           Thus, we can group the data by the task number prefix and obtain the following information
-          about the departments.`;
-const TEXT = `
+          about the departments.{br}{br}`;
+
+const DEPARTMENT = `
           Task code "{taskCode}" collected {tasks} tasks from {from} to {to} ({totalDays} days,
           {totalDaysWorked} days with commits) with {totalAuthors} authors. The average task
-          size was {linesInTask} lines. Status: {status}. Authors: {authors}. Details by months: {months}`;
+          size was {linesInTask} lines. Status: {status}. Authors: {authors}. Details by months: {months}
+          {br}{br}`;
+
 const AUTHOR_INFO = `{author}: {totalTasks} tasks, {totalDays} days (from {firstCommit} to {lastCommit})`;
 const MONTH_INFO = `
     - {year}-{month} tasks {newTaskInMonth} new, {tasksFixedThisGroup} fixed, {tasksInBacklog} in backlog.
@@ -16,7 +19,7 @@ const MONTH_INFO = `
 
 function modifyTaskCodes(data) {
   const common = template({}).string(COMMON);
-  return common + '\n\n' + getItems(data).map((item) => {
+  return common + getItems(data).map((item) => {
     const authors = template(item.authors || [])
       .formatter({
         firstCommit: formatDate,
@@ -38,8 +41,8 @@ function modifyTaskCodes(data) {
       status: item.isActive ? 'still active' : 'no longer active',
       authors,
       months,
-    }).string(TEXT);
-  }).join('\n\n');
+    }).string(DEPARTMENT);
+  }).join('');
 }
 
 module.exports = modifyTaskCodes;
