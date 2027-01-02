@@ -11,7 +11,7 @@ const TEXT = `
           worked on a permanent basis and received a fixed salary (and the payment on weekends was x2).
           If we take the average salary in this industry to be $3000, then taking into account the number
           of people and their schedule, we can estimate: the cost of the entire project (\${totalMoney}),
-          payment for weekend work (\${totalMoneyInWeekend}), and the cost of paid days without commits
+          payment for weekend work (\${totalMoneyInWeekend}), and the cost of estimated workdays without commits
           (\${totalMoneyLosses}).`;
 
 function modify(statistic, allStatistic) {

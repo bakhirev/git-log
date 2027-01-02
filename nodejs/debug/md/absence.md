@@ -1,9 +1,9 @@
 # Assayo report
 
 ## Contents
-- Periods with a prolonged absence of commits.
+- Periods with a prolonged absence of commits
 
-## Periods with a prolonged absence of commits. 
+## Periods with a prolonged absence of commits 
  
 If less than 30 days, it may be a vacation. If more, it may be a transfer to another department. 
 

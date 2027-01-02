@@ -36,7 +36,7 @@ Most likely, the project hasn’t changed the repository location.
 
 ## Common information about project 
  
-This repository contains 6720 commits. They were made between 2021-02-09 and 2024-05-24 (1845 days with commits, including 107 weekends). On average, 3.1 tasks are worked on per day. Number of commits by day (from Monday to Sunday): 1339, 1282, 1181, 1334, 1242, 178, 164. If a person consistently made commits to this repository, then we assume that they worked on a permanent basis and received a fixed salary (and the payment on weekends was x2). If we take the average salary in this industry to be $3000, then taking into account the number of people and their schedule, we can estimate: the cost of the entire project ($390819), payment for weekend work ($27819), and the cost of paid days without commits ($14046).
+This repository contains 6720 commits. They were made between 2021-02-09 and 2024-05-24 (1845 days with commits, including 107 weekends). On average, 3.1 tasks are worked on per day. Number of commits by day (from Monday to Sunday): 1339, 1282, 1181, 1334, 1242, 178, 164. If a person consistently made commits to this repository, then we assume that they worked on a permanent basis and received a fixed salary (and the payment on weekends was x2). If we take the average salary in this industry to be $3000, then taking into account the number of people and their schedule, we can estimate: the cost of the entire project ($390819), payment for weekend work ($27819), and the cost of estimated workdays without commits ($14046).
 
 ## Information about employees 
  

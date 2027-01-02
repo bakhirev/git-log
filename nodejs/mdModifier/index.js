@@ -46,9 +46,9 @@ function getOutputFileName(section, componentName, outputFiles = OUTPUT_FILES) {
   return typeof fileName === 'string' ? fileName.trim() : '';
 }
 
-function appendModule(files, fileName, section, title, markdown) {
+function appendModule(files, fileName, markdown) {
   if (!files[fileName]) {
-    files[fileName] = { parts: [], lastSection: null };
+    files[fileName] = { parts: [] };
   }
 
   const file = files[fileName];
@@ -56,10 +56,6 @@ function appendModule(files, fileName, section, title, markdown) {
     file.parts.push(markdown);
     file.raw = true;
     return;
-  }
-
-  if (file.lastSection !== section) {
-    file.lastSection = section;
   }
 
   file.parts.push('', markdown);
@@ -81,8 +77,6 @@ function collectCommitModules(commitsJson, files, outputFiles) {
     appendModule(
       files,
       fileName,
-      'statisticsByCommits',
-      componentName,
       markdown,
     );
   });
@@ -102,8 +96,6 @@ function collectFileModules(statisticsByFiles, files, outputFiles) {
     appendModule(
       files,
       fileName,
-      'statisticsByFiles',
-      componentName,
       markdown,
     );
   });
